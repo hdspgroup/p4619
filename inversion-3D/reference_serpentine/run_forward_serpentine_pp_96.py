@@ -25,7 +25,7 @@ Validaciones:
 1. geometría y número de datos
 2. forward homogéneo SimPEG
 3. forward con anomalía SimPEG
-4. forward con anomalía PyTorch/ERT
+4. forward con anomalía PyTorch/ADERT
 5. SimPEG vs PyTorch
 6. respuesta física de la anomalía
 7. intra-pass vs cross-pass
@@ -433,7 +433,7 @@ def forward_vanilla(
 
 
 # ============================================================
-# 5. FORWARD PYTORCH / ERT
+# 5. FORWARD PYTORCH / ADERT
 # ============================================================
 
 def forward_torch(
@@ -1247,7 +1247,7 @@ def main():
     # --------------------------------------------------------
 
     print(
-        "\n[6] Forward anomalía - PyTorch / ERT"
+        "\n[6] Forward anomalía - PyTorch / ADERT"
     )
 
     (

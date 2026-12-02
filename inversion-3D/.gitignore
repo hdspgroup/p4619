@@ -1,24 +1,11 @@
-# Pesos, predicciones y modelos calculados
-results/
-**/results/
-*.pt
-*.pth
-*.ckpt
-*.vti
-*.vtk
-*.npy
-*.npz
-*.html
-*.log
-# Binarios, cachés y estados locales
-__pycache__/
-**/__pycache__/
+﻿__pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-**/.ipynb_checkpoints/
-.virtual_documents/
-.venv/
-.env
+.pytest_cache/
+
+results/
+outputs/
+logs/
+
 .DS_Store
-backend/GPU_ERT/backups_ert3d/
-backend/GPU_ERT/LATEST_BACKUP_ERT3D_V5.txt
+Thumbs.db

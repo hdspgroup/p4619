@@ -1,0 +1,35 @@
+{
+  "created_at": "20260915_170247",
+  "status": "installed_and_smoke_passed",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:12:24) [GCC 11.2.0]",
+  "torch": "2.4.0+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "files": [
+    {
+      "target": "/home/shdsp/anaconda3/envs/e2e/lib/python3.12/site-packages/SimPEG/electromagnetics/static/resistivity/simulation.py",
+      "backup": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/backups/20260915_170247/SimPEG/electromagnetics/static/resistivity/simulation.py",
+      "patch": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/patches/SimPEG/electromagnetics/static/resistivity/simulation.py"
+    },
+    {
+      "target": "/home/shdsp/anaconda3/envs/e2e/lib/python3.12/site-packages/SimPEG/maps.py",
+      "backup": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/backups/20260915_170247/SimPEG/maps.py",
+      "patch": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/patches/SimPEG/maps.py"
+    },
+    {
+      "target": "/home/shdsp/anaconda3/envs/e2e/lib/python3.12/site-packages/SimPEG/data.py",
+      "backup": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/backups/20260915_170247/SimPEG/data.py",
+      "patch": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/patches/SimPEG/data.py"
+    },
+    {
+      "target": "/home/shdsp/anaconda3/envs/e2e/lib/python3.12/site-packages/SimPEG/utils/solver_utils.py",
+      "backup": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/backups/20260915_170247/SimPEG/utils/solver_utils.py",
+      "patch": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/patches/SimPEG/utils/solver_utils.py"
+    },
+    {
+      "target": "/home/shdsp/anaconda3/envs/e2e/lib/python3.12/site-packages/solver/pcgsolverGPU.py",
+      "backup": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/backups/20260915_170247/solver/pcgsolverGPU.py",
+      "patch": "/home/shdsp/Downloads/ADERT_3D_Original_Forward_Windows/GPU_ADERT/patches/solver/pcgsolverGPU.py"
+    }
+  ]
+}

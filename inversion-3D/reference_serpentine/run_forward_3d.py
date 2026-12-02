@@ -1,5 +1,5 @@
 """
-Primer forward ERT 3D para el desarrollo de ERT 3D.
+Primer forward ERT 3D para el desarrollo de ADERT 3D.
 
 Objetivo:
 1. Construir un survey ERT verdaderamente 3D.
@@ -673,7 +673,7 @@ def save_forward_artifacts(
         index,
         d_torch_np,
         marker="x",
-        label="PyTorch / ERT",
+        label="PyTorch / ADERT",
     )
 
     ax.set_xlabel(
@@ -723,7 +723,7 @@ def main():
 
     print()
     print("=" * 60)
-    print("FORWARD ERT 3D - DESARROLLO ERT")
+    print("FORWARD ERT 3D - DESARROLLO ADERT")
     print("=" * 60)
 
     # --------------------------------------------------------
@@ -811,7 +811,7 @@ def main():
     # PyTorch
     # --------------------------------------------------------
 
-    print("\n[6] Forward PyTorch / ERT")
+    print("\n[6] Forward PyTorch / ADERT")
 
     (
         d_torch,
