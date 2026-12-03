@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "job": 828,
+    "electrodes": 96,
+    "records": 318,
+    "local_AB": 234,
+    "QC_initial": 187,
+    "eligible_injections": 187,
+    "candidates": 284633,
+    "rejected": 25313,
+    "outside_mode": 0,
+    "not_selected": 251011,
+    "selected": 8309,
+    "selected_warn": 335,
+    "reciprocal_evaluated": 9106,
+    "reciprocal_rejected": 516,
+    "MAD_evaluated": 258974,
+    "MAD_flagged": 4258,
+    "spacing_m": 1.577767203432015,
+    "sources_final": 187,
+    "disabled_ids": [
+      3,
+      21,
+      27,
+      32,
+      35,
+      39,
+      50,
+      57,
+      59,
+      64,
+      79
+    ],
+    "pre_ABMN_total": 1022814,
+    "pre_ABMN_rejected": 738181,
+    "elapsed_s": 6.04,
+    "notes": [
+      "V5: selección independiente a partir de candidatos admisibles; MAD extremo + SNR preliminar bajo sin recíproco concordante.",
+      "Sin precisión posicional medida: incertidumbre geométrica no estimada; índice de cancelación solo diagnóstico.",
+      "Escala V5 efectiva: revisar soporte reservado y AUDITORIA_V5.json; no equivale a calibración instrumental absoluta."
+    ],
+    "quarantine_raw_rec": 17,
+    "quarantine_mad_snr": 280,
+    "reference_n": null,
+    "selection_policy": "independent_forest"
+  },
+  "header": {
+    "%Survey Date And Time:": "9/11/2026     9:25:33 AM",
+    "%Survey Voltage(V):": "350",
+    "%Survey Current Period (second):": "1.0           0.2",
+    "%Survey type (R(=0) or R+IP(=1)):": "0"
+  },
+  "crs": "EPSG:9377",
+  "z_policy": "flat_0",
+  "polarity_status": "convención instrumental -1; no validada independientemente",
+  "error_model": {
+    "status": "EMPIRICAL_V5_EFFECTIVE",
+    "a_ohm": 0.0275636313093665,
+    "b_relative": 0.01653733984331568,
+    "calibration_count": 4543,
+    "train_count": 2901,
+    "holdout_count": 182,
+    "holdout_blocks": 182,
+    "fit_all_fallback": false,
+    "holdout_median_abs_z": 0.6561785422179685,
+    "holdout_within2": 0.8516483516483516,
+    "q_conditioned": false,
+    "q_factors": {
+      "0": 1.0,
+      "1": 1.0
+    },
+    "q_validation": {
+      "0": [
+        0.9303192390264426,
+        0.9224409324545519
+      ],
+      "1": [
+        0.6194205884717552,
+        0.5990494551990201
+      ]
+    },
+    "bootstrap_n": 30,
+    "bootstrap_95": [
+      [
+        0.02494762510663737,
+        0.015195984146639415
+      ],
+      [
+        0.031673156509522446,
+        0.01715076909222627
+      ]
+    ],
+    "geometry_uncertainty": "not estimated",
+    "modeling_uncertainty": "not estimated",
+    "assumptions": "Effective diagonal scale. Holdout source split; local disagreement added after validation. Pair blocks share sources: bootstrap intervals exploratory. Q factor selection uses reserve; not independent final test."
+  },
+  "user_config": {
+    "mode": "INDEPENDIENTES",
+    "q_max": null,
+    "current_ma": null,
+    "voltage_mv": null,
+    "rho_range": [
+      0.0,
+      2000.0
+    ],
+    "excluded": [
+      2,
+      20,
+      56,
+      58,
+      60,
+      63
+    ],
+    "detect_disabled": true,
+    "position_m": null,
+    "advanced": []
+  },
+  "inputs": {
+    "iv": {
+      "name": "Job-828_IV.txt",
+      "sha256": "d79c2a3315bc277af92621a105e9d44f4cda9146a87dbc0ab9169f27ac765e9f"
+    },
+    "q": {
+      "name": "Job-828_Q.txt",
+      "sha256": "72fc831b9ce31713d2fcfa00bea864550cfd870bf216b7fd69758f28ca0619df"
+    },
+    "kml": {
+      "name": "serpentina2_TRE3D_25x25m_96electrodos_derecha.kml",
+      "sha256": "5476b74b8f844f1e2451e510b34bf030855b85c0974102b95d4261ca0dbfe4c8"
+    },
+    "elec_check": {
+      "name": "Job-828_elec_check.txt",
+      "sha256": "8567c6a90b83aec3caa56376b5a3bfdf440fba118ae028faa48299afd5afd028"
+    },
+    "log": {
+      "name": "Job-828_log.txt",
+      "sha256": "22982ec06d5d6776df7e867f04f9df4aaf015ff66bad02080f816ead7d2fd28d"
+    }
+  }
+}

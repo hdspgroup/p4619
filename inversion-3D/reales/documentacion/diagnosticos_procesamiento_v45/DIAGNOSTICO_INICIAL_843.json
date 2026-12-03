@@ -1,0 +1,10 @@
+{
+  "method": "reuse previous homogeneous forward on exact common quadrupoles; homogeneous linear scaling; no new GPU execution",
+  "rho_reference": 300.0,
+  "rho_calibrated": 641.699419066064,
+  "chi2": 48.28411156539537,
+  "rpe_pct": 27.532287010791357,
+  "huber": 4.013117217579073,
+  "max_abs_normalized_residual": 74.80213184722702,
+  "n": 5465
+}

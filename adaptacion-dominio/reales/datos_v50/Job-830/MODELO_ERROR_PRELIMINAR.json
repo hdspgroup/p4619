@@ -1,0 +1,52 @@
+{
+  "status": "EMPIRICAL_EFFECTIVE",
+  "a_ohm": 0.09630214688777836,
+  "b_relative": 0.0654806392667566,
+  "reciprocal_pairs": 1721,
+  "repeat_pairs": 0,
+  "calibration_count": 1721,
+  "bins": [
+    {
+      "MAG_R": 0.22927886477950374,
+      "SIGMA_R": 0.08059325365216666,
+      "N": 216
+    },
+    {
+      "MAG_R": 0.6913615473637756,
+      "SIGMA_R": 0.11620975021631966,
+      "N": 215
+    },
+    {
+      "MAG_R": 1.3967014576895669,
+      "SIGMA_R": 0.15448902436239076,
+      "N": 215
+    },
+    {
+      "MAG_R": 3.050978371761415,
+      "SIGMA_R": 0.24452793370251777,
+      "N": 215
+    },
+    {
+      "MAG_R": 5.679145337043486,
+      "SIGMA_R": 0.41036329862933985,
+      "N": 215
+    },
+    {
+      "MAG_R": 8.614421016360609,
+      "SIGMA_R": 0.5435795131260883,
+      "N": 215
+    },
+    {
+      "MAG_R": 17.541117542862445,
+      "SIGMA_R": 1.092929192297518,
+      "N": 215
+    },
+    {
+      "MAG_R": 85.05741579652442,
+      "SIGMA_R": 5.35333258795229,
+      "N": 215
+    }
+  ],
+  "assumptions": "Effective empirical scale; shared channels and systematic errors are not resolved. No imposed 5% or noise floor.",
+  "geometry_uncertainty": "not estimated"
+}

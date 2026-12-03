@@ -1,0 +1,9 @@
+{
+  "data_objective": "HUBER",
+  "optimizer": "LBFGS_theta",
+  "status": "presupuesto",
+  "accepted": 300,
+  "physical_evaluations": 401,
+  "physical_audit_evaluations": 6,
+  "elapsed_s": 9288.194442081964
+}

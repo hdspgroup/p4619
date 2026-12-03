@@ -1,0 +1,97 @@
+{
+  "validation": [
+    {
+      "job": 827,
+      "observaciones": 11441,
+      "fuentes": 171,
+      "hashes": "PASS",
+      "uncertainty": "PASS",
+      "apparent_range": "PASS",
+      "excluded_electrodes": "PASS",
+      "common_std_v44": "identical",
+      "inputs_originales": 5,
+      "notebook_celdas_0_2": "PASS CPU"
+    },
+    {
+      "job": 828,
+      "observaciones": 8309,
+      "fuentes": 187,
+      "hashes": "PASS",
+      "uncertainty": "PASS",
+      "apparent_range": "PASS",
+      "excluded_electrodes": "PASS",
+      "common_std_v44": "identical",
+      "inputs_originales": 5,
+      "notebook_celdas_0_2": "PASS CPU"
+    },
+    {
+      "job": 829,
+      "observaciones": 1709,
+      "fuentes": 91,
+      "hashes": "PASS",
+      "uncertainty": "PASS",
+      "apparent_range": "PASS",
+      "excluded_electrodes": "PASS",
+      "common_std_v44": "identical",
+      "inputs_originales": 5,
+      "notebook_celdas_0_2": "PASS CPU"
+    },
+    {
+      "job": 830,
+      "observaciones": 2352,
+      "fuentes": 89,
+      "hashes": "PASS",
+      "uncertainty": "PASS",
+      "apparent_range": "PASS",
+      "excluded_electrodes": "PASS",
+      "common_std_v44": "identical",
+      "inputs_originales": 5,
+      "notebook_celdas_0_2": "PASS CPU"
+    },
+    {
+      "job": 843,
+      "observaciones": 5558,
+      "fuentes": 161,
+      "hashes": "PASS",
+      "uncertainty": "PASS",
+      "apparent_range": "PASS",
+      "excluded_electrodes": "PASS",
+      "common_std_v44": "identical",
+      "inputs_originales": 5,
+      "notebook_celdas_0_2": "PASS CPU"
+    },
+    {
+      "job": 844,
+      "observaciones": 22961,
+      "fuentes": 363,
+      "hashes": "PASS",
+      "uncertainty": "PASS",
+      "apparent_range": "PASS",
+      "excluded_electrodes": "PASS",
+      "common_std_v44": "identical",
+      "inputs_originales": 5,
+      "notebook_celdas_0_2": "PASS CPU"
+    }
+  ],
+  "job843_range_correction": {
+    "old_n": 5570,
+    "new_n": 5558,
+    "old_sources": 168,
+    "new_sources": 161,
+    "common": 5049,
+    "old_not_selected": 521,
+    "new_selected": 509,
+    "old_rhoa_above_2000": 103,
+    "new_rhoa_above_2000": 0,
+    "old_max": 1506025.8527410005,
+    "new_min": 1.2495121358484618,
+    "new_max": 1985.5846790413395,
+    "std_common_identical": true,
+    "old_quarantine": 55,
+    "new_quarantine": 56
+  },
+  "methodology": "same approved V4.5 cells 1 and 3–15 unchanged; only configuration and input validation changed",
+  "gpu_execution": "pending on user e2e CUDA environment",
+  "raw_input_hashes": "PASS all 30 original files",
+  "processing_notebook_config": "PASS all 6 rho ranges (0,2000]"
+}

@@ -1,0 +1,37 @@
+{
+  "processing_version": "V5.0",
+  "job": 830,
+  "xyz": "Job-830_ABMN_Q8_RHO_0_2000.xyz",
+  "sha256": {
+    "Job-830_ABMN_Q8_RHO_0_2000.xyz": "68a15193d11d3edbab213fa740cf0e26a0baf45d23b46cc91d174d93cbcaed96",
+    "Job-830_ELECTRODOS_EPSG9377.csv": "47e92b0958af06a071f6352b372bbb39ee1ec55424d93ac69fb7191f980d14fc",
+    "INCERTIDUMBRE.csv": "cd6f54ab55f5944e51fe37cbae34c7941d03ce9f210e3227e091828c59af4611"
+  },
+  "n": 5062,
+  "sources": 130,
+  "excluded_new": [
+    16,
+    20,
+    27,
+    59,
+    60
+  ],
+  "disabled": [
+    3,
+    13,
+    21,
+    35,
+    57,
+    64,
+    94
+  ],
+  "q_max": 8.0,
+  "current_min_a": 0.01,
+  "processing_revision": "V5.0-adaptativo",
+  "selection_policy": "independent_forest_adaptive",
+  "rho_range_enabled": true,
+  "rho_min": 0.0,
+  "rho_max": 2000.0,
+  "voltage_min_v": 0.001,
+  "quality_status": "ADVERTENCIA_SOPORTE_O_CALIDAD"
+}

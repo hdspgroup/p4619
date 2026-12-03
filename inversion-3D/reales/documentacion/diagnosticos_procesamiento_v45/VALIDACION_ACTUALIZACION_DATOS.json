@@ -1,0 +1,59 @@
+{
+  "validation": [
+    {
+      "job": 827,
+      "hashes": "PASS",
+      "notebook_celdas_0_2": "PASS CPU",
+      "range": "PASS",
+      "independent_forest_subset": "PASS",
+      "no_new_data_relative_reference": "PASS",
+      "uncertainty": "PASS"
+    },
+    {
+      "job": 828,
+      "hashes": "PASS",
+      "notebook_celdas_0_2": "PASS CPU",
+      "range": "PASS",
+      "independent_forest_subset": "PASS",
+      "no_new_data_relative_reference": "PASS",
+      "uncertainty": "PASS"
+    },
+    {
+      "job": 829,
+      "hashes": "PASS",
+      "notebook_celdas_0_2": "PASS CPU",
+      "range": "PASS",
+      "independent_forest_subset": "PASS",
+      "no_new_data_relative_reference": "PASS",
+      "uncertainty": "PASS"
+    },
+    {
+      "job": 830,
+      "hashes": "PASS",
+      "notebook_celdas_0_2": "PASS CPU",
+      "range": "PASS",
+      "independent_forest_subset": "PASS",
+      "no_new_data_relative_reference": "PASS",
+      "uncertainty": "PASS"
+    },
+    {
+      "job": 843,
+      "hashes": "PASS",
+      "notebook_celdas_0_2": "PASS CPU",
+      "range": "PASS",
+      "independent_forest_subset": "PASS",
+      "no_new_data_relative_reference": "PASS",
+      "uncertainty": "PASS"
+    },
+    {
+      "job": 844,
+      "hashes": "PASS",
+      "notebook_celdas_0_2": "PASS CPU",
+      "range": "PASS",
+      "independent_forest_subset": "PASS",
+      "no_new_data_relative_reference": "PASS",
+      "uncertainty": "PASS"
+    }
+  ],
+  "gpu_inversions": "pending"
+}

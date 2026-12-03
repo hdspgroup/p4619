@@ -1,0 +1,17 @@
+{
+  "old_n": 5570,
+  "new_n": 5558,
+  "old_sources": 168,
+  "new_sources": 161,
+  "common": 5049,
+  "old_not_selected": 521,
+  "new_selected": 509,
+  "old_rhoa_above_2000": 103,
+  "new_rhoa_above_2000": 0,
+  "old_max": 1506025.8527410005,
+  "new_min": 1.2495121358484618,
+  "new_max": 1985.5846790413395,
+  "std_common_identical": true,
+  "old_quarantine": 55,
+  "new_quarantine": 56
+}

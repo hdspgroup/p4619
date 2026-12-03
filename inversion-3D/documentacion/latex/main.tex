@@ -1,0 +1,245 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Lato}
+\setmonofont{DejaVu Sans Mono}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,float,xcolor,hyperref,fancyhdr,titlesec,microtype,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{navy}{HTML}{17364D}
+\definecolor{teal}{HTML}{176E70}
+\definecolor{muted}{HTML}{596C7A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={TRE 3D - Monografía técnica}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\textcolor{muted}{TRE 3D | Documentación científica}}\fancyhead[R]{\small\sffamily\textcolor{muted}{Diciembre 2026}}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{.35pt}
+\titleformat{\section}{\Large\sffamily\bfseries\color{navy}}{\thesection}{.7em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{teal}}{\thesubsection}{.6em}{}
+\renewcommand{\contentsname}{Contenido}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabla}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\renewcommand{\arraystretch}{1.22}
+\setlength{\emergencystretch}{3em}\setlength{\tabcolsep}{5pt}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}
+\vspace*{15mm}{\color{teal}\rule{\linewidth}{2pt}}\par\vspace{9mm}
+{\sffamily\large\color{teal} MONOGRAFÍA TÉCNICA Y METODOLÓGICA}\par\vspace{15mm}
+{\sffamily\bfseries\Huge\color{navy} Modelamiento directo e inversión eléctrica tridimensional diferenciable}\par\vspace{8mm}
+{\Large\color{muted} Parametrizaciones por celda, campos neuronales y redes convolucionales guiadas por la física}\par\vspace{18mm}
+\begin{tikzpicture}[node distance=6mm, every node/.style={font=\sffamily\small,align=center}, block/.style={draw=teal,rounded corners=2pt,minimum height=13mm,text width=32mm}]
+\node[block] (a) {Física y datos};\node[block,right=of a] (b) {Parametrización};\node[block,right=of b] (c) {Optimización};\node[block,right=of c] (d) {Evaluación};\draw[-{Stealth},teal,thick] (a)--(b);\draw[-{Stealth},teal,thick] (b)--(c);\draw[-{Stealth},teal,thick] (c)--(d);
+\end{tikzpicture}\par\vfill
+{\sffamily\large\textbf{Repositorio:} \texttt{inversion-3D}}\par
+37 notebooks incluidos | Código y salidas originales preservados\par
+Diciembre de 2026\par\vspace{5mm}
+{\small\color{muted} Documento elaborado a partir del código y las ejecuciones suministradas. No constituye una nueva campaña de inversiones ni una validación de CUDA. Autoría y afiliación del desarrollo: consultar los archivos fuente y confirmar antes de publicación.}
+\end{titlepage}\tableofcontents\clearpage
+\section{Introducción y alcance}
+El objetivo del repositorio es desarrollar y evaluar la inversión TRE 3D a partir de un operador directo diferenciable. Se conservan 23 notebooks sintéticos (incluidas todas las pruebas iniciales del operador), 12 inversiones de campo y dos notebooks de procesamiento. La clasificación es física y metodológica: no se separan los experimentos por su fecha de desarrollo. Cada notebook es una unidad de evidencia y conserva sus bytes originales. No se incorporan resultados simulados para reemplazar ejecuciones ausentes.
+
+La cadena de trabajo es: diseño de la geometría, solución del problema directo, validación del gradiente, parametrización, inversión, análisis del ajuste y evaluación espacial. En campo se incorpora el procesamiento instrumental. La no unicidad de la inversión obliga a interpretar las resistividades recuperadas a la luz de la geometría, la cobertura y la regularización; una curva de convergencia no demuestra por sí sola una interpretación geológica correcta.
+\section{Fundamentos físicos y formulación matemática}
+
+\subsection{Problema directo y variable de inversión}
+La resistividad eléctrica $\rho>0$ y la conductividad $\sigma=1/\rho$ se vinculan mediante la variable de inversión $m=\ln\rho$, de modo que $\sigma=\exp(-m)$. En condiciones de corriente continua, el potencial $u$ satisface
+\begin{equation}\nabla\cdot(\sigma\nabla u)=-q,\qquad A(\sigma)u=q_h.\end{equation}
+La segunda ecuación corresponde a la discretización nodal con condiciones de frontera Robin de la implementación SimPEG modificada. La respuesta medida es una diferencia de potencial normalizada por corriente, con la convención de signo del procesamiento. La resistividad aparente es una transformación geométrica de esa resistencia, no la resistividad verdadera de una celda. En la formulación común el operador físico trabaja en doble precisión; las redes estandarizadas utilizan FP32 y convierten el modelo a FP64.
+
+\subsection{Reciprocidad y diferenciación}
+Para una base de inyecciones $E$ y una matriz nodal $A$, se define $U=A^{-1}E$ y $T=E^TU$. Cada dato dipolo--dipolo se forma con la combinación
+\begin{equation}F_i(m)=T_{M,A}-T_{N,A}-T_{M,B}+T_{N,B}.\end{equation}
+En polo--polo, los retornos remotos se representan por índices -1 y aportan cero a la proyección; no se agrega un electrodo ficticio. El operador de campo usa una base de referencia común, mientras que el sintético usa una base de polos e índices. Para una perturbación $\delta m$, $\delta\sigma=-\sigma\odot\delta m$ y
+\begin{equation}\delta U=-A^{-1}(\delta A)U,\qquad \delta T=-U^T(\delta A)U.\end{equation}
+La segunda identidad supone el sistema simétrico de esta implementación. Permite evaluar JVP y VJP sin almacenar un Jacobiano denso global. El gradiente en parámetros se obtiene por la regla de la cadena. Los módulos \texttt{ert\_\allowbreak{}sintetico.py}, \texttt{ert\_\allowbreak{}reciproco.py} y \texttt{regularizacion\_\allowbreak{}estable.py} implementan esas proyecciones y productos. El PCG opera sobre matrices dispersas, con precondicionamiento diagonal y posibilidad de reutilizar el estado inicial; los parches se conservan, no se reinstalan automáticamente.
+
+\subsection{Pérdidas de los experimentos estandarizados}
+Dados $N$ datos observados $d_i$ e incertidumbres positivas $s_i$, los residuos normalizados son $e_i=(F_i(m)-d_i)/s_i$. Las pérdidas WLS y Huber son
+\begin{align}\phi_d^{\mathrm{WLS}}&=\frac{1}{2N}\sum_i e_i^2,\\
+\phi_d^{\mathrm{Huber}}&=\frac1N\sum_i h_\delta(e_i),&
+h_\delta(e)&=\begin{cases}e^2/2,&|e|\le\delta,\\\delta(|e|-\delta/2),&|e|>\delta.\end{cases}\end{align}
+Se usa $\delta=1$ en los protocolos estandarizados. La derivada $\psi$ es $e$ para WLS y $\operatorname{clip}(e,-\delta,\delta)$ para Huber. Así $g_d=J_F^T[\psi(e)/(Ns)]$. Huber limita la influencia de residuos grandes, pero no garantiza un mejor modelo geológico ni un menor $\chi^2$. La métrica $\chi^2=N^{-1}\sum_i e_i^2$ es común; la RPE global de datos, cuando así se define, es $100\|F-d\|_2/\|d\|_2$. No confundir el error de datos con el error respecto a una verdad sintética.
+
+\subsection{Regularización espacial estandarizada}
+El objetivo en parámetros es $\Phi(\theta)=\phi_d(F(m(\theta)))+\beta\phi_m(m(\theta))$. El módulo \texttt{ModelRegularizer} define $\phi_m=\phi_s+\phi_X+\phi_Y+\phi_Z$. Con volúmenes efectivos $V_j$, volumen total $V$ y sensibilidad inicial $S_j$, se tiene
+\begin{align}
+\bar m&=\frac{\sum_{j\in\mathrm{core}}V_jm_j}{\sum_{j\in\mathrm{core}}V_j},&w_j&=1+\frac{3S_{\mathrm{med}}}{S_j+S_{\mathrm{med}}},\\
+\phi_s&=\frac{\alpha_s}{2V}\sum_j V_jw_j(m_j-\bar m)^2,\\
+\phi_a&=\frac1{2V}\sum_{(i,j)\in\mathcal E_a}\frac{V_i+V_j}{2}\left(\frac{L_a}{\Delta_a}\right)^2(m_j-m_i)^2.
+\end{align}
+La media depende del modelo actual: no es un modelo de referencia externo. La sensibilidad pondera smallness; el término por aristas es anisótropo. Las longitudes $L_X=L_Y=4s_e$ y $L_Z=2.5s_e$ se relacionan con el espaciamiento de referencia $s_e$, no con una resolución garantizada. La derivada de la media y los productos Hessiano-vector están implementados explícitamente en el módulo. Estos términos no reemplazan las penalizaciones de orden superior, Charbonnier o TV de las otras estrategias.
+
+\subsection{Optimización y criterios de parada}
+La estimación inicial de $\beta$ usa una razón aproximada de curvaturas de datos y regularización en el espacio del modelo (potencia, ocho pasos), no una razón espectral en el espacio de pesos. La continuación comprueba mesetas, ajuste insuficiente, presupuesto y diagnósticos espaciales; véase \texttt{politica\_\allowbreak{}beta.py}. El descenso L-BFGS sobre pesos usa memoria limitada y búsqueda Armijo, con control de cambio máximo en $m$. Al cambiar $\beta$ se reinicia la memoria. No comparar directamente el valor total del objetivo entre etapas de $\beta$ diferente. En los experimentos con presupuesto extendido se permiten hasta 600 aceptaciones y 900 evaluaciones físicas; en los demás, típicamente 300 y 450. Agotar presupuesto o terminar por Armijo no prueba convergencia al mínimo.
+\section{Validación del operador diferenciable}
+Los notebooks 01 y 02 son pruebas distintas y complementarias. El 01, en modo smoke, usa 696 observaciones, 108 fuentes y una malla de 2720 celdas (2514 activas). El 02 usa una serpentina de 96 electrodos, cinco pasadas, 9120 datos polo--polo y 4560 pares recíprocos. Se comparan SimPEG vanilla y la implementación Torch con el mismo problema discretizado. Los errores relativos corresponden a normas $L_2$ salvo la derivada direccional; los pasos finitos son 0.1 y 1 $\Omega$ m respectivamente.
+\begin{longtable}{@{}lrr@{}}
+\toprule
+Prueba & Notebook 01 & Notebook 02 \\ \midrule
+\endfirsthead
+\toprule
+Prueba & Notebook 01 & Notebook 02 \\ \midrule
+\endhead
+Forward homogéneo / voltaje & $3.86\times10^{-16}$ & $9.61\times10^{-15}$ \\
+Forward heterogéneo & — & $8.68\times10^{-15}$ \\
+Gradiente frente a Jtvec & $9.31\times10^{-16}$ & $3.07\times10^{-14}$ \\
+Derivada direccional & $2.35\times10^{-9}$ & $1.26\times10^{-6}$ \\
+Reciprocidad & — & $2.86\times10^{-16}$ \\
+\bottomrule
+\end{longtable}
+El notebook 02 registra PASS de núcleo, Jtvec y diferencias finitas. Estas cifras evidencian concordancia de implementaciones sobre los casos evaluados, no una demostración de exactitud de la PDE continua ni del backend CUDA. Los archivos de resultados exportados en esas ejecuciones no están incluidos; las cifras y gráficos sí permanecen incrustados.
+\begin{figure}[H]\centering\includegraphics[width=.8\linewidth,height=.43\textheight,keepaspectratio]{figuras/geometria.png}\caption{Geometría de 96 electrodos en serpentina, salida original del notebook 02.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.72\linewidth,height=.43\textheight,keepaspectratio]{figuras/reciprocidad.png}\caption{Comparación recíproca del caso polo--polo, salida original del notebook 02.}\end{figure}
+\section{Aceleración y pruebas numéricas}
+El backend GPU ADERT contiene código de ensamblaje y solver, parches, instalador, restauración y pruebas. No se debe instalar encima de un entorno científico funcional sin comprobar las versiones. El repositorio también conserva tres documentos virtuales como Python plano: un benchmark PCG optimizado CUDA, una prueba Job 828 de precondicionador/warm start y una inversión de diagnóstico Job 828. No se confunden con notebooks ejecutados. El benchmark depende de un solver optimizado no suministrado; los otros dos requieren datos y entorno específicos.
+
+Durante esta reorganización se ejecutaron dos pruebas ligeras de CPU. La matriz SPD artificial verifica el operador indexado y dualidad; el mock de geometría valida índices, tamaños y modelos, no la malla SimPEG real. La diferenciación de las pérdidas se comprueba con autograd; la regularización se compara con su HVP. Los campos neuronales y U-Net se prueban con una salida de 10 por 50 por 50. El par tensorial estandarizado L-BFGS no está presente, por lo que sus pruebas de parametrización y entrenamiento lineal se omiten explícitamente.
+\begin{longtable}{@{}lr@{}}
+\toprule
+Prueba CPU & Error relativo \\ \midrule
+\endfirsthead
+\toprule
+Prueba CPU & Error relativo \\ \midrule
+\endhead
+Predicción indexada & $9.32\times10^{-16}$ \\
+JVP frente a diferencias finitas & $5.52\times10^{-11}$ \\
+Dualidad JVP/VJP & $7.06\times10^{-16}$ \\
+Gradiente de regularización & $1.16\times10^{-16}$ \\
+\bottomrule
+\end{longtable}
+Los scripts y JSON de reejecución se incluyen. No se ejecutaron pruebas de CUDA ni inversiones físicas nuevas. La auditoría suministrada se mantiene como evidencia diferenciada de las comprobaciones realizadas aquí.
+\section{Parametrizaciones del problema inverso}
+\subsection{Inversión directa: notebooks 03--05}
+En la inversión por celda, la variable $m$ contiene los parámetros libres de resistividad; se ajusta mediante Adam con restricciones de rango y regularización propia del caso. El notebook 03 usa TreeMesh, 2256 parámetros activos, fondo de 100 y anomalía de 20 $\Omega$ m; arranca en 10 $\Omega$ m y realiza 320 iteraciones. El error de datos baja de 89.71\% a 0.839\%, pero la resistividad media de la anomalía recuperada es 45.45 $\Omega$ m frente a 20 $\Omega$ m verdaderos. El 04 evalúa capas y el 05 una inclusión; las penalizaciones de orden superior y L1 no son equivalentes a la regularización estandarizada H1. Los 03--05 directos L-BFGS del catálogo de funciones no están en la entrega y no se inventan.
+
+\subsection{Campos neuronales: notebooks 06--11}
+Un MLP de coordenadas representa $m(\mathbf x)=g_\theta(\gamma(\mathbf x))$ con codificación posicional Fourier, es decir, senos y cosenos de coordenadas escaladas. Se optimizan parámetros de la red, no etiquetas de resistividad. Los notebooks 06 y 07 usan Adam y decaimiento de tasa; los 08--11 comparan Huber y WLS con L-BFGS y regularización espacial común. La prueba CPU de las arquitecturas estandarizadas da 89729 y 205249 parámetros para capas y esfera, respectivamente. La inicialización de nivel homogéneo no equivale a un modelo geológico de referencia.
+
+\subsection{U-Net 3D: notebooks 12--23}
+Los experimentos PP 12 y 14 usan Adam y un generador convolucional de entrada de ruido fijo. Los DD 13 y 15 emplean un generador de 5608353 parámetros y una corrección física adicional de 25000 parámetros en la configuración registrada; la red usa AdamW y el campo se actualiza con L-BFGS. Conceptualmente $m=\mathcal C(g_\theta(z)+\Delta m)$, con transformaciones y restricciones propias del notebook. No debe confundirse con una única optimización L-BFGS sobre pesos. Los 16--23 usan la U-Net estandarizada de 1328322 parámetros, canales 16/32/64/128, ocho canales de ruido gaussiano correlacionado y salida nativa en la malla. La física continúa diferenciable a través de la red. El cambio de arquitectura impide atribuir diferencias de resultado exclusivamente al optimizador.
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/conjunta_convergencia.png}\caption{Convergencia del protocolo conjunto DD, notebook 13.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.85\linewidth,height=.43\textheight,keepaspectratio]{figuras/conjunta_modelo.png}\caption{Sección verdadera y recuperada del caso de capas DD conjunto, notebook 13.}\end{figure}
+\section{Diseño experimental sintético}
+La geometría PP facilita el análisis del operador; DD denso incorpora 410874 cuadripolos para los casos 08b/09b internos. En el caso estandarizado de capas MLP se usan 9900 observaciones y 100 electrodos; en esfera MLP y U-Net PP, 9120 datos y 96 electrodos. Las mallas tensoriales comunes son de 50 por 50 por 10 celdas de 1 m. Los modelos estratificados usan 1000/600/300 $\Omega$ m y los casos con inclusión incorporan una esfera de 50 $\Omega$ m. El nombre interno de bloque se conserva por compatibilidad, aunque el notebook se nombra por inclusión. Los modelos verdaderos se usan para sintetizar observaciones y evaluar resultados, no para proporcionar una referencia espacial en inversión de novo.
+
+Las configuraciones están en el catálogo JSON y en las primeras celdas de los notebooks. Los datos sintéticos estandarizados se obtienen con la solución dispersa directa de SimPEG y ruido reproducible según cada caso; para DD hay redundancia, no independencia estadística garantizada. El MLP de capas estandarizado no usa ruido. La simulación e inversión comparten discretización, lo que puede producir inverse crime. Comparar métodos exige controlar ruido, malla, arquitectura y presupuesto.
+\section{Resultados sintéticos}
+Las tablas se derivan de las salidas incrustadas, sin recalcular la inversión. En los protocolos Adam y conjuntos se muestran las métricas del modelo final o seleccionado según su propia implementación. No se completa un campo faltante con un valor estimado. En las variantes estandarizadas se utiliza el JSON final de salida.
+\begin{longtable}{@{}p{.63\textwidth}p{.16\textwidth}p{.13\textwidth}@{}}
+\toprule
+Notebook & RPE datos (\%) & $\chi^2$ \\ \midrule
+\endfirsthead
+\toprule
+Notebook & RPE datos (\%) & $\chi^2$ \\ \midrule
+\endhead
+03\_\allowbreak{}inversion\_\allowbreak{}tensor\_\allowbreak{}3d\_\allowbreak{}adam & 0.839 & — \\
+04\_\allowbreak{}tensor\_\allowbreak{}capas\_\allowbreak{}adam & 0.436 & 0.00184 \\
+05\_\allowbreak{}tensor\_\allowbreak{}capas\_\allowbreak{}inclusion\_\allowbreak{}adam & 3.804 & 0.95660 \\
+06\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}capas\_\allowbreak{}adam & 1.010 & 0.00804 \\
+07\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}esfera\_\allowbreak{}adam & 4.614 & 0.99432 \\
+12\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}pp\_\allowbreak{}adam & 4.847 & 1.00787 \\
+13\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}adamw\_\allowbreak{}lbfgs & 5.008 & 1.00111 \\
+14\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}pp\_\allowbreak{}adam & 4.573 & 1.00074 \\
+15\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}adamw\_\allowbreak{}lbfgs & 5.014 & 1.02463 \\
+\bottomrule
+\end{longtable}
+\begin{longtable}{@{}p{.43\textwidth}p{.09\textwidth}p{.13\textwidth}p{.14\textwidth}p{.12\textwidth}@{}}
+\toprule
+Notebook & Iter. & RPE datos (\%) & RPE modelo (\%) & $\chi^2$ \\ \midrule
+\endfirsthead
+\toprule
+Notebook & Iter. & RPE datos (\%) & RPE modelo (\%) & $\chi^2$ \\ \midrule
+\endhead
+08\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}capas\_\allowbreak{}huber\_\allowbreak{}lbfgs & 600 & 0.11 & 12.32 & 0.000068 \\
+09\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}capas\_\allowbreak{}wls\_\allowbreak{}lbfgs & 600 & 0.15 & 12.33 & 0.000098 \\
+10\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}esfera\_\allowbreak{}huber\_\allowbreak{}lbfgs & 300 & 4.95 & 14.48 & 1.00951 \\
+11\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}esfera\_\allowbreak{}wls\_\allowbreak{}lbfgs & 300 & 4.79 & 15.14 & 1.00128 \\
+16\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}pp\_\allowbreak{}huber\_\allowbreak{}lbfgs & 300 & 5.64 & 15.28 & 1.01933 \\
+17\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}pp\_\allowbreak{}wls\_\allowbreak{}lbfgs & 300 & 4.98 & 13.77 & 1.00643 \\
+18\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & 300 & 5.43 & 12.87 & 1.05333 \\
+19\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & 600 & 5.06 & 12.64 & 1.00654 \\
+20\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}pp\_\allowbreak{}huber\_\allowbreak{}lbfgs & 600 & 5.83 & 19.12 & 1.06915 \\
+21\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}pp\_\allowbreak{}wls\_\allowbreak{}lbfgs & 300 & 5.80 & 15.46 & 1.02158 \\
+22\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & 300 & 5.92 & 14.12 & 1.30604 \\
+23\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & 600 & 5.43 & 13.50 & 1.07360 \\
+\bottomrule
+\end{longtable}
+En las variantes ruidosas estandarizadas, $\chi^2$ se sitúa entre 1.001 y 1.306; el error de modelo varía entre aproximadamente 12.3\% y 19.1\% incluyendo los casos sin ruido. La discrepancia casi nula en capas MLP no significa recuperación exacta. El presupuesto extendido de ciertas variantes impide comparar beneficios como si todas hubieran utilizado igual costo. En los modelos con esfera, los errores espaciales y cortes recuperados deben evaluarse además de la métrica de datos.
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/wls_convergencia.png}\caption{Curvas originales de la inversión U-Net DD de capas WLS, notebook 19.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/wls_modelo.png}\caption{Cortes del modelo recuperado y verdadero, notebook 19.}\end{figure}
+\section{Procesamiento de datos de campo V5.0}
+Los seis levantamientos corresponden a los Jobs 827, 828, 829, 830, 843 y 844. El flujo recibe archivos IV, Q, log, chequeos de electrodos y KML del FlashRES-Universal 96. Se comprueban seriales e identificadores, unidades, geometría, calidad instrumental y valores finitos. Se proyectan coordenadas a EPSG:9377 con $Z=0$; no se interpreta topografía a partir de ese valor. Para la convención de datos vigente,
+\begin{align}R&=-(V_M-V_N)/I,\\G&=\frac{1/r_{AM}-1/r_{AN}-1/r_{BM}+1/r_{BN}}{2\pi},\quad\rho_a=R/G.\end{align}
+El rango de resistividad aparente positiva hasta 2000 $\Omega$ m es un filtro experimental, no una ley física. El procesador evalúa 36 combinaciones de umbrales Q, corriente y potencial mínimo. La selección incorpora reciprocidad, repetibilidad, cobertura y representatividad; la separación por fuentes AB no orientadas no es una validación externa completamente independiente. Se usa detección robusta local por mediana y MAD de $\log_{10}\rho_a$, reglas de cuarentena y selección de bosques de diferencias de potencial por inyección. La incertidumbre empírica de resistencia se aproxima mediante $s_R=\sqrt{a^2+b^2R^2}$, con correcciones individuales según el protocolo. La independencia algebraica de diferencias de potencial no garantiza independencia estadística. El módulo de covarianza se conserva, pero las inversiones actuales usan incertidumbres diagonales, no una matriz completa de covarianza.
+
+Los módulos \texttt{procesamiento\_\allowbreak{}core.py}, \texttt{procesamiento\_\allowbreak{}v50.py}, \texttt{adaptativo.py} y \texttt{covarianza.py} contienen la implementación. Se incluyen los archivos originales y procesados, configuraciones, manifiestos por Job y el manual de procesamiento; los notebooks local y Colab permanecen sin ejecutar por decisión del usuario.
+\section{Inversión y resultados de campo}
+Las doce inversiones V5.0 usan U-Net, física recíproca, regularización común y L-BFGS. Los pares Huber y WLS no usan un modelo geológico externo. Se conservan los resultados de referencia suministrados, con curvas, auditorías, PNG y SVG. La tabla utiliza \texttt{metricas\_\allowbreak{}comparativas.json} por Job; $\chi^2$ es medio, y RPE corresponde al error global L2 de los datos. No se dispone de verdad de resistividad de campo.
+\begin{longtable}{@{}lrrrrr@{}}
+\toprule
+Job & N & $\chi^2$ H & $\chi^2$ W & RPE H (\%) & RPE W (\%) \\ \midrule
+\endfirsthead
+\toprule
+Job & N & $\chi^2$ H & $\chi^2$ W & RPE H (\%) & RPE W (\%) \\ \midrule
+\endhead
+827 & 10192 & 32.01 & 12.83 & 19.52 & 17.73 \\
+828 & 8309 & 246.69 & 151.96 & 13.03 & 13.62 \\
+829 & 3706 & 25.06 & 13.05 & 17.94 & 19.92 \\
+830 & 5062 & 84.08 & 20.27 & 23.70 & 26.21 \\
+843 & 13788 & 40.22 & 23.05 & 25.97 & 35.15 \\
+844 & 20859 & 50.68 & 23.78 & 17.03 & 18.68 \\
+\bottomrule
+\end{longtable}
+WLS reduce el desajuste cuadrático normalizado en los seis pares registrados, pero Huber ofrece menor RPE global en varios casos. No hay garantía de que una pérdida sea geológicamente mejor. Job 828 presenta $\chi^2$ elevado para las dos pérdidas; deben investigarse incertidumbres, respuesta por inyección/receptor, geometría, error de modelamiento y capacidad de representación antes de aceptar el resultado. El desajuste no se elimina aumentando artificialmente las incertidumbres. El contraste en profundidad y los límites de resistividad deben evaluarse junto a las figuras y auditorías.
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/real_modelo.png}\caption{Cortes de la inversión Job 827 Huber, salida original del notebook real 01.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/real_ajuste.png}\caption{Comparación observado/predicho Job 827 Huber, salida original.}\end{figure}
+\section{Reproducibilidad, limitaciones y conclusiones}
+El entorno e2e registrado usa Python 3.12.4, PyTorch 2.4.0+cu121, NumPy 1.26.4, SciPy 1.17.1, SimPEG 0.18.1 modificado, discretize 0.10.0 modificado y pymatsolver 0.4.0. Se conserva el entorno Windows/CPU por separado. No se comprobó una instalación limpia. Consultar el README, las instrucciones de backend y el archivo de entorno; abrir cada rama desde su propia raíz para evitar colisión de módulos. Los nombres de ejecución internos permanecen estables, aunque los nombres externos de notebook se renumeraron. Las pruebas de integridad verifican el hash completo, incluido el estado de las celdas y los outputs. Se incluyen 816 salidas de notebook, con 245 PNG incrustados (conteo de objetos de salida, no de resultados independientes).
+
+No se incluyen los ocho notebooks reales excluidos por el usuario. No se dispone de los seis AdamW estandarizados ni de los pesos, VTI y NPZ completos de todas las ejecuciones; los resultados existentes no se vuelven a calcular ni se inventan. Las referencias de procesamiento V4.x se mantienen para comparación de datos. Las pruebas ligeras CPU no demuestran aceleración GPU ni exactitud de todas las configuraciones. Los tres scripts de diagnóstico recuperados no se ejecutaron. Antes de publicar, verificar los permisos de los datos y licencias de componentes.
+
+La evidencia apoya la consistencia del operador diferenciable en los casos validados y demuestra la viabilidad de diferentes parametrizaciones. Las comparaciones aún están condicionadas por mallas, pérdida, ruido y costo. La selección de una estrategia para interpretación real necesita control experimental, incertidumbre y evaluación espacial. La contribución de la reorganización es conservar todas las pruebas y distinguir las formulaciones sin modificar resultados científicos.
+\section{Anexo: inventario y fuentes internas}
+\begin{longtable}{@{}p{.46\textwidth}p{.26\textwidth}p{.11\textwidth}p{.09\textwidth}@{}}
+\toprule
+Ruta / notebook & Metodología & Cód. / ejec. & Outputs \\ \midrule
+\endfirsthead
+\toprule
+Ruta / notebook & Metodología & Cód. / ejec. & Outputs \\ \midrule
+\endhead
+\raggedright reales/01\_\allowbreak{}job827\_\allowbreak{}huber\_\allowbreak{}lbfgs & Job 827 / U-Net / HUBER-LBFGS & 16/16 & 26 \\
+\raggedright reales/02\_\allowbreak{}job827\_\allowbreak{}wls\_\allowbreak{}lbfgs & Job 827 / U-Net / WLS-LBFGS & 16/16 & 27 \\
+\raggedright reales/03\_\allowbreak{}job828\_\allowbreak{}huber\_\allowbreak{}lbfgs & Job 828 / U-Net / HUBER-LBFGS & 16/16 & 26 \\
+\raggedright reales/04\_\allowbreak{}job828\_\allowbreak{}wls\_\allowbreak{}lbfgs & Job 828 / U-Net / WLS-LBFGS & 16/16 & 26 \\
+\raggedright reales/05\_\allowbreak{}job829\_\allowbreak{}huber\_\allowbreak{}lbfgs & Job 829 / U-Net / HUBER-LBFGS & 16/16 & 27 \\
+\raggedright reales/06\_\allowbreak{}job829\_\allowbreak{}wls\_\allowbreak{}lbfgs & Job 829 / U-Net / WLS-LBFGS & 16/16 & 27 \\
+\raggedright reales/07\_\allowbreak{}job830\_\allowbreak{}huber\_\allowbreak{}lbfgs & Job 830 / U-Net / HUBER-LBFGS & 16/16 & 27 \\
+\raggedright reales/08\_\allowbreak{}job830\_\allowbreak{}wls\_\allowbreak{}lbfgs & Job 830 / U-Net / WLS-LBFGS & 16/16 & 27 \\
+\raggedright reales/09\_\allowbreak{}job843\_\allowbreak{}huber\_\allowbreak{}lbfgs & Job 843 / U-Net / HUBER-LBFGS & 16/16 & 29 \\
+\raggedright reales/10\_\allowbreak{}job843\_\allowbreak{}wls\_\allowbreak{}lbfgs & Job 843 / U-Net / WLS-LBFGS & 16/16 & 30 \\
+\raggedright reales/11\_\allowbreak{}job844\_\allowbreak{}huber\_\allowbreak{}lbfgs & Job 844 / U-Net / HUBER-LBFGS & 16/16 & 26 \\
+\raggedright reales/12\_\allowbreak{}job844\_\allowbreak{}wls\_\allowbreak{}lbfgs & Job 844 / U-Net / WLS-LBFGS & 16/16 & 26 \\
+\raggedright reales/procesamiento/01\_\allowbreak{}procesamiento\_\allowbreak{}v50\_\allowbreak{}local & Procesamiento V5.0 & 1/0 & 0 \\
+\raggedright reales/procesamiento/02\_\allowbreak{}procesamiento\_\allowbreak{}v50\_\allowbreak{}colab & Procesamiento V5.0 & 12/0 & 0 \\
+\raggedright sinteticos/01\_\allowbreak{}forward\_\allowbreak{}torch\_\allowbreak{}simpeg & Validación directa & 13/13 & 18 \\
+\raggedright sinteticos/02\_\allowbreak{}forward\_\allowbreak{}serpentina\_\allowbreak{}96 & Validación serpentina PP & 23/23 & 32 \\
+\raggedright sinteticos/03\_\allowbreak{}inversion\_\allowbreak{}tensor\_\allowbreak{}3d\_\allowbreak{}adam & Tensor / Adam & 17/17 & 23 \\
+\raggedright sinteticos/04\_\allowbreak{}tensor\_\allowbreak{}capas\_\allowbreak{}adam & Tensor / Adam & 20/20 & 26 \\
+\raggedright sinteticos/05\_\allowbreak{}tensor\_\allowbreak{}capas\_\allowbreak{}inclusion\_\allowbreak{}adam & Tensor / Adam & 20/20 & 26 \\
+\raggedright sinteticos/06\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}capas\_\allowbreak{}adam & MLP / Adam & 20/20 & 25 \\
+\raggedright sinteticos/07\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}esfera\_\allowbreak{}adam & MLP / Adam & 20/20 & 25 \\
+\raggedright sinteticos/08\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}capas\_\allowbreak{}huber\_\allowbreak{}lbfgs & MLP / HUBER-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/09\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}capas\_\allowbreak{}wls\_\allowbreak{}lbfgs & MLP / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/10\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}esfera\_\allowbreak{}huber\_\allowbreak{}lbfgs & MLP / HUBER-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/11\_\allowbreak{}neural\_\allowbreak{}field\_\allowbreak{}esfera\_\allowbreak{}wls\_\allowbreak{}lbfgs & MLP / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/12\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}pp\_\allowbreak{}adam & U-Net PP / Adam & 22/22 & 29 \\
+\raggedright sinteticos/13\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}adamw\_\allowbreak{}lbfgs & U-Net DD + corrección / AdamW-LBFGS & 30/30 & 43 \\
+\raggedright sinteticos/14\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}pp\_\allowbreak{}adam & U-Net PP / Adam & 22/22 & 32 \\
+\raggedright sinteticos/15\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}adamw\_\allowbreak{}lbfgs & U-Net DD + corrección / AdamW-LBFGS & 30/30 & 45 \\
+\raggedright sinteticos/16\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}pp\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net / HUBER-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/17\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}pp\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/18\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net / HUBER-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/19\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/20\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}pp\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net / HUBER-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/21\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}pp\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/22\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net / HUBER-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/23\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net / WLS-LBFGS & 9/9 & 14 \\
+\bottomrule
+\end{longtable}
+\textbf{Fuentes primarias:} notebooks incluidos; módulos de \texttt{sinteticos/inversion}, \texttt{reales/inversion}, \texttt{DC\_\allowbreak{}torch} y \texttt{GPU\_\allowbreak{}ADERT}; JSON de resultados de referencia V3 y módulos de procesamiento V5.0. El archivo \texttt{CONFIGURACIONES\_\allowbreak{}EXPERIMENTOS.json} registra los parámetros localizados en las celdas iniciales y las métricas extraídas. \texttt{INVENTARIO\_\allowbreak{}EXPERIMENTOS.csv} incluye SHA-256; \texttt{MATRIZ\_\allowbreak{}METODOLOGICA.csv} vincula los métodos con los resultados; \texttt{figuras/PROCEDENCIA.csv} identifica celda y output de cada figura. No se agregan referencias bibliográficas no verificadas. Las expresiones se vinculan a la implementación y no se presentan como una revisión bibliográfica externa.
+\end{document}

@@ -1,0 +1,38 @@
+﻿ruta,metodologia,rol,estado,presupuesto_iter,presupuesto_evaluaciones,perdida,chi2,rpe_datos_pct,rpe_modelo_pct,iteracion_metrica,fuente_metricas
+reales/notebooks/01_job827_huber_lbfgs.ipynb,Job 827 / U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,"""HUBER""",32.01130071449365,19.51888477593071,,300,reales/documentacion/resultados_referencia_V3/01_Job827/metricas_comparativas.json
+reales/notebooks/02_job827_wls_lbfgs.ipynb,Job 827 / U-Net / WLS-LBFGS,principal,Ejecutado,300,450,"""WLS""",12.834696670711587,17.728806878196558,,300,reales/documentacion/resultados_referencia_V3/01_Job827_WLS/metricas_comparativas.json
+reales/notebooks/03_job828_huber_lbfgs.ipynb,Job 828 / U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,"""HUBER""",246.69083173392517,13.028732067799528,,300,reales/documentacion/resultados_referencia_V3/02_Job828/metricas_comparativas.json
+reales/notebooks/04_job828_wls_lbfgs.ipynb,Job 828 / U-Net / WLS-LBFGS,principal,Ejecutado,300,450,"""WLS""",151.96171320159547,13.619410474378459,,300,reales/documentacion/resultados_referencia_V3/02_Job828_WLS/metricas_comparativas.json
+reales/notebooks/05_job829_huber_lbfgs.ipynb,Job 829 / U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,"""HUBER""",25.06285676834232,17.94162747270905,,300,reales/documentacion/resultados_referencia_V3/03_Job829/metricas_comparativas.json
+reales/notebooks/06_job829_wls_lbfgs.ipynb,Job 829 / U-Net / WLS-LBFGS,principal,Ejecutado,300,450,"""WLS""",13.050919846450771,19.919287347653263,,300,reales/documentacion/resultados_referencia_V3/03_Job829_WLS/metricas_comparativas.json
+reales/notebooks/07_job830_huber_lbfgs.ipynb,Job 830 / U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,"""HUBER""",84.07874769516489,23.704210939014857,,300,reales/documentacion/resultados_referencia_V3/04_Job830/metricas_comparativas.json
+reales/notebooks/08_job830_wls_lbfgs.ipynb,Job 830 / U-Net / WLS-LBFGS,principal,Ejecutado,300,450,"""WLS""",20.272855273780447,26.207983234453664,,300,reales/documentacion/resultados_referencia_V3/04_Job830_WLS/metricas_comparativas.json
+reales/notebooks/09_job843_huber_lbfgs.ipynb,Job 843 / U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,"""HUBER""",40.224199249484066,25.968273946167987,,300,reales/documentacion/resultados_referencia_V3/05_Job843/metricas_comparativas.json
+reales/notebooks/10_job843_wls_lbfgs.ipynb,Job 843 / U-Net / WLS-LBFGS,principal,Ejecutado,300,450,"""WLS""",23.05184769621497,35.14977004158446,,300,reales/documentacion/resultados_referencia_V3/05_Job843_WLS/metricas_comparativas.json
+reales/notebooks/11_job844_huber_lbfgs.ipynb,Job 844 / U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,"""HUBER""",50.67624850490143,17.03163777166118,,300,reales/documentacion/resultados_referencia_V3/06_Job844/metricas_comparativas.json
+reales/notebooks/12_job844_wls_lbfgs.ipynb,Job 844 / U-Net / WLS-LBFGS,principal,Ejecutado,300,450,"""WLS""",23.78303749439548,18.67776721629734,,300,reales/documentacion/resultados_referencia_V3/06_Job844_WLS/metricas_comparativas.json
+reales/procesamiento/01_procesamiento_v50_local.ipynb,Procesamiento V5.0,principal,Sin ejecutar,,,,,,,,
+reales/procesamiento/02_procesamiento_v50_colab.ipynb,Procesamiento V5.0,principal,Sin ejecutar,,,,,,,,
+sinteticos/notebooks/01_forward_torch_simpeg.ipynb,Validación directa,principal,Ejecutado,,,,,,,,
+sinteticos/notebooks/02_forward_serpentina_96.ipynb,Validación serpentina PP,principal,Ejecutado,,,,,,,,
+sinteticos/notebooks/03_inversion_tensor_3d_adam.ipynb,Tensor / Adam,principal,Ejecutado,40 / 320,,,,0.8392140674323465,,,salida incrustada
+sinteticos/notebooks/04_tensor_capas_adam.ipynb,Tensor / Adam,principal,Ejecutado,50 / 360,,,0.001844,0.436407,,,salida incrustada
+sinteticos/notebooks/05_tensor_capas_inclusion_adam.ipynb,Tensor / Adam,principal,Ejecutado,80 / 600,,,0.956604,3.803885,,,salida incrustada
+sinteticos/notebooks/06_neural_field_capas_adam.ipynb,MLP / Adam,principal,Ejecutado,50 / 800,,,0.008038,1.009736,,,salida incrustada
+sinteticos/notebooks/07_neural_field_esfera_adam.ipynb,MLP / Adam,principal,Ejecutado,120 / 1000,,,0.994319,4.61409,,,salida incrustada
+sinteticos/notebooks/08_neural_field_capas_huber_lbfgs.ipynb,MLP / HUBER-LBFGS,principal,Ejecutado,600,900,'HUBER',6.800741796068607e-05,0.11250345679086828,12.3206792631062,600,JSON de salida incrustada
+sinteticos/notebooks/09_neural_field_capas_wls_lbfgs.ipynb,MLP / WLS-LBFGS,principal,Ejecutado,600,900,'WLS',9.803084535548573e-05,0.15225144650032096,12.33121471550624,600,JSON de salida incrustada
+sinteticos/notebooks/10_neural_field_esfera_huber_lbfgs.ipynb,MLP / HUBER-LBFGS,principal,Ejecutado,300,450,'HUBER',1.0095095056474659,4.949341812630474,14.4768070960819,300,JSON de salida incrustada
+sinteticos/notebooks/11_neural_field_esfera_wls_lbfgs.ipynb,MLP / WLS-LBFGS,principal,Ejecutado,300,450,'WLS',1.0012803695546144,4.787362674857873,15.136397042300812,300,JSON de salida incrustada
+sinteticos/notebooks/12_unet_capas_pp_adam.ipynb,U-Net PP / Adam,principal,Ejecutado,80 / 600,,,1.007873,4.84662,,,salida incrustada
+sinteticos/notebooks/13_unet_capas_dd_adamw_lbfgs.ipynb,U-Net DD + corrección / AdamW-LBFGS,principal,Ejecutado,20 / 600,,,1.001108,5.007899,,,salida incrustada
+sinteticos/notebooks/14_unet_esfera_pp_adam.ipynb,U-Net PP / Adam,principal,Ejecutado,80 / 600,,,1.000738,4.573222,,,salida incrustada
+sinteticos/notebooks/15_unet_esfera_dd_adamw_lbfgs.ipynb,U-Net DD + corrección / AdamW-LBFGS,principal,Ejecutado,20 / 600,,,1.024633,5.013676,,,salida incrustada
+sinteticos/notebooks/16_unet_capas_pp_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,'HUBER',1.0193308677635862,5.639130797972258,15.27917415105808,300,JSON de salida incrustada
+sinteticos/notebooks/17_unet_capas_pp_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,300,450,'WLS',1.0064308404458056,4.978180944753065,13.766592273354433,300,JSON de salida incrustada
+sinteticos/notebooks/18_unet_capas_dd_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,'HUBER',1.053332914045796,5.4282746236107675,12.865958860088892,300,JSON de salida incrustada
+sinteticos/notebooks/19_unet_capas_dd_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,600,900,'WLS',1.0065392710347407,5.061824984466686,12.639104177301373,600,JSON de salida incrustada
+sinteticos/notebooks/20_unet_esfera_pp_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,600,900,'HUBER',1.0691479815749978,5.827148416397204,19.12436655623682,600,JSON de salida incrustada
+sinteticos/notebooks/21_unet_esfera_pp_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,300,450,'WLS',1.0215783681029944,5.797976724288082,15.456699982020442,300,JSON de salida incrustada
+sinteticos/notebooks/22_unet_esfera_dd_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,300,450,'HUBER',1.3060372042724522,5.917264524267343,14.118184286168727,300,JSON de salida incrustada
+sinteticos/notebooks/23_unet_esfera_dd_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,600,900,'WLS',1.0736017059520702,5.433620714991707,13.499966905345914,600,JSON de salida incrustada

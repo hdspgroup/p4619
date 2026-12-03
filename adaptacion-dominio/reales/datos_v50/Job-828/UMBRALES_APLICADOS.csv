@@ -1,0 +1,6 @@
+PARAMETRO,VALOR,ORIGEN,CRITERIO
+Q máximo,5,EMPIRICO_PARETO,Selección conjunta cobertura/calidad/distribución; ver tabla
+Corriente mínima mA,5,EMPIRICO_PARETO,Selección conjunta cobertura/calidad/distribución; ver tabla
+ΔV mínima mV,0.5,EMPIRICO_PARETO,Selección conjunta cobertura/calidad/distribución; ver tabla
+Reciprocidad aviso %,8,EMPIRICO_PARETO,Selección conjunta cobertura/calidad/distribución; ver tabla
+Reciprocidad rechazo %,15,EMPIRICO_PARETO,Selección conjunta cobertura/calidad/distribución; ver tabla

@@ -1,0 +1,82 @@
+{
+  "name": "GPU_ADERT",
+  "version": "refined_v7_geometry_scipy_mode",
+  "root_cause_fixed": "Fixed geometry prewarm must disable both ADERT controls: matrix_utils framework and SimpegConfig.torch_is_active.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "4acdd773590f028aa56954d6230054b65c88c5c06fa59a7b6802aa2edf8e9ddb",
+      "size_bytes": 1087
+    },
+    {
+      "path": "README.md",
+      "sha256": "75e743888b4d8145c6f05e247dc8d74bf00267be1244b2850a7f49610cf87f36",
+      "size_bytes": 8738
+    },
+    {
+      "path": "benchmark_full_50x50x10.py",
+      "sha256": "b03b3ee1473d25653946ef6dee0cf53aaefefad4c41100c71b708d4dcd51b769",
+      "size_bytes": 6153
+    },
+    {
+      "path": "check_gpu_adert.py",
+      "sha256": "a451a761cbf2a9cbe74031ac8c59eb5c7f75b69c4295b10eb27bc863ceb52b06",
+      "size_bytes": 2715
+    },
+    {
+      "path": "install_gpu_adert.py",
+      "sha256": "c3458f94f0878ec87eff2351f22a50b3479638852c7e8eb3d974be2203955a9f",
+      "size_bytes": 6594
+    },
+    {
+      "path": "notebooks/06_GPU_ADERT_coordinate_neural_field_layered_decay.ipynb",
+      "sha256": "f2602640920051b92e95477907607f238589de0c47fc6f83b5b9f56b4b853d41",
+      "size_bytes": 91790
+    },
+    {
+      "path": "notebooks/07_GPU_ADERT_coordinate_neural_field_layered_sphere_decay.ipynb",
+      "sha256": "4a9dce760f77e4d0fd83ae7f4f202d70ff9edfc9346013f40eead058773631df",
+      "size_bytes": 105417
+    },
+    {
+      "path": "patches/SimPEG/data.py",
+      "sha256": "0c508798a90d57ec26d8f1391cf0f35c7f9870dc4213406146f52d99d7f2a31d",
+      "size_bytes": 13983
+    },
+    {
+      "path": "patches/SimPEG/electromagnetics/static/resistivity/simulation.py",
+      "sha256": "bc448d9f1fc1f6956468661c8c1736ff28fc8f3f7a44bfbe22fa28bc5910fa45",
+      "size_bytes": 31605
+    },
+    {
+      "path": "patches/SimPEG/maps.py",
+      "sha256": "cced106f265fd8e5323a82354a5f4d68f538a6073c94951f0cfaeda3106817ca",
+      "size_bytes": 205656
+    },
+    {
+      "path": "patches/SimPEG/utils/solver_utils.py",
+      "sha256": "7d934ca400ed0e11e6a8c3faf25fbbba647c823157e241f6b2f41d4ee8cd3eae",
+      "size_bytes": 14548
+    },
+    {
+      "path": "patches/solver/pcgsolverGPU.py",
+      "sha256": "ad218a5f20653dd8489fef9f69c59c991cf0e123db857455a555d15277a5bbde",
+      "size_bytes": 11588
+    },
+    {
+      "path": "smoke_gpu_adert.py",
+      "sha256": "e9b1a4767d509f4f43ac5ffc18961521cb2191968b4aaffb07f37cb70d7692d0",
+      "size_bytes": 8367
+    },
+    {
+      "path": "uninstall_gpu_adert.py",
+      "sha256": "e4860f59ed5da833908b5cb3dbcf9ae162e9dcd3000adb4d49090cdc651ba65f",
+      "size_bytes": 855
+    },
+    {
+      "path": "validate_gpu_adert.py",
+      "sha256": "f870b82ee8663f7dd0ba1ac7a292148d8893ecdddd7a7c915eedb07d906e9032",
+      "size_bytes": 9965
+    }
+  ]
+}

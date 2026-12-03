@@ -1,0 +1,162 @@
+{
+  "notebooks": [
+    {
+      "job": 827,
+      "notebook": "notebooks/01_Job827_AdamW.ipynb",
+      "cells_changed_1_based": [
+        1,
+        10,
+        15
+      ],
+      "n": 10192,
+      "sources": 168,
+      "syntax": "ok",
+      "nbformat": "ok",
+      "data_hashes": "ok",
+      "audit_cell_identical": true
+    },
+    {
+      "job": 828,
+      "notebook": "notebooks/02_Job828_AdamW.ipynb",
+      "cells_changed_1_based": [
+        1,
+        10,
+        15
+      ],
+      "n": 8309,
+      "sources": 187,
+      "syntax": "ok",
+      "nbformat": "ok",
+      "data_hashes": "ok",
+      "audit_cell_identical": true
+    },
+    {
+      "job": 829,
+      "notebook": "notebooks/03_Job829_AdamW.ipynb",
+      "cells_changed_1_based": [
+        1,
+        10,
+        15
+      ],
+      "n": 3706,
+      "sources": 122,
+      "syntax": "ok",
+      "nbformat": "ok",
+      "data_hashes": "ok",
+      "audit_cell_identical": true
+    },
+    {
+      "job": 830,
+      "notebook": "notebooks/04_Job830_AdamW.ipynb",
+      "cells_changed_1_based": [
+        1,
+        10,
+        15
+      ],
+      "n": 5062,
+      "sources": 130,
+      "syntax": "ok",
+      "nbformat": "ok",
+      "data_hashes": "ok",
+      "audit_cell_identical": true
+    },
+    {
+      "job": 843,
+      "notebook": "notebooks/05_Job843_AdamW.ipynb",
+      "cells_changed_1_based": [
+        1,
+        10,
+        15
+      ],
+      "n": 13788,
+      "sources": 292,
+      "syntax": "ok",
+      "nbformat": "ok",
+      "data_hashes": "ok",
+      "audit_cell_identical": true
+    },
+    {
+      "job": 844,
+      "notebook": "notebooks/06_Job844_AdamW.ipynb",
+      "cells_changed_1_based": [
+        1,
+        10,
+        15
+      ],
+      "n": 20859,
+      "sources": 327,
+      "syntax": "ok",
+      "nbformat": "ok",
+      "data_hashes": "ok",
+      "audit_cell_identical": true
+    }
+  ],
+  "cpu_test": {
+    "test": "CPU surrogate: actual AdamW training cell, toy linear map and 1x1x1 conv, not ERT",
+    "accepted": 32,
+    "physical_evaluations": 33,
+    "beta_events": [
+      {
+        "iteration": 0,
+        "beta": 649.0,
+        "stage": 0,
+        "reason": "spectral_IRLS_GN",
+        "old_beta": null,
+        "old_loss": null,
+        "new_loss": null,
+        "data_progress": null,
+        "plateau": null
+      },
+      {
+        "iteration": 15,
+        "beta": 324.5,
+        "stage": 1,
+        "reason": "meseta_con_mal_ajuste",
+        "old_beta": 649.0,
+        "old_loss": 1.870378393506494,
+        "new_loss": 1.8703729843205128,
+        "data_progress": 2.4928194445492364e-05,
+        "plateau": 4.615021101603463e-06
+      },
+      {
+        "iteration": 30,
+        "beta": 162.25,
+        "stage": 2,
+        "reason": "meseta_con_mal_ajuste",
+        "old_beta": 324.5,
+        "old_loss": 1.8703418913691767,
+        "new_loss": 1.8703324546965352,
+        "data_progress": 2.3822649211087043e-05,
+        "plateau": 4.3276558875217815e-06
+      }
+    ],
+    "gradient_audit": [
+      {
+        "state": "inicial",
+        "analytical": 0.21753921788053088,
+        "finite_difference": 0.2176559583044746,
+        "relative_error": 0.0005363529896131383,
+        "model_steps": [
+          0.0002560615539550781,
+          0.0002560615539550781
+        ],
+        "h": 0.0001
+      },
+      {
+        "state": "perturbado",
+        "analytical": 4.64224238165944,
+        "finite_difference": 4.6421941162821945,
+        "relative_error": 1.0396996381706082e-05,
+        "model_steps": [
+          0.00026226043701171875,
+          0.0002617835998535156
+        ],
+        "h": 0.0001
+      }
+    ],
+    "max_step": 0.0004258155822753,
+    "rescale_test": "pass",
+    "final_checkpoint": "pass"
+  },
+  "cuda_test": "pending"
+}

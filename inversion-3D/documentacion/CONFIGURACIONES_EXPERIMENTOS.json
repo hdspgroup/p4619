@@ -1,0 +1,3339 @@
+[
+  {
+    "ruta": "reales/notebooks/01_job827_huber_lbfgs.ipynb",
+    "metodologia": "Job 827 / U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 26,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "a9bf424b8e943e6c45b737639c8d5c73689c616ca241f093ce1b08b7e26c96d7",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"HUBER\""
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 32.01130071449365,
+      "rpe_pct": 19.51888477593071,
+      "iteration": 300,
+      "n_data": 10192,
+      "fuente": "reales/documentacion/resultados_referencia_V3/01_Job827/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/02_job827_wls_lbfgs.ipynb",
+    "metodologia": "Job 827 / U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 27,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "5f2a739d28becd27301e5f3ce8ceeaaf555cb67d1f4294abaff9705aa59ec8f4",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"WLS\""
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 12.834696670711587,
+      "rpe_pct": 17.728806878196558,
+      "iteration": 300,
+      "n_data": 10192,
+      "fuente": "reales/documentacion/resultados_referencia_V3/01_Job827_WLS/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/03_job828_huber_lbfgs.ipynb",
+    "metodologia": "Job 828 / U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 26,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "78c531a6c01d17f00256ed3a4ff9322f82e4856003ab1f7dc4e1376d4027c8f8",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"HUBER\""
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 246.69083173392517,
+      "rpe_pct": 13.028732067799528,
+      "iteration": 300,
+      "n_data": 8309,
+      "fuente": "reales/documentacion/resultados_referencia_V3/02_Job828/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/04_job828_wls_lbfgs.ipynb",
+    "metodologia": "Job 828 / U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 26,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "56519fac0a1f656920b16c5353317dbf158d1e463fc0b207d2555cceb8d55f67",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"WLS\""
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 151.96171320159547,
+      "rpe_pct": 13.619410474378459,
+      "iteration": 300,
+      "n_data": 8309,
+      "fuente": "reales/documentacion/resultados_referencia_V3/02_Job828_WLS/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/05_job829_huber_lbfgs.ipynb",
+    "metodologia": "Job 829 / U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 27,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "e342ee845835755f3f5079943ee4e243c3219605b482db235778fd2151e072df",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"HUBER\""
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 25.06285676834232,
+      "rpe_pct": 17.94162747270905,
+      "iteration": 300,
+      "n_data": 3706,
+      "fuente": "reales/documentacion/resultados_referencia_V3/03_Job829/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/06_job829_wls_lbfgs.ipynb",
+    "metodologia": "Job 829 / U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 27,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "71681a2f021f814b419bbf739d3938164da48339ea6b8c6c02f1b369f3a5f2cb",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"WLS\""
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 13.050919846450771,
+      "rpe_pct": 19.919287347653263,
+      "iteration": 300,
+      "n_data": 3706,
+      "fuente": "reales/documentacion/resultados_referencia_V3/03_Job829_WLS/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/07_job830_huber_lbfgs.ipynb",
+    "metodologia": "Job 830 / U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 27,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "27aaccfd0c1846441a37983a8e48e61e02ab74c85a3777e33dcf205b8fb80541",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"HUBER\""
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 84.07874769516489,
+      "rpe_pct": 23.704210939014857,
+      "iteration": 300,
+      "n_data": 5062,
+      "fuente": "reales/documentacion/resultados_referencia_V3/04_Job830/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/08_job830_wls_lbfgs.ipynb",
+    "metodologia": "Job 830 / U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 27,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "bb809faea570db1eb76f848a666e9e02ee69d6a11aa1d6a96829141ef683c82c",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"WLS\""
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 20.272855273780447,
+      "rpe_pct": 26.207983234453664,
+      "iteration": 300,
+      "n_data": 5062,
+      "fuente": "reales/documentacion/resultados_referencia_V3/04_Job830_WLS/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/09_job843_huber_lbfgs.ipynb",
+    "metodologia": "Job 843 / U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 29,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "a6a596db857e04a9c31f1d69a13908c463cc02df2d22e6b6feec6943d6096738",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"HUBER\""
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "1.0"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 40.224199249484066,
+      "rpe_pct": 25.968273946167987,
+      "iteration": 300,
+      "n_data": 13788,
+      "fuente": "reales/documentacion/resultados_referencia_V3/05_Job843/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/10_job843_wls_lbfgs.ipynb",
+    "metodologia": "Job 843 / U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 30,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "8236076ec4de4512628892058e42645282df462485a84cd88a746c50f2ea8c96",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"WLS\""
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "1.0"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 23.05184769621497,
+      "rpe_pct": 35.14977004158446,
+      "iteration": 300,
+      "n_data": 13788,
+      "fuente": "reales/documentacion/resultados_referencia_V3/05_Job843_WLS/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/11_job844_huber_lbfgs.ipynb",
+    "metodologia": "Job 844 / U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 26,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "87a2c56f035143c5242fa36d2b346943f012f4d98a20ece4cb4921d4d991921c",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"HUBER\""
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 50.67624850490143,
+      "rpe_pct": 17.03163777166118,
+      "iteration": 300,
+      "n_data": 20859,
+      "fuente": "reales/documentacion/resultados_referencia_V3/06_Job844/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/notebooks/12_job844_wls_lbfgs.ipynb",
+    "metodologia": "Job 844 / U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 16,
+    "celdas_ejecutadas": 16,
+    "outputs": 26,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "b776f48c7dfe207493c4677041dee2e1bc54386a4840053f2802561670d3696f",
+    "configuracion": {
+      "DATA_OBJECTIVE": [
+        "\"WLS\""
+      ],
+      "RUN_MODE": [
+        "'full'"
+      ],
+      "CELL_SIZE_M": [
+        "0.5"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ]
+    },
+    "metricas": {
+      "chi2": 23.78303749439548,
+      "rpe_pct": 18.67776721629734,
+      "iteration": 300,
+      "n_data": 20859,
+      "fuente": "reales/documentacion/resultados_referencia_V3/06_Job844_WLS/metricas_comparativas.json"
+    }
+  },
+  {
+    "ruta": "reales/procesamiento/01_procesamiento_v50_local.ipynb",
+    "metodologia": "Procesamiento V5.0",
+    "rol": "principal",
+    "estado": "Sin ejecutar",
+    "celdas_codigo": 1,
+    "celdas_ejecutadas": 0,
+    "outputs": 0,
+    "figuras_png": 0,
+    "errores": "",
+    "sha256": "144a9c8b0999ef2f2c273d975ded6821fa166f3a231f11bffc157967202f3cbc",
+    "configuracion": {
+      "RHO_RANGE": [
+        "(0.,2000.)"
+      ]
+    },
+    "metricas": {}
+  },
+  {
+    "ruta": "reales/procesamiento/02_procesamiento_v50_colab.ipynb",
+    "metodologia": "Procesamiento V5.0",
+    "rol": "principal",
+    "estado": "Sin ejecutar",
+    "celdas_codigo": 12,
+    "celdas_ejecutadas": 0,
+    "outputs": 0,
+    "figuras_png": 0,
+    "errores": "",
+    "sha256": "d176266826bac65bd76d325e27e998f9905f97df292e0a8916cf991575bf3ebe",
+    "configuracion": {},
+    "metricas": {}
+  },
+  {
+    "ruta": "sinteticos/notebooks/01_forward_torch_simpeg.ipynb",
+    "metodologia": "Validación directa",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 13,
+    "celdas_ejecutadas": 13,
+    "outputs": 18,
+    "figuras_png": 6,
+    "errores": "",
+    "sha256": "b6e3f2637316933b33cb22041c0a8c515c2ee530fd446663704d2155411763ca",
+    "configuracion": {
+      "RUN_MODE": [
+        "'smoke'"
+      ]
+    },
+    "metricas": {}
+  },
+  {
+    "ruta": "sinteticos/notebooks/02_forward_serpentina_96.ipynb",
+    "metodologia": "Validación serpentina PP",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 23,
+    "celdas_ejecutadas": 23,
+    "outputs": 32,
+    "figuras_png": 15,
+    "errores": "",
+    "sha256": "cf61ce14070ac5f58900efad72aa452e97a7aa7387f691c0b09eb1b30c8a370a",
+    "configuracion": {},
+    "metricas": {}
+  },
+  {
+    "ruta": "sinteticos/notebooks/03_inversion_tensor_3d_adam.ipynb",
+    "metodologia": "Tensor / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 17,
+    "celdas_ejecutadas": 17,
+    "outputs": 23,
+    "figuras_png": 9,
+    "errores": "",
+    "sha256": "9ceb55fde5e02b9a476072b62fb7bbedc6c7135cb6ecc663359e5fccf870b6e9",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "40",
+        "320"
+      ],
+      "RHO_INITIAL": [
+        "10.0"
+      ],
+      "LR_3D_1": [
+        "0.08"
+      ],
+      "LR_3D_2": [
+        "0.03"
+      ],
+      "LR_3D_3": [
+        "0.008"
+      ],
+      "LR_STAGE_1": [
+        "110"
+      ],
+      "LR_STAGE_2": [
+        "230"
+      ],
+      "BETA_SMALLNESS": [
+        "0.0"
+      ],
+      "BETA_SMOOTHNESS_1": [
+        "0.050"
+      ],
+      "BETA_SMOOTHNESS_2": [
+        "0.020"
+      ],
+      "BETA_SMOOTHNESS_3": [
+        "0.008"
+      ],
+      "BETA_STAGE_1": [
+        "110"
+      ],
+      "BETA_STAGE_2": [
+        "230"
+      ],
+      "SMALLNESS_MODE": [
+        "\"l2\""
+      ],
+      "SMOOTHNESS_MODE": [
+        "\"charbonnier\""
+      ],
+      "RHO_MIN": [
+        "1.0"
+      ],
+      "RHO_MAX": [
+        "180.0"
+      ],
+      "ADD_NOISE": [
+        "False"
+      ],
+      "NOISE_SEED": [
+        "20260908"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 0.8392140674323465,
+      "chi2": null
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/04_tensor_capas_adam.ipynb",
+    "metodologia": "Tensor / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 20,
+    "celdas_ejecutadas": 20,
+    "outputs": 26,
+    "figuras_png": 10,
+    "errores": "",
+    "sha256": "702b2511f21433e2cfb67a6db0061445814ef97233d705365bdb45356b268892",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "50",
+        "360"
+      ],
+      "RHO_INITIAL": [
+        "100.0"
+      ],
+      "LR_3D_1": [
+        "0.50"
+      ],
+      "LR_3D_2": [
+        "0.10"
+      ],
+      "LR_3D_3": [
+        "0.02"
+      ],
+      "LR_STAGE_1": [
+        "140"
+      ],
+      "LR_STAGE_2": [
+        "280"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-4"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "1.0e-4"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "3.0e-5"
+      ],
+      "BETA_STAGE_1": [
+        "140"
+      ],
+      "BETA_STAGE_2": [
+        "280"
+      ],
+      "RHO_MIN": [
+        "1.0"
+      ],
+      "RHO_MAX": [
+        "1500.0"
+      ],
+      "ADD_NOISE": [
+        "False"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 0.436407,
+      "chi2": 0.001844
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/05_tensor_capas_inclusion_adam.ipynb",
+    "metodologia": "Tensor / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 20,
+    "celdas_ejecutadas": 20,
+    "outputs": 26,
+    "figuras_png": 10,
+    "errores": "",
+    "sha256": "89c4eac5355cd58eb391047ec658f2d6a9dfb2a338b8a82d9dc8ecdb24356b76",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "80",
+        "600"
+      ],
+      "RHO_INITIAL": [
+        "100.0"
+      ],
+      "LR_3D_1": [
+        "0.35"
+      ],
+      "LR_3D_2": [
+        "0.15"
+      ],
+      "LR_3D_3": [
+        "0.08"
+      ],
+      "LR_STAGE_1": [
+        "180"
+      ],
+      "LR_STAGE_2": [
+        "360"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-5"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "8.0e-6"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "5.0e-7"
+      ],
+      "BETA_L1_GRAD_1": [
+        "2.0e-5"
+      ],
+      "BETA_L1_GRAD_2": [
+        "5.0e-6"
+      ],
+      "BETA_L1_GRAD_3": [
+        "2.0e-7"
+      ],
+      "BETA_STAGE_1": [
+        "120"
+      ],
+      "BETA_STAGE_2": [
+        "350"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "BEST_RPE_MIN_ITER": [
+        "80"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 3.803885,
+      "chi2": 0.956604
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/06_neural_field_capas_adam.ipynb",
+    "metodologia": "MLP / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 20,
+    "celdas_ejecutadas": 20,
+    "outputs": 25,
+    "figuras_png": 10,
+    "errores": "",
+    "sha256": "16a9db57a0a0647f674a1a604e5100850accbe5b369d8b6a3a8e3df50600838b",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "50",
+        "800"
+      ],
+      "NETWORK_SEED": [
+        "20260915"
+      ],
+      "PCG_MAXITER": [
+        "10000"
+      ],
+      "LR_INITIAL": [
+        "1.0e-3"
+      ],
+      "LR_DECAY_GAMMA": [
+        "0.994"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-3"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "1.0e-3"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "3.0e-4"
+      ],
+      "BETA_STAGE_1": [
+        "140"
+      ],
+      "BETA_STAGE_2": [
+        "280"
+      ],
+      "RHO_MIN": [
+        "1.0"
+      ],
+      "RHO_MAX": [
+        "1500.0"
+      ],
+      "ADD_NOISE": [
+        "False"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 1.009736,
+      "chi2": 0.008038
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/07_neural_field_esfera_adam.ipynb",
+    "metodologia": "MLP / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 20,
+    "celdas_ejecutadas": 20,
+    "outputs": 25,
+    "figuras_png": 10,
+    "errores": "",
+    "sha256": "30b93fd98a838d92d4db2e7ad99a6d26b2ec2af65f727af634ddd7ee2b395ad9",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "120",
+        "1000"
+      ],
+      "NETWORK_SEED": [
+        "20260915"
+      ],
+      "PCG_MAXITER": [
+        "10000"
+      ],
+      "LR_INITIAL": [
+        "1.5e-3"
+      ],
+      "LR_DECAY_GAMMA": [
+        "0.998"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "1.5e-5"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "2.0e-6"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "5.0e-8"
+      ],
+      "BETA_L1_GRAD_1": [
+        "3.0e-5"
+      ],
+      "BETA_L1_GRAD_2": [
+        "1.0e-5"
+      ],
+      "BETA_L1_GRAD_3": [
+        "1.0e-5"
+      ],
+      "BETA_STAGE_1": [
+        "80"
+      ],
+      "BETA_STAGE_2": [
+        "250"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "BEST_RPE_MIN_ITER": [
+        "100"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 4.61409,
+      "chi2": 0.994319
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/08_neural_field_capas_huber_lbfgs.ipynb",
+    "metodologia": "MLP / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "89beabbe6f7964cb913bde9ccef301e593e8ea226be83529eb1291d890d8458c",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'MLP'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'HUBER'"
+      ],
+      "NETWORK_SEED": [
+        "20260915"
+      ],
+      "RHO_MIN": [
+        "1.0"
+      ],
+      "RHO_MAX": [
+        "1500.0"
+      ],
+      "ADD_NOISE": [
+        "False"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "12"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "900"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "TRANSFER_MODE": [
+        "False"
+      ]
+    },
+    "metricas": {
+      "chi2": 6.800741796068607e-05,
+      "rpe_pct": 0.11250345679086828,
+      "rms_ohm": 0.012190705688544884,
+      "median_abs_z": 0.004403695945720081,
+      "p95_abs_z": 0.016458105401116807,
+      "within_1sigma_pct": 100.0,
+      "within_2sigma_pct": 100.0,
+      "top5_chi_pct": 48.858928469020505,
+      "opposite_sign": 0,
+      "iteration": 600,
+      "case": "06_neural_field_capas",
+      "data_objective": "HUBER",
+      "rmse_log10_model": 0.05759247087958517,
+      "rpe_model_pct": 12.3206792631062,
+      "chi2_truth": 0.0,
+      "n_rhoa_positive": 9900,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.00017912079100281282,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/09_neural_field_capas_wls_lbfgs.ipynb",
+    "metodologia": "MLP / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "89821b8033344d0807c544a74df3320960b7c3f47e2e24e2f64c6baa43abdeff",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'MLP'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'WLS'"
+      ],
+      "NETWORK_SEED": [
+        "20260915"
+      ],
+      "RHO_MIN": [
+        "1.0"
+      ],
+      "RHO_MAX": [
+        "1500.0"
+      ],
+      "ADD_NOISE": [
+        "False"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "12"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "900"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "TRANSFER_MODE": [
+        "False"
+      ]
+    },
+    "metricas": {
+      "chi2": 9.803084535548573e-05,
+      "rpe_pct": 0.15225144650032096,
+      "rms_ohm": 0.016497738184088433,
+      "median_abs_z": 0.005204621793556045,
+      "p95_abs_z": 0.01971928911509737,
+      "within_1sigma_pct": 100.0,
+      "within_2sigma_pct": 100.0,
+      "top5_chi_pct": 49.27840807274879,
+      "opposite_sign": 0,
+      "iteration": 600,
+      "case": "06_neural_field_capas",
+      "data_objective": "WLS",
+      "rmse_log10_model": 0.05758518628213766,
+      "rpe_model_pct": 12.33121471550624,
+      "chi2_truth": 0.0,
+      "n_rhoa_positive": 9900,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.0002150476699914295,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/10_neural_field_esfera_huber_lbfgs.ipynb",
+    "metodologia": "MLP / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "de29b9b55a5abc5321de7d7e057b243c28e5ff7d075495ef941336cef082cefa",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'MLP'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'HUBER'"
+      ],
+      "NETWORK_SEED": [
+        "20260915"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0095095056474659,
+      "rpe_pct": 4.949341812630474,
+      "rms_ohm": 0.4993879908695781,
+      "median_abs_z": 0.6634750539497278,
+      "p95_abs_z": 1.9903004293313955,
+      "within_1sigma_pct": 68.56359649122807,
+      "within_2sigma_pct": 95.08771929824562,
+      "top5_chi_pct": 28.422258649999794,
+      "opposite_sign": 0,
+      "iteration": 300,
+      "case": "07_neural_field_esfera",
+      "data_objective": "HUBER",
+      "rmse_log10_model": 0.07541328981856352,
+      "rpe_model_pct": 14.4768070960819,
+      "chi2_truth": 1.0116101559855009,
+      "n_rhoa_positive": 9120,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.022205523663541404,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/11_neural_field_esfera_wls_lbfgs.ipynb",
+    "metodologia": "MLP / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "94f434d34a1de00152da397395b1670b2623569c7ecb1c698d5a1b55d526c4c5",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'MLP'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'WLS'"
+      ],
+      "NETWORK_SEED": [
+        "20260915"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0012803695546144,
+      "rpe_pct": 4.787362674857873,
+      "rms_ohm": 0.4830443154401265,
+      "median_abs_z": 0.6685873653818368,
+      "p95_abs_z": 1.9698899786352635,
+      "within_1sigma_pct": 68.31140350877193,
+      "within_2sigma_pct": 95.29605263157895,
+      "top5_chi_pct": 28.169024016178156,
+      "opposite_sign": 0,
+      "iteration": 300,
+      "case": "07_neural_field_esfera",
+      "data_objective": "WLS",
+      "rmse_log10_model": 0.07617318800527807,
+      "rpe_model_pct": 15.136397042300812,
+      "chi2_truth": 1.0116101559855009,
+      "n_rhoa_positive": 9120,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.022125098384617695,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/12_unet_capas_pp_adam.ipynb",
+    "metodologia": "U-Net PP / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 22,
+    "celdas_ejecutadas": 22,
+    "outputs": 29,
+    "figuras_png": 11,
+    "errores": "",
+    "sha256": "911f2d8f53e87a02ed1eff2ef85cd55b970c06a4c27829f7c251e72f82eca7c7",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "80",
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "RESAMPLE_NOISE_EVERY_ITERATION": [
+        "True"
+      ],
+      "PCG_MAXITER": [
+        "10000"
+      ],
+      "LR_INITIAL": [
+        "1.5e-3"
+      ],
+      "LR_DECAY_GAMMA": [
+        "0.996"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-5"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "8.0e-6"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "5.0e-7"
+      ],
+      "BETA_L1_GRAD_1": [
+        "2.0e-5"
+      ],
+      "BETA_L1_GRAD_2": [
+        "5.0e-6"
+      ],
+      "BETA_L1_GRAD_3": [
+        "2.0e-7"
+      ],
+      "BETA_STAGE_1": [
+        "120"
+      ],
+      "BETA_STAGE_2": [
+        "350"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "BEST_RPE_MIN_ITER": [
+        "80"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 4.84662,
+      "chi2": 1.007873
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/13_unet_capas_dd_adamw_lbfgs.ipynb",
+    "metodologia": "U-Net DD + corrección / AdamW-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 30,
+    "celdas_ejecutadas": 30,
+    "outputs": 43,
+    "figuras_png": 16,
+    "errores": "",
+    "sha256": "51e242e275430a1b5c3d9e5528b9892e128dc09f8965f649a162684d0b673ae6",
+    "configuracion": {
+      "DD_GEOMETRY_SEED": [
+        "20261030"
+      ],
+      "DD_SURVEY_MODE": [
+        "\"diverse_AB_410874\""
+      ],
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "20",
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "RESAMPLE_NOISE_EVERY_ITERATION": [
+        "False",
+        "False"
+      ],
+      "PCG_MAXITER": [
+        "10000"
+      ],
+      "LR_INITIAL": [
+        "1.5e-3",
+        "4.0e-4"
+      ],
+      "LR_DECAY_GAMMA": [
+        "0.996",
+        "0.9995"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-5"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "8.0e-6"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "1.5e-6",
+        "5.0e-7",
+        "1.5e-6"
+      ],
+      "BETA_L1_GRAD_1": [
+        "2.0e-5"
+      ],
+      "BETA_L1_GRAD_2": [
+        "5.0e-6"
+      ],
+      "BETA_L1_GRAD_3": [
+        "2.0e-6",
+        "2.0e-7",
+        "2.0e-6"
+      ],
+      "BETA_STAGE_1": [
+        "120"
+      ],
+      "BETA_STAGE_2": [
+        "350"
+      ],
+      "CURVATURE_HUBER_DELTA": [
+        "0.15"
+      ],
+      "RHO_MIN": [
+        "25.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "DISCREPANCY_MIN_ITER": [
+        "350"
+      ],
+      "BEST_RPE_MIN_ITER": [
+        "20"
+      ],
+      "REGULARIZATION_MODE": [
+        "\"v6_huber_tv\"",
+        "\"pp_second_l1\"",
+        "(\"v6_edge_xy\" if INVERSION_PROFILE == \"dd_stable\""
+      ],
+      "DATA_MISFIT_MODE": [
+        "\"geometry\"",
+        "\"uniform\"",
+        "\"hybrid\""
+      ],
+      "CHECKPOINT_SELECTION_MODE": [
+        "\"discrepancy\"",
+        "\"rpe\"",
+        "\"discrepancy\""
+      ],
+      "LR_WARMUP_STEPS": [
+        "0",
+        "40"
+      ],
+      "NOISE_ANCHOR_FRACTION": [
+        "0.0",
+        "0.0"
+      ],
+      "ENABLE_STEP_GUARD": [
+        "INVERSION_PROFILE in (\"dd_stable\", \"dd_guarded_pp\")"
+      ],
+      "GUARD_MAX_LOG_STEP": [
+        "0.30"
+      ],
+      "GUARD_RMS_LOG_STEP": [
+        "0.10"
+      ],
+      "GUARD_LR_SHRINK": [
+        "0.5"
+      ],
+      "GUARD_MIN_LR_SCALE": [
+        "1.0 / 4096.0"
+      ],
+      "XY_SMOOTH_BETA_START": [
+        "5.0e-6"
+      ],
+      "XY_SMOOTH_BETA_FINAL": [
+        "1.2e-4"
+      ],
+      "XY_SMOOTH_BEGIN_ITER": [
+        "45"
+      ],
+      "XY_SMOOTH_FULL_ITER": [
+        "350"
+      ],
+      "XY_CHECKPOINT_MIN_ITER": [
+        "400"
+      ],
+      "REFINE_MODE": [
+        "'integrado'"
+      ],
+      "JOINT_NET_LR": [
+        "8.0e-5"
+      ],
+      "JOINT_FIELD_LR": [
+        "0.65"
+      ],
+      "JOINT_FIELD_MAX_STEP": [
+        "0.10"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 5.007899,
+      "chi2": 1.001108
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/14_unet_esfera_pp_adam.ipynb",
+    "metodologia": "U-Net PP / Adam",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 22,
+    "celdas_ejecutadas": 22,
+    "outputs": 32,
+    "figuras_png": 12,
+    "errores": "",
+    "sha256": "d8695026c5381356ae1bf51a7192ab2bc584843c1ffeb998818f3df3297b2666",
+    "configuracion": {
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "80",
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "RESAMPLE_NOISE_EVERY_ITERATION": [
+        "True"
+      ],
+      "PCG_MAXITER": [
+        "10000"
+      ],
+      "LR_INITIAL": [
+        "1.5e-3"
+      ],
+      "LR_DECAY_GAMMA": [
+        "0.996"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-5"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "8.0e-6"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "5.0e-7"
+      ],
+      "BETA_L1_GRAD_1": [
+        "2.0e-5"
+      ],
+      "BETA_L1_GRAD_2": [
+        "5.0e-6"
+      ],
+      "BETA_L1_GRAD_3": [
+        "2.0e-7"
+      ],
+      "BETA_STAGE_1": [
+        "120"
+      ],
+      "BETA_STAGE_2": [
+        "350"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "BEST_RPE_MIN_ITER": [
+        "80"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 4.573222,
+      "chi2": 1.000738
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/15_unet_esfera_dd_adamw_lbfgs.ipynb",
+    "metodologia": "U-Net DD + corrección / AdamW-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 30,
+    "celdas_ejecutadas": 30,
+    "outputs": 45,
+    "figuras_png": 16,
+    "errores": "",
+    "sha256": "be2d9f0052c002d72822f74fdbd06e70c3f74c837acd27cdf09591d6b3f9745a",
+    "configuracion": {
+      "DD_GEOMETRY_SEED": [
+        "20261030"
+      ],
+      "DD_SURVEY_MODE": [
+        "\"diverse_AB_410874\""
+      ],
+      "RUN_MODE": [
+        "\"full\""
+      ],
+      "N_ITER": [
+        "20",
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "RESAMPLE_NOISE_EVERY_ITERATION": [
+        "False",
+        "False"
+      ],
+      "PCG_MAXITER": [
+        "10000"
+      ],
+      "LR_INITIAL": [
+        "1.5e-3",
+        "4.0e-4"
+      ],
+      "LR_DECAY_GAMMA": [
+        "0.996",
+        "0.9995"
+      ],
+      "BETA_SECOND_ORDER_1": [
+        "3.0e-5"
+      ],
+      "BETA_SECOND_ORDER_2": [
+        "8.0e-6"
+      ],
+      "BETA_SECOND_ORDER_3": [
+        "1.5e-6",
+        "5.0e-7",
+        "1.5e-6"
+      ],
+      "BETA_L1_GRAD_1": [
+        "2.0e-5"
+      ],
+      "BETA_L1_GRAD_2": [
+        "5.0e-6"
+      ],
+      "BETA_L1_GRAD_3": [
+        "2.0e-6",
+        "2.0e-7",
+        "2.0e-6"
+      ],
+      "BETA_STAGE_1": [
+        "120"
+      ],
+      "BETA_STAGE_2": [
+        "350"
+      ],
+      "CURVATURE_HUBER_DELTA": [
+        "0.15"
+      ],
+      "RHO_MIN": [
+        "25.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "DISCREPANCY_MIN_ITER": [
+        "350"
+      ],
+      "BEST_RPE_MIN_ITER": [
+        "20"
+      ],
+      "REGULARIZATION_MODE": [
+        "\"v6_huber_tv\"",
+        "\"pp_second_l1\"",
+        "(\"v6_edge_xy\" if INVERSION_PROFILE == \"dd_stable\""
+      ],
+      "DATA_MISFIT_MODE": [
+        "\"geometry\"",
+        "\"uniform\"",
+        "\"hybrid\""
+      ],
+      "CHECKPOINT_SELECTION_MODE": [
+        "\"discrepancy\"",
+        "\"rpe\"",
+        "\"discrepancy\""
+      ],
+      "LR_WARMUP_STEPS": [
+        "0",
+        "40"
+      ],
+      "NOISE_ANCHOR_FRACTION": [
+        "0.0",
+        "0.0"
+      ],
+      "ENABLE_STEP_GUARD": [
+        "INVERSION_PROFILE in (\"dd_stable\", \"dd_guarded_pp\")"
+      ],
+      "GUARD_MAX_LOG_STEP": [
+        "0.30"
+      ],
+      "GUARD_RMS_LOG_STEP": [
+        "0.10"
+      ],
+      "GUARD_LR_SHRINK": [
+        "0.5"
+      ],
+      "GUARD_MIN_LR_SCALE": [
+        "1.0 / 4096.0"
+      ],
+      "XY_SMOOTH_BETA_START": [
+        "5.0e-6"
+      ],
+      "XY_SMOOTH_BETA_FINAL": [
+        "1.2e-4"
+      ],
+      "XY_SMOOTH_BEGIN_ITER": [
+        "45"
+      ],
+      "XY_SMOOTH_FULL_ITER": [
+        "350"
+      ],
+      "XY_CHECKPOINT_MIN_ITER": [
+        "400"
+      ],
+      "REFINE_MODE": [
+        "'integrado'"
+      ],
+      "JOINT_NET_LR": [
+        "8.0e-5"
+      ],
+      "JOINT_FIELD_LR": [
+        "0.65"
+      ],
+      "JOINT_FIELD_MAX_STEP": [
+        "0.10"
+      ]
+    },
+    "metricas": {
+      "fuente": "salida incrustada",
+      "rpe_pct": 5.013676,
+      "chi2": 1.024633
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/16_unet_capas_pp_huber_lbfgs.ipynb",
+    "metodologia": "U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "d2490bb18049efd7236fa399ca7a6b68fea3dbeb8bd037f802184f73589756a2",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'HUBER'"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0193308677635862,
+      "rpe_pct": 5.639130797972258,
+      "rms_ohm": 0.5720983454659897,
+      "median_abs_z": 0.6702715702725326,
+      "p95_abs_z": 1.9907668795024025,
+      "within_1sigma_pct": 67.87280701754386,
+      "within_2sigma_pct": 95.13157894736842,
+      "top5_chi_pct": 28.12586513438924,
+      "opposite_sign": 0,
+      "iteration": 300,
+      "case": "08a_unet_capas_pp",
+      "data_objective": "HUBER",
+      "rmse_log10_model": 0.06856589264425338,
+      "rpe_model_pct": 15.27917415105808,
+      "chi2_truth": 1.0116101559855009,
+      "n_rhoa_positive": 9120,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.022327541326242744,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/17_unet_capas_pp_wls_lbfgs.ipynb",
+    "metodologia": "U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "27f886a6b47b28fed977f3ce59f0cbc8c7af45355f052fb28a37115c7b3b1f64",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'WLS'"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0064308404458056,
+      "rpe_pct": 4.978180944753065,
+      "rms_ohm": 0.5050439835422237,
+      "median_abs_z": 0.6712696988091875,
+      "p95_abs_z": 1.9585076842419946,
+      "within_1sigma_pct": 68.11403508771929,
+      "within_2sigma_pct": 95.40570175438596,
+      "top5_chi_pct": 28.101873017322763,
+      "opposite_sign": 0,
+      "iteration": 300,
+      "case": "08a_unet_capas_pp",
+      "data_objective": "WLS",
+      "rmse_log10_model": 0.06380810024880651,
+      "rpe_model_pct": 13.766592273354433,
+      "chi2_truth": 1.0116101559855009,
+      "n_rhoa_positive": 9120,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.02218588713044822,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/18_unet_capas_dd_huber_lbfgs.ipynb",
+    "metodologia": "U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "616b938f20ceb9a8ce29025817c3611013803a5ec7b5446a4a3e9e8ba37b09e0",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'HUBER'"
+      ],
+      "RHO_MIN": [
+        "25.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.053332914045796,
+      "rpe_pct": 5.4282746236107675,
+      "rms_ohm": 0.720947216892351,
+      "median_abs_z": 0.6819812522497782,
+      "p95_abs_z": 1.9954047762438551,
+      "within_1sigma_pct": 67.64774602432863,
+      "within_2sigma_pct": 95.05055077712389,
+      "top5_chi_pct": 29.55718274931585,
+      "opposite_sign": 1976,
+      "iteration": 300,
+      "case": "08b_unet_capas_dd",
+      "data_objective": "HUBER",
+      "rmse_log10_model": 0.06209384512358815,
+      "rpe_model_pct": 12.865958860088892,
+      "chi2_truth": 0.9991745714200002,
+      "n_rhoa_positive": 387403,
+      "n_rhoa_excluded_log": 23471,
+      "rmse_log10_rhoa": 0.06468826410695346,
+      "pct_factor2_rhoa_positive": 99.35674220385489,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/19_unet_capas_dd_wls_lbfgs.ipynb",
+    "metodologia": "U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "6fb6481db13cf0f281592f990bd2439de4693b2d0730651a8f640653439531b8",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'WLS'"
+      ],
+      "RHO_MIN": [
+        "25.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "12"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "900"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "TRANSFER_MODE": [
+        "False"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0065392710347407,
+      "rpe_pct": 5.061824984466686,
+      "rms_ohm": 0.6722778208520307,
+      "median_abs_z": 0.6754931625597514,
+      "p95_abs_z": 1.9691541356210558,
+      "within_1sigma_pct": 68.18124291145217,
+      "within_2sigma_pct": 95.3523464614456,
+      "top5_chi_pct": 27.967734792411377,
+      "opposite_sign": 1938,
+      "iteration": 600,
+      "case": "08b_unet_capas_dd",
+      "data_objective": "WLS",
+      "rmse_log10_model": 0.07262287354980676,
+      "rpe_model_pct": 12.639104177301373,
+      "chi2_truth": 0.9991745714200002,
+      "n_rhoa_positive": 387431,
+      "n_rhoa_excluded_log": 23443,
+      "rmse_log10_rhoa": 0.06438754549700591,
+      "pct_factor2_rhoa_positive": 99.37098476890078,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/20_unet_esfera_pp_huber_lbfgs.ipynb",
+    "metodologia": "U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "9c04d125fa0a904728454fcab25b98d9ed2dc11a593b2a6ede416298219826a6",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'HUBER'"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "12"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "900"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "TRANSFER_MODE": [
+        "False"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0691479815749978,
+      "rpe_pct": 5.827148416397204,
+      "rms_ohm": 0.5879585711250029,
+      "median_abs_z": 0.6756124622580904,
+      "p95_abs_z": 1.9916802929501674,
+      "within_1sigma_pct": 67.90570175438596,
+      "within_2sigma_pct": 95.10964912280701,
+      "top5_chi_pct": 30.87996352043458,
+      "opposite_sign": 0,
+      "iteration": 600,
+      "case": "09a_unet_esfera_pp",
+      "data_objective": "HUBER",
+      "rmse_log10_model": 0.08767784017843237,
+      "rpe_model_pct": 19.12436655623682,
+      "chi2_truth": 1.0116101559855009,
+      "n_rhoa_positive": 9120,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.02269632251150977,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/21_unet_esfera_pp_wls_lbfgs.ipynb",
+    "metodologia": "U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "17f869620660946974be3d4ecc0ac879f92b1c76759e350ab850e8a7bb0c9fa0",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'WLS'"
+      ],
+      "RHO_MIN": [
+        "5.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0215783681029944,
+      "rpe_pct": 5.797976724288082,
+      "rms_ohm": 0.5850151509159836,
+      "median_abs_z": 0.6755921000070948,
+      "p95_abs_z": 1.9807562823523372,
+      "within_1sigma_pct": 67.93859649122807,
+      "within_2sigma_pct": 95.19736842105263,
+      "top5_chi_pct": 28.02161098454796,
+      "opposite_sign": 0,
+      "iteration": 300,
+      "case": "09a_unet_esfera_pp",
+      "data_objective": "WLS",
+      "rmse_log10_model": 0.07927926493805698,
+      "rpe_model_pct": 15.456699982020442,
+      "chi2_truth": 1.0116101559855009,
+      "n_rhoa_positive": 9120,
+      "n_rhoa_excluded_log": 0,
+      "rmse_log10_rhoa": 0.022340587410880252,
+      "pct_factor2_rhoa_positive": 100.0,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/22_unet_esfera_dd_huber_lbfgs.ipynb",
+    "metodologia": "U-Net / HUBER-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "1621290937515784935ea704c463eec59c2c8485c5c0cec08d6e3f88746329f3",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'HUBER'"
+      ],
+      "RHO_MIN": [
+        "25.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "300"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "8"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "450"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.3060372042724522,
+      "rpe_pct": 5.917264524267343,
+      "rms_ohm": 0.7808134986616145,
+      "median_abs_z": 0.6983430429546362,
+      "p95_abs_z": 2.0850917356718086,
+      "within_1sigma_pct": 66.36681805127606,
+      "within_2sigma_pct": 94.07044495392748,
+      "top5_chi_pct": 39.553321859238174,
+      "opposite_sign": 1991,
+      "iteration": 300,
+      "case": "09b_unet_esfera_dd",
+      "data_objective": "HUBER",
+      "rmse_log10_model": 0.0728412425204539,
+      "rpe_model_pct": 14.118184286168727,
+      "chi2_truth": 0.9991745714200002,
+      "n_rhoa_positive": 387369,
+      "n_rhoa_excluded_log": 23505,
+      "rmse_log10_rhoa": 0.06802552270015827,
+      "pct_factor2_rhoa_positive": 99.33061241348689,
+      "fuente": "JSON de salida incrustada"
+    }
+  },
+  {
+    "ruta": "sinteticos/notebooks/23_unet_esfera_dd_wls_lbfgs.ipynb",
+    "metodologia": "U-Net / WLS-LBFGS",
+    "rol": "principal",
+    "estado": "Ejecutado",
+    "celdas_codigo": 9,
+    "celdas_ejecutadas": 9,
+    "outputs": 14,
+    "figuras_png": 5,
+    "errores": "",
+    "sha256": "96e08137fff98292336828227af8e51350d302a525efed90676ae269f9147f07",
+    "configuracion": {
+      "ARCHITECTURE": [
+        "'UNET'"
+      ],
+      "DATA_OBJECTIVE": [
+        "'WLS'"
+      ],
+      "RHO_MIN": [
+        "25.0"
+      ],
+      "RHO_MAX": [
+        "1800.0"
+      ],
+      "ADD_NOISE": [
+        "True"
+      ],
+      "NOISE_SEED": [
+        "12345"
+      ],
+      "FULL_N_ITER": [
+        "600"
+      ],
+      "DIP_NOISE_CHANNELS": [
+        "8"
+      ],
+      "UNET_SEED": [
+        "20260916"
+      ],
+      "DIP_NOISE_SEED": [
+        "20260915"
+      ],
+      "NOISE_SIGMA_SPACINGS": [
+        "0.5"
+      ],
+      "BETA0_RATIO": [
+        "1.0"
+      ],
+      "BETA_POWER_STEPS": [
+        "8"
+      ],
+      "BETA_COOL_FACTOR": [
+        "2.0"
+      ],
+      "BETA_COOL_EVERY": [
+        "15"
+      ],
+      "BETA_MAX_COOLINGS": [
+        "12"
+      ],
+      "BETA_SMOOTH": [
+        "None"
+      ],
+      "MODEL_STEP_MAX": [
+        "0.35"
+      ],
+      "THETA_STEP_INITIAL": [
+        "0.003"
+      ],
+      "THETA_STEP_MAX": [
+        "0.03"
+      ],
+      "BETA_PLATEAU_WINDOW": [
+        "5"
+      ],
+      "BETA_PLATEAU_RTOL": [
+        "0.005"
+      ],
+      "BETA_MIN_DATA_PROGRESS": [
+        "0.02"
+      ],
+      "MAX_PHYSICS_EVALS": [
+        "900"
+      ],
+      "HUBER_DELTA": [
+        "1.0"
+      ],
+      "TRANSFER_MODE": [
+        "False"
+      ]
+    },
+    "metricas": {
+      "chi2": 1.0736017059520702,
+      "rpe_pct": 5.433620714991707,
+      "rms_ohm": 0.7169942096509891,
+      "median_abs_z": 0.6889173482292005,
+      "p95_abs_z": 2.0279651644416306,
+      "within_1sigma_pct": 67.12763523610644,
+      "within_2sigma_pct": 94.68109444744618,
+      "top5_chi_pct": 29.18652488707637,
+      "opposite_sign": 1953,
+      "iteration": 600,
+      "case": "09b_unet_esfera_dd",
+      "data_objective": "WLS",
+      "rmse_log10_model": 0.07856790771995906,
+      "rpe_model_pct": 13.499966905345914,
+      "chi2_truth": 0.9991745714200002,
+      "n_rhoa_positive": 387416,
+      "n_rhoa_excluded_log": 23458,
+      "rmse_log10_rhoa": 0.06606540513799707,
+      "pct_factor2_rhoa_positive": 99.33946971730646,
+      "fuente": "JSON de salida incrustada"
+    }
+  }
+]

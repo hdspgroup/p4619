@@ -1,0 +1,60 @@
+{
+  "quality_status": "PILOTO_CONCORDANTE",
+  "pilot_status": "PILOTO_CONCORDANTE",
+  "statistical_global_warning": false,
+  "group_statistical_warnings": 79,
+  "selection_policy": "EMPIRICO_PARETO",
+  "reference_rank_proxy": 11805,
+  "reference_source_count": 173,
+  "reference_forest_n": 10192,
+  "final_n": 10192,
+  "global_log_change": {
+    "group": "global",
+    "scale": "log10",
+    "n_ref": 10192,
+    "n_final": 10192,
+    "retention": 1.0,
+    "median_shift": 0.2233309063970697,
+    "iqr_log_ratio": 0.24219339822416872,
+    "wasserstein": 0.07647094969372684
+  },
+  "n_injections_suspect": 9,
+  "covariance": "diagonal; incidence exported for future estimation",
+  "calibration": {
+    "status": "EMPIRICAL_V5_EFFECTIVE",
+    "a_ohm": 0.07389766466066601,
+    "b_relative": 0.0705513306804529,
+    "calibration_count": 9386,
+    "train_count": 5267,
+    "holdout_count": 590,
+    "holdout_blocks": 590,
+    "fit_all_fallback": false,
+    "holdout_median_abs_z": 0.5910450696486934,
+    "holdout_within2": 0.964406779661017,
+    "q_conditioned": false,
+    "q_factors": {
+      "0": 1.0,
+      "1": 1.0
+    },
+    "q_validation": {
+      "0": [
+        0.5910450696486934,
+        0.5756465366978198
+      ]
+    },
+    "bootstrap_n": 30,
+    "bootstrap_95": [
+      [
+        0.06661997748333598,
+        0.0673488263714267
+      ],
+      [
+        0.08390212056599934,
+        0.07297038437410332
+      ]
+    ],
+    "geometry_uncertainty": "not estimated",
+    "modeling_uncertainty": "not estimated",
+    "assumptions": "Effective diagonal scale. Holdout source split; local disagreement added after validation. Pair blocks share sources: bootstrap intervals exploratory. Q factor selection uses reserve; not independent final test."
+  }
+}

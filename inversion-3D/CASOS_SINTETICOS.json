@@ -1,0 +1,116 @@
+{
+  "09b_unet_esfera_dd": {
+    "fn": "case_09b_unet_esfera_dd",
+    "parameters": {
+      "RHO_MIN": 25.0,
+      "RHO_MAX": 1800.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.005,
+      "ADD_NOISE": true,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "UNET"
+  },
+  "09a_unet_esfera_pp": {
+    "fn": "case_09a_unet_esfera_pp",
+    "parameters": {
+      "RHO_MIN": 5.0,
+      "RHO_MAX": 1800.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.005,
+      "ADD_NOISE": true,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "UNET"
+  },
+  "08b_unet_capas_dd": {
+    "fn": "case_08b_unet_capas_dd",
+    "parameters": {
+      "RHO_MIN": 25.0,
+      "RHO_MAX": 1800.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.005,
+      "ADD_NOISE": true,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "UNET"
+  },
+  "07_neural_field_esfera": {
+    "fn": "case_07_neural_field_esfera",
+    "parameters": {
+      "FOURIER_BANDS": 8,
+      "NETWORK_WIDTH": 192,
+      "NETWORK_SEED": 20260915,
+      "RHO_MIN": 5.0,
+      "RHO_MAX": 1800.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.005,
+      "ADD_NOISE": true,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "MLP"
+  },
+  "05_tensor_capas_bloque": {
+    "fn": "case_05_tensor_capas_bloque",
+    "parameters": {
+      "RHO_MIN": 5.0,
+      "RHO_MAX": 1800.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.005,
+      "ADD_NOISE": true,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "DIRECTO"
+  },
+  "06_neural_field_capas": {
+    "fn": "case_06_neural_field_capas",
+    "parameters": {
+      "FOURIER_BANDS": 4,
+      "NETWORK_WIDTH": 128,
+      "NETWORK_SEED": 20260915,
+      "RHO_MIN": 1.0,
+      "RHO_MAX": 1500.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.001,
+      "ADD_NOISE": false,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "MLP"
+  },
+  "08a_unet_capas_pp": {
+    "fn": "case_08a_unet_capas_pp",
+    "parameters": {
+      "RHO_MIN": 5.0,
+      "RHO_MAX": 1800.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.005,
+      "ADD_NOISE": true,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "UNET"
+  },
+  "04_tensor_capas": {
+    "fn": "case_04_tensor_capas",
+    "parameters": {
+      "RHO_MIN": 1.0,
+      "RHO_MAX": 1500.0,
+      "RELATIVE_ERROR": 0.05,
+      "ABSOLUTE_FLOOR_FRACTION": 0.001,
+      "ADD_NOISE": false,
+      "NOISE_SEED": 12345
+    },
+    "architecture": "DIRECTO"
+  },
+  "03_esfera_tensor_equivalente": {
+    "fn": "case_03_esfera_tensor_equivalente",
+    "parameters": {
+      "RELATIVE_ERROR": 0.02,
+      "ABSOLUTE_FLOOR_FRACTION": 0.01,
+      "ADD_NOISE": false,
+      "NOISE_SEED": 20260908,
+      "RHO_MIN": 1.0,
+      "RHO_MAX": 180.0
+    },
+    "architecture": "DIRECTO"
+  }
+}

@@ -1,0 +1,13 @@
+Entorno existente e2e (según registros suministrados, no instalado aquí)
+Python 3.12.4
+NumPy 1.26.4
+SciPy 1.17.1
+SimPEG 0.18.1 modificado
+discretize 0.10.0 modificado
+pymatsolver 0.4.0
+PyTorch 2.4.0+cu121
+Matplotlib 3.9.1
+empymod 2.3.1
+utm 0.7.0
+Pandas y pyproj (registrar versiones al ejecutar)
+No instalar dctorch en este entorno.

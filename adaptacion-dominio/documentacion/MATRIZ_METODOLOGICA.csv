@@ -1,0 +1,10 @@
+﻿ruta,metodologia,rol,estado,presupuesto_iter,presupuesto_evaluaciones,perdida,chi2,rpe_datos_pct,rpe_modelo_pct,iteracion_metrica,fuente_metricas
+reales/notebooks/01_transferencia_real_827_a_828_829_830.ipynb,U-Net / WLS / Adam / fine-tuning,transferencia,Parcial / KeyboardInterrupt,,,,,,,,salidas incrustadas
+sinteticos/notebooks/01_fuente_unet_capas_dd_huber_lbfgs.ipynb,U-Net DD / Huber-LBFGS,fuente,Ejecutado,300,450,'HUBER',1.053332914045796,5.4282746236107675,12.865958860088892,300,JSON de salida incrustada
+sinteticos/notebooks/02_control_unet_esfera_dd_huber_lbfgs.ipynb,U-Net DD / Huber-LBFGS,control,Ejecutado,300,450,'HUBER',1.3060372042724522,5.917264524267343,14.118184286168727,300,JSON de salida incrustada
+sinteticos/notebooks/03_fuente_unet_capas_dd_wls_lbfgs.ipynb,U-Net DD / WLS-LBFGS,fuente,Ejecutado,600,900,'WLS',1.0065392710347407,5.061824984466686,12.639104177301373,600,JSON de salida incrustada
+sinteticos/notebooks/04_control_unet_esfera_dd_wls_lbfgs.ipynb,U-Net DD / WLS-LBFGS,control,Ejecutado,600,900,'WLS',1.0736017059520702,5.433620714991707,13.499966905345914,600,JSON de salida incrustada
+sinteticos/notebooks/05_transferencia_conjunta_completa.ipynb,U-Net + corrección / AdamW-LBFGS / 600,transferencia,Ejecutado,20 / 600,,,1.082849,5.011221,,590,"tabla incrustada, checkpoint seleccionado"
+sinteticos/notebooks/06_transferencia_conjunta_reducida.ipynb,U-Net + corrección / AdamW-LBFGS / 300,transferencia,Ejecutado,20 / 600,,,1.266302,5.047163,,285,"tabla incrustada, checkpoint seleccionado"
+sinteticos/notebooks/07_transferencia_capas_esfera_dd_huber_lbfgs.ipynb,U-Net DD / Huber-LBFGS,transferencia,Ejecutado,600,900,'HUBER',1.1973323590262002,5.4552550267286435,19.18851128112245,514,JSON de salida incrustada
+sinteticos/notebooks/08_transferencia_capas_esfera_dd_wls_lbfgs.ipynb,U-Net DD / WLS-LBFGS,transferencia,Ejecutado,600,900,'WLS',46.083203091465876,9.119601391302853,15.131355093502856,7,JSON de salida incrustada

@@ -1,0 +1,231 @@
+{
+  "indexed_operator_cpu": {
+    "prediction": 9.321878362235868e-16,
+    "jvp_fd": 5.521504787002619e-11,
+    "duality": 7.060582469517406e-16
+  },
+  "regularization_gradient_relative": 1.0264233854602032e-16,
+  "geometry_mock": {
+    "09b_unet_esfera_dd": {
+      "n_data": 410874,
+      "n_electrodes": 96,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        50.0,
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "276c392b14f358abb0ce204a3d26ffc490fa58fb83ca75988a78730720f04268"
+    },
+    "09a_unet_esfera_pp": {
+      "n_data": 9120,
+      "n_electrodes": 96,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        50.0,
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "d4e80cd0f0b07ec6c2e310eafcbe8f5564e1e084a93ae81f55256aa5905c75b2"
+    },
+    "08b_unet_capas_dd": {
+      "n_data": 410874,
+      "n_electrodes": 96,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "276c392b14f358abb0ce204a3d26ffc490fa58fb83ca75988a78730720f04268"
+    },
+    "07_neural_field_esfera": {
+      "n_data": 9120,
+      "n_electrodes": 96,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        50.0,
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "d4e80cd0f0b07ec6c2e310eafcbe8f5564e1e084a93ae81f55256aa5905c75b2"
+    },
+    "05_tensor_capas_bloque": {
+      "n_data": 9120,
+      "n_electrodes": 96,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        50.0,
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "d4e80cd0f0b07ec6c2e310eafcbe8f5564e1e084a93ae81f55256aa5905c75b2"
+    },
+    "06_neural_field_capas": {
+      "n_data": 9900,
+      "n_electrodes": 100,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "3fae4fa9fb3f0d8c25939322f925e508b36c877fdadf39698554791e499cd79b"
+    },
+    "08a_unet_capas_pp": {
+      "n_data": 9120,
+      "n_electrodes": 96,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "d4e80cd0f0b07ec6c2e310eafcbe8f5564e1e084a93ae81f55256aa5905c75b2"
+    },
+    "04_tensor_capas": {
+      "n_data": 9900,
+      "n_electrodes": 100,
+      "cells": 25000,
+      "shape": [
+        50,
+        50,
+        10
+      ],
+      "truth_unique": [
+        300.0,
+        600.0,
+        1000.0
+      ],
+      "geometry_digest": "3fae4fa9fb3f0d8c25939322f925e508b36c877fdadf39698554791e499cd79b"
+    },
+    "03_esfera_tensor_equivalente": {
+      "n_data": 9120,
+      "n_electrodes": 96,
+      "cells": 8192,
+      "shape": [
+        32,
+        16,
+        16
+      ],
+      "truth_unique": [
+        20.0,
+        100.0
+      ],
+      "geometry_digest": "d4e80cd0f0b07ec6c2e310eafcbe8f5564e1e084a93ae81f55256aa5905c75b2"
+    }
+  },
+  "trainer_linear_cpu": [
+    {
+      "mode": "WLS",
+      "accepted": 10,
+      "physics": 11,
+      "initial_loss": 11.564637137794625,
+      "final_loss": 0.4938847096851415
+    },
+    {
+      "mode": "HUBER",
+      "accepted": 9,
+      "physics": 10,
+      "initial_loss": 3.4406921073700047,
+      "final_loss": 0.3637197033891398
+    }
+  ],
+  "limits": "No SimPEG/discretize/CUDA available in this runtime. Mock geometry verifies indices and model arrays, not actual drape or assembly. No real ERT run performed.",
+  "counts": {
+    "historical_synthetic": 16,
+    "real_active": 18,
+    "new_synthetic": 20,
+    "executed_real_images": 60,
+    "notebooks_total": 62
+  },
+  "original_synthetic_notebooks_byte_identical": true,
+  "real_executed_code_unchanged_except_display_and_root": true,
+  "shared_modules_byte_identical": true,
+  "colab_magic_compile": true,
+  "parameterizations_cpu_actual_shape": [
+    {
+      "architecture": "DIRECTO",
+      "case": "04_tensor_capas",
+      "parameters": 25000,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 0.0
+    },
+    {
+      "architecture": "MLP",
+      "case": "06_neural_field_capas",
+      "parameters": 89729,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 0.0
+    },
+    {
+      "architecture": "MLP",
+      "case": "07_neural_field_esfera",
+      "parameters": 205249,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 0.0
+    },
+    {
+      "architecture": "UNET",
+      "case": "08b_unet_capas_dd",
+      "parameters": 1328322,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 4.7913021106182896e-08
+    }
+  ]
+}

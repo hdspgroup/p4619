@@ -1,0 +1,27 @@
+{
+  "tests": [
+    {
+      "state": "inicial",
+      "analytical": 2.656360229308647,
+      "finite_difference": 2.6583101321975278,
+      "relative_error": 0.0007335121907949983,
+      "model_steps": [
+        7.635098387925865e-05,
+        7.634620124452596e-05
+      ],
+      "h": 0.0001
+    },
+    {
+      "state": "perturbado",
+      "analytical": 2.4218598962218163,
+      "finite_difference": 2.4224003821871065,
+      "relative_error": 0.00022311999670435526,
+      "model_steps": [
+        6.947030423098965e-05,
+        6.946634948956643e-05
+      ],
+      "h": 0.0001
+    }
+  ],
+  "physics_evaluations": 5
+}

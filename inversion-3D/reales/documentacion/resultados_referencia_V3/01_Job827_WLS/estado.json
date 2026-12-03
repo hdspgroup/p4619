@@ -1,0 +1,9 @@
+{
+  "data_objective": "WLS",
+  "optimizer": "LBFGS_theta",
+  "status": "presupuesto",
+  "accepted": 300,
+  "physical_evaluations": 348,
+  "physical_audit_evaluations": 6,
+  "elapsed_s": 2970.423002319876
+}

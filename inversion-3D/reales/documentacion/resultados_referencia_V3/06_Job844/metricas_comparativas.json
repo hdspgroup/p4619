@@ -1,0 +1,23 @@
+{
+    "n": 20859,
+    "error_source": "STD_R_V_PER_A de INCERTIDUMBRE.csv",
+    "rms_residuo_normalizado": 7.11872520223259,
+    "rms_rel_individual_pct_no_ceros": 60.52679065015266,
+    "n_dobs_cero_excluidos_solo_del_rms_rel_individual": 0,
+    "rmse_v_per_a": 7.545438864717857,
+    "mae_v_per_a": 3.1840369161752533,
+    "rpe_global_l2_pct": 17.03163777166118,
+    "chi2_mean": 50.67624850490143,
+    "n_rho_pred_positive": 20839,
+    "n_rho_pred_excluded_log": 20,
+    "rmse_log10_rhoa_positive": 0.14175184947671565,
+    "pct_factor2_rhoa_positive": 94.73583185373579,
+    "data_objective": "HUBER",
+    "robust_scale": 1.0,
+    "data_loss_selected": 2.152125862069423,
+    "mean_robust_weight": 0.6799030820277902,
+    "median_robust_weight": 0.766044370295449,
+    "pct_weight_below_half": 34.74759096792751,
+    "iteration": 300,
+    "job": 844
+}

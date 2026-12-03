@@ -1,0 +1,32 @@
+{
+  "status": "EMPIRICAL_V5_EFFECTIVE",
+  "a_ohm": 0.0659752362465462,
+  "b_relative": 0.07490564247452648,
+  "calibration_count": 919,
+  "train_count": 626,
+  "holdout_count": 17,
+  "holdout_blocks": 17,
+  "fit_all_fallback": false,
+  "holdout_median_abs_z": 0.7148035905029049,
+  "holdout_within2": 1.0,
+  "q_conditioned": false,
+  "q_factors": {
+    "0": 1.0,
+    "1": 1.0
+  },
+  "q_validation": {},
+  "bootstrap_n": 30,
+  "bootstrap_95": [
+    [
+      0.04868962557292245,
+      0.05880969043152345
+    ],
+    [
+      0.08566131144196105,
+      0.07767359995361336
+    ]
+  ],
+  "geometry_uncertainty": "not estimated",
+  "modeling_uncertainty": "not estimated",
+  "assumptions": "Effective diagonal scale. Holdout source split; local disagreement added after validation. Pair blocks share sources: bootstrap intervals exploratory. Q factor selection uses reserve; not independent final test."
+}

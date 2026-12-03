@@ -1,0 +1,15 @@
+{
+  "beta_initial": 60.57890217735492,
+  "lambda_d": 0.2817899381596033,
+  "lambda_m": 0.004651618435319542,
+  "beta0_ratio": 1.0,
+  "spacing": 2.9980888106555073,
+  "L_XY": 11.992355242622029,
+  "L_Z": 7.495222026638768,
+  "alpha_smallness": 1.0,
+  "low_sens_strength": 3.0,
+  "smallness_reference": "media ponderada del modelo actual en n\u00facleo; no modelo fijo",
+  "cooling_factor": 2.0,
+  "cooling_every": 15,
+  "max_coolings": 8
+}

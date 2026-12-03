@@ -1,0 +1,138 @@
+{
+  "synthetic": {
+    "politica_beta": "PASS: meseta, rescate, límites y discrepancia",
+    "covarianza": "PASS: B C B^T, signo de covarianza compartida",
+    "bosque": "PASS: rango y selección única",
+    "split": "PASS: mismos AB y BA en misma partición"
+  },
+  "jobs": [
+    {
+      "job": 827,
+      "n": 10192,
+      "sources": 168,
+      "rho_min": 13.177668453758177,
+      "rho_max": 1997.145571731607,
+      "status": "PASS lectura real, hashes, coordenadas, rango, sigma, rango algebraico"
+    },
+    {
+      "job": 828,
+      "n": 8309,
+      "sources": 187,
+      "rho_min": 20.56561610711443,
+      "rho_max": 1995.5782468790053,
+      "status": "PASS lectura real, hashes, coordenadas, rango, sigma, rango algebraico"
+    },
+    {
+      "job": 829,
+      "n": 3706,
+      "sources": 122,
+      "rho_min": 19.853003284292097,
+      "rho_max": 1986.7163478201248,
+      "status": "PASS lectura real, hashes, coordenadas, rango, sigma, rango algebraico"
+    },
+    {
+      "job": 830,
+      "n": 5062,
+      "sources": 130,
+      "rho_min": 4.593616194950448,
+      "rho_max": 1996.258221549043,
+      "status": "PASS lectura real, hashes, coordenadas, rango, sigma, rango algebraico"
+    },
+    {
+      "job": 843,
+      "n": 13788,
+      "sources": 292,
+      "rho_min": 23.87526740577184,
+      "rho_max": 1990.5274417907617,
+      "status": "PASS lectura real, hashes, coordenadas, rango, sigma, rango algebraico"
+    },
+    {
+      "job": 844,
+      "n": 20859,
+      "sources": 327,
+      "rho_min": 10.091840488576157,
+      "rho_max": 1999.9231985886788,
+      "status": "PASS lectura real, hashes, coordenadas, rango, sigma, rango algebraico"
+    }
+  ],
+  "cuda_inversion": "NOT_RUN",
+  "physics_neural_cells_unchanged": [
+    {
+      "file": "01_Job827.ipynb",
+      "physics_architecture_cells_identical": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "02_Job828.ipynb",
+      "physics_architecture_cells_identical": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "03_Job829.ipynb",
+      "physics_architecture_cells_identical": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "04_Job830.ipynb",
+      "physics_architecture_cells_identical": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "05_Job843.ipynb",
+      "physics_architecture_cells_identical": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "06_Job844.ipynb",
+      "physics_architecture_cells_identical": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "operator_regularizer_unchanged": true,
+  "replay_beta_829": {
+    "iteration": 15,
+    "beta_old": 1024.4255547997077,
+    "eligible": true,
+    "reason": "meseta_con_mal_ajuste",
+    "progress": 0.00033861543513542667,
+    "plateau": 0.00010222563044315126,
+    "bad_fit": true,
+    "limitation": "Replay de regla en historial V4.5; no es una nueva inversión ni predice beta V5."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "n_cells": 53824,
+  "rho_min": 57.88164449824057,
+  "rho_max": 1861.4957209292988,
+  "pct_contrast_gt2": 0.0,
+  "pct_contrast_gt5": 0.0,
+  "pct_deep_contrast_gt2": 0.0,
+  "pct_near_bounds": 0.0
+}

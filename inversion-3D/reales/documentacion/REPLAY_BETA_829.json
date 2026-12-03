@@ -1,0 +1,10 @@
+{
+  "iteration": 15,
+  "beta_old": 1024.4255547997077,
+  "eligible": true,
+  "reason": "meseta_con_mal_ajuste",
+  "progress": 0.00033861543513542667,
+  "plateau": 0.00010222563044315126,
+  "bad_fit": true,
+  "limitation": "Replay de regla en historial V4.5; no es una nueva inversi\u00f3n ni predice beta V5."
+}

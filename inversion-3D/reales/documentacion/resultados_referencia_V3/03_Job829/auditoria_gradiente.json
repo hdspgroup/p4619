@@ -1,0 +1,79 @@
+{
+  "h": 0.002,
+  "analytical": 0.12321253592701109,
+  "finite_difference": 0.12321253444613767,
+  "relative_error": 1.2018853542338925e-08,
+  "jvp_fd_relative": 1.3295643318014363e-08,
+  "jvp_weighted_fd_relative": 1.6383764897213893e-08,
+  "duality_relative": 2.252658417165508e-16,
+  "linearized_loss_fd": 0.12321253592695314,
+  "linearized_loss_relative": 4.703550775041582e-13,
+  "chain_fd": 0.1232125347132055,
+  "chain_fd_relative": 9.851315765618244e-09,
+  "huber_transitions": 0,
+  "passed": true,
+  "pcg_residuals": [
+    9.98895362308647e-09,
+    9.989070352192725e-09
+  ],
+  "tests": [
+    {
+      "h": 0.05,
+      "analytical": 0.12321253592701109,
+      "finite_difference": 0.11567989570963277,
+      "relative_error": 0.06113533952292418,
+      "jvp_fd_relative": 8.057581224496235e-06,
+      "jvp_weighted_fd_relative": 9.911816696775995e-06,
+      "duality_relative": 2.252658417165508e-16,
+      "linearized_loss_fd": 0.1156820439941697,
+      "linearized_loss_relative": 0.061117903922554735,
+      "chain_fd": 0.1232118220342319,
+      "chain_fd_relative": 5.79399469239151e-06,
+      "huber_transitions": 1,
+      "passed": false,
+      "pcg_residuals": [
+        9.987558898744947e-09,
+        9.990480068223143e-09
+      ]
+    },
+    {
+      "h": 0.01,
+      "analytical": 0.12321253592701109,
+      "finite_difference": 0.123082817167397,
+      "relative_error": 0.0010528048841632301,
+      "jvp_fd_relative": 3.2251708732607415e-07,
+      "jvp_weighted_fd_relative": 3.9661273577789714e-07,
+      "duality_relative": 2.252658417165508e-16,
+      "linearized_loss_fd": 0.12308286969942017,
+      "linearized_loss_relative": 0.001052378531253758,
+      "chain_fd": 0.12321250730474566,
+      "chain_fd_relative": 2.3229994592206386e-07,
+      "huber_transitions": 1,
+      "passed": true,
+      "pcg_residuals": [
+        9.988720140316857e-09,
+        9.989304273586059e-09
+      ]
+    },
+    {
+      "h": 0.002,
+      "analytical": 0.12321253592701109,
+      "finite_difference": 0.12321253444613767,
+      "relative_error": 1.2018853542338925e-08,
+      "jvp_fd_relative": 1.3295643318014363e-08,
+      "jvp_weighted_fd_relative": 1.6383764897213893e-08,
+      "duality_relative": 2.252658417165508e-16,
+      "linearized_loss_fd": 0.12321253592695314,
+      "linearized_loss_relative": 4.703550775041582e-13,
+      "chain_fd": 0.1232125347132055,
+      "chain_fd_relative": 9.851315765618244e-09,
+      "huber_transitions": 0,
+      "passed": true,
+      "pcg_residuals": [
+        9.98895362308647e-09,
+        9.989070352192725e-09
+      ]
+    }
+  ],
+  "validated": true
+}

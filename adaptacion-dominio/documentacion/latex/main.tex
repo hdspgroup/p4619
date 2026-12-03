@@ -1,0 +1,170 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Lato}
+\setmonofont{DejaVu Sans Mono}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,float,xcolor,hyperref,fancyhdr,titlesec,microtype,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{navy}{HTML}{17364D}
+\definecolor{teal}{HTML}{176E70}
+\definecolor{muted}{HTML}{596C7A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={TRE 3D - Monografía técnica}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\textcolor{muted}{TRE 3D | Documentación científica}}\fancyhead[R]{\small\sffamily\textcolor{muted}{Diciembre 2026}}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{.35pt}
+\titleformat{\section}{\Large\sffamily\bfseries\color{navy}}{\thesection}{.7em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{teal}}{\thesubsection}{.6em}{}
+\renewcommand{\contentsname}{Contenido}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabla}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\renewcommand{\arraystretch}{1.22}
+\setlength{\emergencystretch}{3em}\setlength{\tabcolsep}{5pt}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}
+\vspace*{15mm}{\color{teal}\rule{\linewidth}{2pt}}\par\vspace{9mm}
+{\sffamily\large\color{teal} MONOGRAFÍA TÉCNICA Y METODOLÓGICA}\par\vspace{15mm}
+{\sffamily\bfseries\Huge\color{navy} Transferencia de parámetros neuronales en tomografía de resistividad eléctrica 3D}\par\vspace{8mm}
+{\Large\color{muted} Adaptación de dominio entre problemas inversos sintéticos y levantamientos de campo}\par\vspace{18mm}
+\begin{tikzpicture}[node distance=6mm, every node/.style={font=\sffamily\small,align=center}, block/.style={draw=teal,rounded corners=2pt,minimum height=13mm,text width=32mm}]
+\node[block] (a) {Física y datos};\node[block,right=of a] (b) {Parametrización};\node[block,right=of b] (c) {Optimización};\node[block,right=of c] (d) {Evaluación};\draw[-{Stealth},teal,thick] (a)--(b);\draw[-{Stealth},teal,thick] (b)--(c);\draw[-{Stealth},teal,thick] (c)--(d);
+\end{tikzpicture}\par\vfill
+{\sffamily\large\textbf{Repositorio:} \texttt{adaptacion-dominio}}\par
+9 notebooks incluidos | Código y salidas originales preservados\par
+Diciembre de 2026\par\vspace{5mm}
+{\small\color{muted} Documento elaborado a partir del código y las ejecuciones suministradas. No constituye una nueva campaña de inversiones ni una validación de CUDA. Autoría y afiliación del desarrollo: consultar los archivos fuente y confirmar antes de publicación.}
+\end{titlepage}\tableofcontents\clearpage
+\section{Introducción y objetivo científico}
+El objetivo es estudiar si una red entrenada mediante la física de un problema inverso fuente proporciona una inicialización útil para otro problema inverso. Se incluyen cuatro protocolos de transferencia sintética, cuatro notebooks de fuente y control para las variantes estandarizadas y un notebook de transferencia real recuperado. Cada notebook conserva íntegramente código, contadores y salidas. La adaptación aquí se refiere a transferencia de parámetros y fine-tuning; no se implementa alineamiento adversarial, MMD ni adaptación estadística explícita de distribuciones.
+
+La pregunta científica requiere distinguir tres resultados: ajuste de datos, recuperación de resistividad y costo total (incluido el entrenamiento fuente). Una reducción de $\chi^2$ durante el ajuste fino no demuestra que sea mejor que iniciar desde cero. Se necesitan controles con idéntico objetivo, arquitectura, datos, incertidumbres, inicialización física cuando proceda, criterios de parada y presupuesto. Los protocolos incluidos proporcionan evidencia de funcionamiento de la transferencia, no una prueba general de superioridad.
+\section{Formulación matemática de la transferencia}
+Sea $s$ el dominio fuente y $t$ el objetivo. Cada uno posee su operador $F_j$, datos $d_j$ e incertidumbres $s_j$. Para una red $m_j=g_\theta(z_j)$ y regularización $R_j$, se resuelven
+\begin{align}\theta_s^*&\in\arg\min_\theta\{\phi_{d,s}(F_s(m_s(\theta)),d_s)+\beta_s R_s(m_s(\theta))\},\\
+\theta_t^{(0)}&=\theta_s^*,\\
+\theta_t^*&\in\arg\min_\theta\{\phi_{d,t}(F_t(m_t(\theta)),d_t)+\beta_t R_t(m_t(\theta))\}.
+\end{align}
+El operador y los datos del objetivo gobiernan su ajuste fino. No se transfiere directamente un volumen de resistividad como referencia geológica fija. En el caso conjunto existe además una corrección de campo $\Delta m$, optimizada según el protocolo; la transferencia se verifica sobre los tensores de la red y se reinicializa la corrección objetivo. La fórmula expresa el principio, no garantiza mínimos globales.
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=9mm,every node/.style={font=\small\sffamily,align=center},b/.style={draw=teal,rounded corners,minimum height=12mm,text width=46mm}]
+\node[b](a){Dominio fuente\\Datos y física};\node[b,right=of a](b){Entrenamiento\\$\theta_s^*$};\node[b,below=of b](c){Inicialización objetivo\\$\theta_t^{(0)}=\theta_s^*$};\node[b,left=of c](d){Dominio objetivo\\Datos y física};\node[b,below=of c](e){Ajuste fino\\$\theta_t^*$};\node[b,left=of e](f){Control\\Inicialización aleatoria};\draw[-{Stealth},teal,thick](a)--(b);\draw[-{Stealth},teal,thick](b)--(c);\draw[-{Stealth},teal,thick](d)--(c);\draw[-{Stealth},teal,thick](c)--(e);\draw[-{Stealth},dashed,muted](f)--(e);\end{tikzpicture}
+\caption{Protocolo conceptual; la comparación con control debe realizarse con condiciones equivalentes.}\end{figure}
+\section{Operador físico, pérdidas y regularización}
+
+\subsection{Problema directo y variable de inversión}
+La resistividad eléctrica $\rho>0$ y la conductividad $\sigma=1/\rho$ se vinculan mediante la variable de inversión $m=\ln\rho$, de modo que $\sigma=\exp(-m)$. En condiciones de corriente continua, el potencial $u$ satisface
+\begin{equation}\nabla\cdot(\sigma\nabla u)=-q,\qquad A(\sigma)u=q_h.\end{equation}
+La segunda ecuación corresponde a la discretización nodal con condiciones de frontera Robin de la implementación SimPEG modificada. La respuesta medida es una diferencia de potencial normalizada por corriente, con la convención de signo del procesamiento. La resistividad aparente es una transformación geométrica de esa resistencia, no la resistividad verdadera de una celda. En la formulación común el operador físico trabaja en doble precisión; las redes estandarizadas utilizan FP32 y convierten el modelo a FP64.
+
+\subsection{Reciprocidad y diferenciación}
+Para una base de inyecciones $E$ y una matriz nodal $A$, se define $U=A^{-1}E$ y $T=E^TU$. Cada dato dipolo--dipolo se forma con la combinación
+\begin{equation}F_i(m)=T_{M,A}-T_{N,A}-T_{M,B}+T_{N,B}.\end{equation}
+En polo--polo, los retornos remotos se representan por índices -1 y aportan cero a la proyección; no se agrega un electrodo ficticio. El operador de campo usa una base de referencia común, mientras que el sintético usa una base de polos e índices. Para una perturbación $\delta m$, $\delta\sigma=-\sigma\odot\delta m$ y
+\begin{equation}\delta U=-A^{-1}(\delta A)U,\qquad \delta T=-U^T(\delta A)U.\end{equation}
+La segunda identidad supone el sistema simétrico de esta implementación. Permite evaluar JVP y VJP sin almacenar un Jacobiano denso global. El gradiente en parámetros se obtiene por la regla de la cadena. Los módulos \texttt{ert\_\allowbreak{}sintetico.py}, \texttt{ert\_\allowbreak{}reciproco.py} y \texttt{regularizacion\_\allowbreak{}estable.py} implementan esas proyecciones y productos. El PCG opera sobre matrices dispersas, con precondicionamiento diagonal y posibilidad de reutilizar el estado inicial; los parches se conservan, no se reinstalan automáticamente.
+
+\subsection{Pérdidas de los experimentos estandarizados}
+Dados $N$ datos observados $d_i$ e incertidumbres positivas $s_i$, los residuos normalizados son $e_i=(F_i(m)-d_i)/s_i$. Las pérdidas WLS y Huber son
+\begin{align}\phi_d^{\mathrm{WLS}}&=\frac{1}{2N}\sum_i e_i^2,\\
+\phi_d^{\mathrm{Huber}}&=\frac1N\sum_i h_\delta(e_i),&
+h_\delta(e)&=\begin{cases}e^2/2,&|e|\le\delta,\\\delta(|e|-\delta/2),&|e|>\delta.\end{cases}\end{align}
+Se usa $\delta=1$ en los protocolos estandarizados. La derivada $\psi$ es $e$ para WLS y $\operatorname{clip}(e,-\delta,\delta)$ para Huber. Así $g_d=J_F^T[\psi(e)/(Ns)]$. Huber limita la influencia de residuos grandes, pero no garantiza un mejor modelo geológico ni un menor $\chi^2$. La métrica $\chi^2=N^{-1}\sum_i e_i^2$ es común; la RPE global de datos, cuando así se define, es $100\|F-d\|_2/\|d\|_2$. No confundir el error de datos con el error respecto a una verdad sintética.
+
+\subsection{Regularización espacial estandarizada}
+El objetivo en parámetros es $\Phi(\theta)=\phi_d(F(m(\theta)))+\beta\phi_m(m(\theta))$. El módulo \texttt{ModelRegularizer} define $\phi_m=\phi_s+\phi_X+\phi_Y+\phi_Z$. Con volúmenes efectivos $V_j$, volumen total $V$ y sensibilidad inicial $S_j$, se tiene
+\begin{align}
+\bar m&=\frac{\sum_{j\in\mathrm{core}}V_jm_j}{\sum_{j\in\mathrm{core}}V_j},&w_j&=1+\frac{3S_{\mathrm{med}}}{S_j+S_{\mathrm{med}}},\\
+\phi_s&=\frac{\alpha_s}{2V}\sum_j V_jw_j(m_j-\bar m)^2,\\
+\phi_a&=\frac1{2V}\sum_{(i,j)\in\mathcal E_a}\frac{V_i+V_j}{2}\left(\frac{L_a}{\Delta_a}\right)^2(m_j-m_i)^2.
+\end{align}
+La media depende del modelo actual: no es un modelo de referencia externo. La sensibilidad pondera smallness; el término por aristas es anisótropo. Las longitudes $L_X=L_Y=4s_e$ y $L_Z=2.5s_e$ se relacionan con el espaciamiento de referencia $s_e$, no con una resolución garantizada. La derivada de la media y los productos Hessiano-vector están implementados explícitamente en el módulo. Estos términos no reemplazan las penalizaciones de orden superior, Charbonnier o TV de las otras estrategias.
+
+\subsection{Optimización y criterios de parada}
+La estimación inicial de $\beta$ usa una razón aproximada de curvaturas de datos y regularización en el espacio del modelo (potencia, ocho pasos), no una razón espectral en el espacio de pesos. La continuación comprueba mesetas, ajuste insuficiente, presupuesto y diagnósticos espaciales; véase \texttt{politica\_\allowbreak{}beta.py}. El descenso L-BFGS sobre pesos usa memoria limitada y búsqueda Armijo, con control de cambio máximo en $m$. Al cambiar $\beta$ se reinicia la memoria. No comparar directamente el valor total del objetivo entre etapas de $\beta$ diferente. En los experimentos con presupuesto extendido se permiten hasta 600 aceptaciones y 900 evaluaciones físicas; en los demás, típicamente 300 y 450. Agotar presupuesto o terminar por Armijo no prueba convergencia al mínimo.
+\section{Diseño de dominios y compatibilidad}
+Las transferencias estandarizadas comparten geometría DD de 96 electrodos y 410874 observaciones, con malla tensorial de 50 por 50 por 10 celdas. El dominio fuente es estratificado y el objetivo incluye esfera conductora. El backend verifica geometría, compatibilidad de la arquitectura y ruido de entrada, y utiliza los pesos correspondientes a la misma pérdida. La física del objetivo se evalúa con sus propios datos y se reinician optimizador y estimación de $\beta$. Se mantienen las cadenas de nombres de resultados originales porque son utilizadas por la búsqueda de checkpoints.
+
+Los protocolos conjuntos 05 y 06 no son exactamente los mismos problemas que los estandarizados. Sus notebooks definen fuente y objetivo heterogéneos propios (capas con inclusiones adicionales, como lente y dique inclinado, más las geometrías especificadas en código). Usan distintas semillas de observación para fuente y objetivo, 12345 y 54321 cuando así está configurado, y conservan su arquitectura de 5608353 parámetros junto a un campo de 25000 parámetros. La geometría es DD densa compartida; la similitud geométrica no implica que las distribuciones geológicas sean iguales. La selección de checkpoint emplea el principio de discrepancia y criterios geométricos; la verdad sintética se utiliza para evaluación, no para seleccionar el modelo.
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/fuente_modelo.png}\caption{Fuente estandarizada Huber (capas), salida del notebook 01.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/control_modelo.png}\caption{Control estandarizado Huber (esfera) desde cero, salida del notebook 02.}\end{figure}
+\section{Protocolos conjuntos: presupuesto completo y reducido}
+Los notebooks 05 y 06 entrenan el generador U-Net con AdamW y la corrección física con L-BFGS (una evaluación de campo por iteración según el protocolo). En 05 se prevén 600 iteraciones fuente y 600 objetivo. El código verifica la transferencia de los 36 tensores de la red mediante hash, reinicia la corrección del campo y mide el cambio de parámetros durante el objetivo. El control objetivo desde cero está desactivado en la ejecución incluida. En 06 se permite reutilizar la fuente si se encuentran los archivos esperados de 05; de lo contrario, se entrena nuevamente. En la ejecución suministrada no se reutilizó la fuente, se ejecutaron 600 iteraciones fuente y 300 objetivo, y el objetivo agotó su presupuesto sin cumplir la discrepancia.
+\begin{longtable}{@{}lrrrr@{}}
+\toprule
+Protocolo & Iter. objetivo & Checkpoint & $\chi^2$ sel. & RPE (\%) \\ \midrule
+\endfirsthead
+\toprule
+Protocolo & Iter. objetivo & Checkpoint & $\chi^2$ sel. & RPE (\%) \\ \midrule
+\endhead
+05 completo & 600 & 590 & 1.083 & 5.011 \\
+06 reducido & 300 & 285 & 1.266 & 5.047 \\
+\bottomrule
+\end{longtable}
+La inversión objetivo de 05 registró 4242.2 s; la de 06 registró 2263.9 s, con 4716.0 s de entrenamiento fuente en esa ejecución. Esos tiempos pertenecen a las ejecuciones originales, no a un benchmark de hardware nuevo. El ahorro de presupuesto objetivo no demuestra una mejora del costo total ni equivalencia de modelos. La salida de 06 advierte explícitamente que no se debe afirmar calidad equivalente a 600 iteraciones. Para comparar costo, usar un mismo objetivo, entorno, criterio de calidad y control desde cero.
+\section{Transferencia estandarizada Huber y WLS}
+Los notebooks 01 y 03 generan los pesos fuente; 02 y 04 son controles desde cero. Los 07 y 08 seleccionan checkpoints de la misma pérdida con las comprobaciones internas. El caso 07 Huber parte de la fuente con 300 aceptaciones, mientras que el objetivo permite hasta 600 y 900 evaluaciones. El caso 08 WLS parte de la fuente con presupuesto extendido. La transferencia Huber agota las evaluaciones físicas tras 514 aceptaciones; WLS se detiene tras siete por ausencia de descenso Armijo. Se registran sus métricas, incluidos los resultados desfavorables.
+\begin{longtable}{@{}p{.42\textwidth}p{.09\textwidth}p{.12\textwidth}p{.14\textwidth}p{.14\textwidth}@{}}
+\toprule
+Notebook / rol & Iter. & $\chi^2$ & RPE datos (\%) & RPE modelo (\%) \\ \midrule
+\endfirsthead
+\toprule
+Notebook / rol & Iter. & $\chi^2$ & RPE datos (\%) & RPE modelo (\%) \\ \midrule
+\endhead
+01\_\allowbreak{}fuente\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & 300 & 1.053 & 5.43 & 12.87 \\
+02\_\allowbreak{}control\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & 300 & 1.306 & 5.92 & 14.12 \\
+03\_\allowbreak{}fuente\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & 600 & 1.007 & 5.06 & 12.64 \\
+04\_\allowbreak{}control\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & 600 & 1.074 & 5.43 & 13.50 \\
+07\_\allowbreak{}transferencia\_\allowbreak{}capas\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & 514 & 1.197 & 5.46 & 19.19 \\
+08\_\allowbreak{}transferencia\_\allowbreak{}capas\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & 7 & 46.083 & 9.12 & 15.13 \\
+\bottomrule
+\end{longtable}
+En Huber el $\chi^2$ transferido es inferior al control (1.197 frente a 1.306), pero el error de modelo es superior (19.19\% frente a 14.12\%). En WLS la transferencia tiene tanto peor ajuste normalizado (46.083 frente a 1.074) como mayor error de modelo (15.13\% frente a 13.50\%). El log de WLS registra intentos rechazados y rescate de $\beta$ antes de la parada. Esto no permite atribuir una causa única: revisar escala del gradiente, inicialización, precisión, curvatura y criterio Armijo. No se corrige ni se descarta ese resultado.
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/huber_convergencia.png}\caption{Curvas de la transferencia Huber, notebook 07.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/huber_modelo.png}\caption{Modelo del dominio objetivo transferido Huber, notebook 07.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/wls_convergencia.png}\caption{Curvas de la transferencia WLS y parada temprana, notebook 08.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth,height=.43\textheight,keepaspectratio]{figuras/wls_modelo.png}\caption{Modelo del dominio objetivo transferido WLS, notebook 08.}\end{figure}
+\section{Adaptación entre levantamientos reales}
+El notebook real transfiere los parámetros de una U-Net entrenada con Job 827 hacia Jobs 828, 829 y 830. La optimización usa WLS, Adam, tasa fuente $3\times10^{-4}$ y tasa objetivo $7.5\times10^{-5}$. Los máximos son 900 y 300 iteraciones, respectivamente. El notebook registra verificación GPU y gradiente directo para los objetivos y selecciona pesos fuente y modelos objetivo según sus criterios. El control aleatorio está desactivado. La selección de datos es específica de este protocolo; no equivale a los levantamientos V5.0 incluidos como referencia.
+\begin{longtable}{@{}lrrrr@{}}
+\toprule
+Job / rol & Datos & Iter. & $\chi^2$ inicial & $\chi^2$ sel. \\ \midrule
+\endfirsthead
+\toprule
+Job / rol & Datos & Iter. & $\chi^2$ inicial & $\chi^2$ sel. \\ \midrule
+\endhead
+827 fuente & 6032 & 900 & 20.492 & 1.684 \\
+828 objetivo & 4327 & 300 & 36.194 & 1.561 \\
+829 objetivo & 884 & 243 & 40.531 & 1.075 \\
+830 objetivo & 1211 & 300 & 9.982 & 1.439 \\
+\bottomrule
+\end{longtable}
+La reducción de desajuste durante el ajuste fino está registrada en los outputs; sin control desde cero no se cuantifica un beneficio atribuible exclusivamente a la transferencia. No se dispone de verdad de campo para evaluar el error de modelo. El notebook tiene cuatro de nueve celdas de código ejecutadas y un KeyboardInterrupt registrado. No se eliminó el error ni se completaron artificialmente las celdas pendientes. Se preservan los resultados parciales de los cuatro Jobs.
+
+Para reejecutar exactamente se requieren los archivos XYZ \texttt{Job-NNN\_\allowbreak{}ABMN\_\allowbreak{}Q5\_\allowbreak{}RHO\_\allowbreak{}0\_\allowbreak{}1000.xyz} y las coordenadas \texttt{Job-NNN\_\allowbreak{}ELECTRODOS\_\allowbreak{}EPSG9377.csv} de cada Job. Los cuatro XYZ exactos no están en los ZIP; tampoco está confirmada la identidad de todos los CSV respecto al momento de ejecución. Colocarlos bajo \texttt{reales/datos/Job-NNN/}. No sustituirlos por las observaciones V5.0. Los datos instrumentales disponibles se conservan para su revisión, no se regeneran los XYZ en esta entrega.
+\section{Diseño de controles y evaluación del costo}
+El protocolo mínimo para una comparación controlada exige: misma adquisición y discretización en el objetivo, mismo ruido e incertidumbres, misma arquitectura y rango de resistividad, mismo objetivo, misma política de $\beta$ y criterio de parada; repetir con varias semillas y reportar tanto iteraciones aceptadas como evaluaciones físicas y tiempos de pared. Evaluar RPE y $\chi^2$ junto a RMSE de log-resistividad, error de recuperación y cortes espaciales cuando haya verdad sintética. En datos reales, usar pruebas de consistencia y predicción de observaciones reservadas cuando existan, sin afirmar precisión geológica a partir de datos ajustados.
+
+Para separar costo de fuente y objetivo puede definirse $C_{\mathrm{trans}}=C_s+C_t$ y compararse con $C_{\mathrm{scratch}}$ para una sola transferencia; para $K$ objetivos, amortizar $C_s$ como $C_s/K$ sólo si se usa el mismo entrenamiento fuente. La rapidez por iteración es insuficiente como métrica; se requieren tiempos de preparación, auditoría, solución y optimización. Los resultados disponibles no establecen equivalencia de calidad bajo presupuesto igual. Esta sección define criterios de evaluación, no experimentos realizados.
+\section{Reproducibilidad, auditoría y limitaciones}
+El repositorio es autónomo en código fuente y contiene el backend sintético y el GPU ADERT real; no requiere rutas relativas al otro repositorio. Usa el entorno e2e registrado (Python 3.12.4, PyTorch 2.4.0+cu121, SimPEG 0.18.1 y discretize 0.10.0 modificados), con instrucciones en README. Para 07 ejecutar primero 01; para 08, 03; los controles 02 y 04 se ejecutan independientemente. Para reutilizar fuente del protocolo conjunto reducido ejecutar primero 05. Los identificadores internos de carpetas de ejecución se conservan. Los pesos .pt, NPZ y VTI completos no se suministraron; los outputs no reemplazan los pesos. Se mantiene el registro íntegro, incluidos errores y rutas absolutas impresas.
+
+La comprobación SHA-256 confirma que los nueve notebooks son copias byte por byte; ocho tienen todas las celdas ejecutadas sin error y uno es parcial. Las pruebas CPU de integración indexada, pérdida y regularización pasan sobre sistemas artificiales; la prueba U-Net pasa con 1328322 parámetros y salida 10 por 50 por 50. Se omiten las pruebas de MLP y tensorial L-BFGS que no tienen notebooks en este repositorio. No se verifica instalación limpia, CUDA ni solución física real en esta reorganización. Se incluyen los JSON de resultados CPU y el inventario. Los números registrados de transferencia constituyen evidencia descriptiva y no una demostración general de transferencia positiva.
+\section{Conclusiones}
+La transferencia neuronal está implementada de manera explícita en cuatro protocolos sintéticos y un experimento real. Las ejecuciones muestran que la inicialización transferida puede ajustarse al objetivo, pero no aseguran mejores modelos. En el caso WLS estandarizado se observa una parada temprana con mal ajuste; en Huber la recuperación espacial es peor que el control disponible pese a menor $\chi^2$. En los protocolos conjuntos y real faltan comparaciones equivalentes desde cero. La conservación de estas evidencias es imprescindible para diseñar la siguiente campaña experimental. Se recomienda recuperar archivos exactos y realizar comparaciones controladas antes de sostener conclusiones de eficiencia o superioridad. No se modificaron los algoritmos ni se fabricaron resultados.
+\section{Anexo: inventario y fuentes internas}
+\begin{longtable}{@{}p{.46\textwidth}p{.26\textwidth}p{.11\textwidth}p{.09\textwidth}@{}}
+\toprule
+Ruta / notebook & Metodología & Cód. / ejec. & Outputs \\ \midrule
+\endfirsthead
+\toprule
+Ruta / notebook & Metodología & Cód. / ejec. & Outputs \\ \midrule
+\endhead
+\raggedright reales/01\_\allowbreak{}transferencia\_\allowbreak{}real\_\allowbreak{}827\_\allowbreak{}a\_\allowbreak{}828\_\allowbreak{}829\_\allowbreak{}830 & U-Net / WLS / Adam / fine-tuning & 9/4 & 26 \\
+\raggedright sinteticos/01\_\allowbreak{}fuente\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net DD / Huber-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/02\_\allowbreak{}control\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net DD / Huber-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/03\_\allowbreak{}fuente\_\allowbreak{}unet\_\allowbreak{}capas\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net DD / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/04\_\allowbreak{}control\_\allowbreak{}unet\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net DD / WLS-LBFGS & 9/9 & 14 \\
+\raggedright sinteticos/05\_\allowbreak{}transferencia\_\allowbreak{}conjunta\_\allowbreak{}completa & U-Net + corrección / AdamW-LBFGS / 600 & 13/13 & 13 \\
+\raggedright sinteticos/06\_\allowbreak{}transferencia\_\allowbreak{}conjunta\_\allowbreak{}reducida & U-Net + corrección / AdamW-LBFGS / 300 & 13/13 & 12 \\
+\raggedright sinteticos/07\_\allowbreak{}transferencia\_\allowbreak{}capas\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}huber\_\allowbreak{}lbfgs & U-Net DD / Huber-LBFGS & 9/9 & 15 \\
+\raggedright sinteticos/08\_\allowbreak{}transferencia\_\allowbreak{}capas\_\allowbreak{}esfera\_\allowbreak{}dd\_\allowbreak{}wls\_\allowbreak{}lbfgs & U-Net DD / WLS-LBFGS & 9/9 & 15 \\
+\bottomrule
+\end{longtable}
+\textbf{Fuentes primarias:} notebooks de este repositorio, módulos de inversión sintética y GPU ADERT, resultados incrustados, configuraciones y datos de referencia. Los archivos \texttt{INVENTARIO\_\allowbreak{}EXPERIMENTOS.csv}, \texttt{CONFIGURACIONES\_\allowbreak{}EXPERIMENTOS.json}, \texttt{MATRIZ\_\allowbreak{}METODOLOGICA.csv} y \texttt{figuras/PROCEDENCIA.csv} identifican archivos, celdas, resultados y hashes. No se incorporaron referencias externas no verificadas. Las cuatro copias fuente/control se mantienen idénticas a las de inversión-3D; los protocolos conjuntos contienen su propio entrenamiento fuente.
+\end{document}

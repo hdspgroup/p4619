@@ -1,0 +1,40 @@
+{
+  "processing_version": "V5.0",
+  "job": 827,
+  "xyz": "Job-827_ABMN_Q3_RHO_0_2000.xyz",
+  "sha256": {
+    "Job-827_ABMN_Q3_RHO_0_2000.xyz": "d4c198ee0e061248d6fa10d1e25b387f80d3e4f656c397f1cbc96278d046f774",
+    "Job-827_ELECTRODOS_EPSG9377.csv": "4463f33caa1f82f4d2b931259cba3b91e57e2583ec12736e7080961a156a73fa",
+    "INCERTIDUMBRE.csv": "aff70bdaa70258658dfed9dffa4e36934997b2f362423af2946c829de5a7b512"
+  },
+  "n": 10192,
+  "sources": 168,
+  "excluded_new": [
+    3,
+    67,
+    71,
+    82,
+    86,
+    89,
+    90
+  ],
+  "disabled": [
+    20,
+    25,
+    27,
+    28,
+    48,
+    50,
+    51,
+    52
+  ],
+  "q_max": 3.0,
+  "current_min_a": 0.005,
+  "processing_revision": "V5.0-adaptativo",
+  "selection_policy": "independent_forest_adaptive",
+  "rho_range_enabled": true,
+  "rho_min": 0.0,
+  "rho_max": 2000.0,
+  "voltage_min_v": 0.001,
+  "quality_status": "PILOTO_CONCORDANTE"
+}

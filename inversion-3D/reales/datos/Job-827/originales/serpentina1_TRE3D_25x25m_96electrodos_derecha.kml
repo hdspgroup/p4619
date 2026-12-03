@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Serpentina TRE 3D 25x25m - 96 electrodos</name>
+<description><![CDATA[Geometría generada desde P1 hacia P2. Dominio 25 m x 25 m, 5 pasadas, 96 electrodos. Separación por longitud de arco: 1.578947 m. Separación entre pasadas: 6.25 m. Azimut P1->P2: 174.616780 grados.]]></description>
+<Style id="electrodeStyle"><IconStyle><scale>0.75</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon></IconStyle><LabelStyle><scale>0.6</scale></LabelStyle></Style>
+<Style id="pathStyle"><LineStyle><width>3</width></LineStyle></Style>
+<Style id="cornerStyle"><IconStyle><scale>0.9</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon></IconStyle><LabelStyle><scale>0.7</scale></LabelStyle></Style>
+<Folder>
+<name>Serpentina derecha 25x25m 96 electrodos</name>
+<visibility>1</visibility>
+<Placemark>
+<name>Trayectoria de adquisición - Serpentina derecha 25x25m 96 electrodos</name>
+<styleUrl>#pathStyle</styleUrl>
+<LineString><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><coordinates>
+-73.6094240000,7.6113850000,0
+-73.6094226576,7.6113707860,0
+-73.6094213151,7.6113565719,0
+-73.6094199727,7.6113423579,0
+-73.6094186302,7.6113281439,0
+-73.6094172878,7.6113139298,0
+-73.6094159454,7.6112997158,0
+-73.6094146029,7.6112855018,0
+-73.6094132605,7.6112712877,0
+-73.6094119180,7.6112570737,0
+-73.6094105756,7.6112428597,0
+-73.6094092332,7.6112286456,0
+-73.6094078907,7.6112144316,0
+-73.6094065483,7.6112002176,0
+-73.6094052059,7.6111860035,0
+-73.6094038634,7.6111717895,0
+-73.6094051191,7.6111597212,0
+-73.6094193651,7.6111583818,0
+-73.6094336112,7.6111570424,0
+-73.6094478572,7.6111557030,0
+-73.6094594150,7.6111576038,0
+-73.6094607574,7.6111718179,0
+-73.6094620999,7.6111860319,0
+-73.6094634423,7.6112002459,0
+-73.6094647848,7.6112144600,0
+-73.6094661272,7.6112286740,0
+-73.6094674696,7.6112428880,0
+-73.6094688121,7.6112571021,0
+-73.6094701545,7.6112713161,0
+-73.6094714970,7.6112855301,0
+-73.6094728394,7.6112997442,0
+-73.6094741818,7.6113139582,0
+-73.6094755243,7.6113281722,0
+-73.6094768667,7.6113423863,0
+-73.6094782092,7.6113566003,0
+-73.6094795516,7.6113708143,0
+-73.6094857329,7.6113791958,0
+-73.6094999790,7.6113778564,0
+-73.6095142250,7.6113765170,0
+-73.6095284711,7.6113751776,0
+-73.6095362219,7.6113684737,0
+-73.6095348795,7.6113542597,0
+-73.6095335370,7.6113400456,0
+-73.6095321946,7.6113258316,0
+-73.6095308522,7.6113116176,0
+-73.6095295097,7.6112974035,0
+-73.6095281673,7.6112831895,0
+-73.6095268248,7.6112689755,0
+-73.6095254824,7.6112547614,0
+-73.6095241399,7.6112405474,0
+-73.6095227975,7.6112263334,0
+-73.6095214551,7.6112121193,0
+-73.6095201126,7.6111979053,0
+-73.6095187702,7.6111836913,0
+-73.6095174277,7.6111694772,0
+-73.6095160853,7.6111552632,0
+-73.6095238361,7.6111485594,0
+-73.6095380822,7.6111472199,0
+-73.6095523282,7.6111458805,0
+-73.6095665743,7.6111445411,0
+-73.6095727556,7.6111529226,0
+-73.6095740980,7.6111671366,0
+-73.6095754405,7.6111813506,0
+-73.6095767829,7.6111955647,0
+-73.6095781253,7.6112097787,0
+-73.6095794678,7.6112239927,0
+-73.6095808102,7.6112382068,0
+-73.6095821527,7.6112524208,0
+-73.6095834951,7.6112666348,0
+-73.6095848376,7.6112808489,0
+-73.6095861800,7.6112950629,0
+-73.6095875225,7.6113092769,0
+-73.6095888649,7.6113234910,0
+-73.6095902073,7.6113377050,0
+-73.6095915498,7.6113519190,0
+-73.6095928922,7.6113661331,0
+-73.6096044500,7.6113680340,0
+-73.6096186961,7.6113666945,0
+-73.6096329422,7.6113653551,0
+-73.6096471882,7.6113640157,0
+-73.6096484438,7.6113519474,0
+-73.6096471014,7.6113377334,0
+-73.6096457590,7.6113235193,0
+-73.6096444165,7.6113093053,0
+-73.6096430741,7.6112950913,0
+-73.6096417316,7.6112808772,0
+-73.6096403892,7.6112666632,0
+-73.6096390467,7.6112524492,0
+-73.6096377043,7.6112382351,0
+-73.6096363618,7.6112240211,0
+-73.6096350194,7.6112098071,0
+-73.6096336769,7.6111955930,0
+-73.6096323345,7.6111813790,0
+-73.6096309920,7.6111671650,0
+-73.6096296496,7.6111529509,0
+-73.6096283072,7.6111387369,0
+</coordinates></LineString>
+</Placemark>
+<Folder>
+<name>Electrodos</name>
+<Placemark>
+<name>E001</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 1<br/>Latitud: 7.6113850000<br/>Longitud: -73.6094240000<br/>Distancia sobre la serpentina: 0.000 m<br/>x local: 0.000 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094240000,7.6113850000,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E002</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 2<br/>Latitud: 7.6113707860<br/>Longitud: -73.6094226576<br/>Distancia sobre la serpentina: 1.579 m<br/>x local: 1.579 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094226576,7.6113707860,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E003</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 3<br/>Latitud: 7.6113565719<br/>Longitud: -73.6094213151<br/>Distancia sobre la serpentina: 3.158 m<br/>x local: 3.158 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094213151,7.6113565719,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E004</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 4<br/>Latitud: 7.6113423579<br/>Longitud: -73.6094199727<br/>Distancia sobre la serpentina: 4.737 m<br/>x local: 4.737 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094199727,7.6113423579,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E005</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 5<br/>Latitud: 7.6113281439<br/>Longitud: -73.6094186302<br/>Distancia sobre la serpentina: 6.316 m<br/>x local: 6.316 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094186302,7.6113281439,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E006</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 6<br/>Latitud: 7.6113139298<br/>Longitud: -73.6094172878<br/>Distancia sobre la serpentina: 7.895 m<br/>x local: 7.895 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094172878,7.6113139298,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E007</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 7<br/>Latitud: 7.6112997158<br/>Longitud: -73.6094159454<br/>Distancia sobre la serpentina: 9.474 m<br/>x local: 9.474 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094159454,7.6112997158,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E008</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 8<br/>Latitud: 7.6112855018<br/>Longitud: -73.6094146029<br/>Distancia sobre la serpentina: 11.053 m<br/>x local: 11.053 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094146029,7.6112855018,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E009</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 9<br/>Latitud: 7.6112712877<br/>Longitud: -73.6094132605<br/>Distancia sobre la serpentina: 12.632 m<br/>x local: 12.632 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094132605,7.6112712877,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E010</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 10<br/>Latitud: 7.6112570737<br/>Longitud: -73.6094119180<br/>Distancia sobre la serpentina: 14.211 m<br/>x local: 14.211 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094119180,7.6112570737,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E011</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 11<br/>Latitud: 7.6112428597<br/>Longitud: -73.6094105756<br/>Distancia sobre la serpentina: 15.789 m<br/>x local: 15.789 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094105756,7.6112428597,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E012</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 12<br/>Latitud: 7.6112286456<br/>Longitud: -73.6094092332<br/>Distancia sobre la serpentina: 17.368 m<br/>x local: 17.368 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094092332,7.6112286456,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E013</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 13<br/>Latitud: 7.6112144316<br/>Longitud: -73.6094078907<br/>Distancia sobre la serpentina: 18.947 m<br/>x local: 18.947 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094078907,7.6112144316,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E014</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 14<br/>Latitud: 7.6112002176<br/>Longitud: -73.6094065483<br/>Distancia sobre la serpentina: 20.526 m<br/>x local: 20.526 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094065483,7.6112002176,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E015</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 15<br/>Latitud: 7.6111860035<br/>Longitud: -73.6094052059<br/>Distancia sobre la serpentina: 22.105 m<br/>x local: 22.105 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094052059,7.6111860035,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E016</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 16<br/>Latitud: 7.6111717895<br/>Longitud: -73.6094038634<br/>Distancia sobre la serpentina: 23.684 m<br/>x local: 23.684 m<br/>y local: 0.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094038634,7.6111717895,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E017</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 17<br/>Latitud: 7.6111597212<br/>Longitud: -73.6094051191<br/>Distancia sobre la serpentina: 25.263 m<br/>x local: 25.000 m<br/>y local: 0.263 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094051191,7.6111597212,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E018</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 18<br/>Latitud: 7.6111583818<br/>Longitud: -73.6094193651<br/>Distancia sobre la serpentina: 26.842 m<br/>x local: 25.000 m<br/>y local: 1.842 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094193651,7.6111583818,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E019</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 19<br/>Latitud: 7.6111570424<br/>Longitud: -73.6094336112<br/>Distancia sobre la serpentina: 28.421 m<br/>x local: 25.000 m<br/>y local: 3.421 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094336112,7.6111570424,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E020</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 20<br/>Latitud: 7.6111557030<br/>Longitud: -73.6094478572<br/>Distancia sobre la serpentina: 30.000 m<br/>x local: 25.000 m<br/>y local: 5.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094478572,7.6111557030,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E021</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 21<br/>Latitud: 7.6111576038<br/>Longitud: -73.6094594150<br/>Distancia sobre la serpentina: 31.579 m<br/>x local: 24.671 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094594150,7.6111576038,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E022</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 22<br/>Latitud: 7.6111718179<br/>Longitud: -73.6094607574<br/>Distancia sobre la serpentina: 33.158 m<br/>x local: 23.092 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094607574,7.6111718179,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E023</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 23<br/>Latitud: 7.6111860319<br/>Longitud: -73.6094620999<br/>Distancia sobre la serpentina: 34.737 m<br/>x local: 21.513 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094620999,7.6111860319,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E024</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 24<br/>Latitud: 7.6112002459<br/>Longitud: -73.6094634423<br/>Distancia sobre la serpentina: 36.316 m<br/>x local: 19.934 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094634423,7.6112002459,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E025</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 25<br/>Latitud: 7.6112144600<br/>Longitud: -73.6094647848<br/>Distancia sobre la serpentina: 37.895 m<br/>x local: 18.355 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094647848,7.6112144600,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E026</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 26<br/>Latitud: 7.6112286740<br/>Longitud: -73.6094661272<br/>Distancia sobre la serpentina: 39.474 m<br/>x local: 16.776 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094661272,7.6112286740,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E027</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 27<br/>Latitud: 7.6112428880<br/>Longitud: -73.6094674696<br/>Distancia sobre la serpentina: 41.053 m<br/>x local: 15.197 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094674696,7.6112428880,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E028</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 28<br/>Latitud: 7.6112571021<br/>Longitud: -73.6094688121<br/>Distancia sobre la serpentina: 42.632 m<br/>x local: 13.618 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094688121,7.6112571021,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E029</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 29<br/>Latitud: 7.6112713161<br/>Longitud: -73.6094701545<br/>Distancia sobre la serpentina: 44.211 m<br/>x local: 12.039 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094701545,7.6112713161,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E030</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 30<br/>Latitud: 7.6112855301<br/>Longitud: -73.6094714970<br/>Distancia sobre la serpentina: 45.789 m<br/>x local: 10.461 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094714970,7.6112855301,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E031</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 31<br/>Latitud: 7.6112997442<br/>Longitud: -73.6094728394<br/>Distancia sobre la serpentina: 47.368 m<br/>x local: 8.882 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094728394,7.6112997442,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E032</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 32<br/>Latitud: 7.6113139582<br/>Longitud: -73.6094741818<br/>Distancia sobre la serpentina: 48.947 m<br/>x local: 7.303 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094741818,7.6113139582,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E033</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 33<br/>Latitud: 7.6113281722<br/>Longitud: -73.6094755243<br/>Distancia sobre la serpentina: 50.526 m<br/>x local: 5.724 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094755243,7.6113281722,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E034</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 34<br/>Latitud: 7.6113423863<br/>Longitud: -73.6094768667<br/>Distancia sobre la serpentina: 52.105 m<br/>x local: 4.145 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094768667,7.6113423863,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E035</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 35<br/>Latitud: 7.6113566003<br/>Longitud: -73.6094782092<br/>Distancia sobre la serpentina: 53.684 m<br/>x local: 2.566 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094782092,7.6113566003,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E036</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 36<br/>Latitud: 7.6113708143<br/>Longitud: -73.6094795516<br/>Distancia sobre la serpentina: 55.263 m<br/>x local: 0.987 m<br/>y local: 6.250 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094795516,7.6113708143,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E037</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 37<br/>Latitud: 7.6113791958<br/>Longitud: -73.6094857329<br/>Distancia sobre la serpentina: 56.842 m<br/>x local: 0.000 m<br/>y local: 6.842 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094857329,7.6113791958,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E038</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 38<br/>Latitud: 7.6113778564<br/>Longitud: -73.6094999790<br/>Distancia sobre la serpentina: 58.421 m<br/>x local: 0.000 m<br/>y local: 8.421 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094999790,7.6113778564,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E039</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 39<br/>Latitud: 7.6113765170<br/>Longitud: -73.6095142250<br/>Distancia sobre la serpentina: 60.000 m<br/>x local: 0.000 m<br/>y local: 10.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095142250,7.6113765170,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E040</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 40<br/>Latitud: 7.6113751776<br/>Longitud: -73.6095284711<br/>Distancia sobre la serpentina: 61.579 m<br/>x local: 0.000 m<br/>y local: 11.579 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095284711,7.6113751776,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E041</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 41<br/>Latitud: 7.6113684737<br/>Longitud: -73.6095362219<br/>Distancia sobre la serpentina: 63.158 m<br/>x local: 0.658 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095362219,7.6113684737,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E042</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 42<br/>Latitud: 7.6113542597<br/>Longitud: -73.6095348795<br/>Distancia sobre la serpentina: 64.737 m<br/>x local: 2.237 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095348795,7.6113542597,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E043</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 43<br/>Latitud: 7.6113400456<br/>Longitud: -73.6095335370<br/>Distancia sobre la serpentina: 66.316 m<br/>x local: 3.816 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095335370,7.6113400456,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E044</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 44<br/>Latitud: 7.6113258316<br/>Longitud: -73.6095321946<br/>Distancia sobre la serpentina: 67.895 m<br/>x local: 5.395 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095321946,7.6113258316,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E045</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 45<br/>Latitud: 7.6113116176<br/>Longitud: -73.6095308522<br/>Distancia sobre la serpentina: 69.474 m<br/>x local: 6.974 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095308522,7.6113116176,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E046</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 46<br/>Latitud: 7.6112974035<br/>Longitud: -73.6095295097<br/>Distancia sobre la serpentina: 71.053 m<br/>x local: 8.553 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095295097,7.6112974035,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E047</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 47<br/>Latitud: 7.6112831895<br/>Longitud: -73.6095281673<br/>Distancia sobre la serpentina: 72.632 m<br/>x local: 10.132 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095281673,7.6112831895,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E048</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 48<br/>Latitud: 7.6112689755<br/>Longitud: -73.6095268248<br/>Distancia sobre la serpentina: 74.211 m<br/>x local: 11.711 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095268248,7.6112689755,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E049</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 49<br/>Latitud: 7.6112547614<br/>Longitud: -73.6095254824<br/>Distancia sobre la serpentina: 75.789 m<br/>x local: 13.289 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095254824,7.6112547614,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E050</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 50<br/>Latitud: 7.6112405474<br/>Longitud: -73.6095241399<br/>Distancia sobre la serpentina: 77.368 m<br/>x local: 14.868 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095241399,7.6112405474,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E051</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 51<br/>Latitud: 7.6112263334<br/>Longitud: -73.6095227975<br/>Distancia sobre la serpentina: 78.947 m<br/>x local: 16.447 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095227975,7.6112263334,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E052</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 52<br/>Latitud: 7.6112121193<br/>Longitud: -73.6095214551<br/>Distancia sobre la serpentina: 80.526 m<br/>x local: 18.026 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095214551,7.6112121193,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E053</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 53<br/>Latitud: 7.6111979053<br/>Longitud: -73.6095201126<br/>Distancia sobre la serpentina: 82.105 m<br/>x local: 19.605 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095201126,7.6111979053,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E054</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 54<br/>Latitud: 7.6111836913<br/>Longitud: -73.6095187702<br/>Distancia sobre la serpentina: 83.684 m<br/>x local: 21.184 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095187702,7.6111836913,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E055</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 55<br/>Latitud: 7.6111694772<br/>Longitud: -73.6095174277<br/>Distancia sobre la serpentina: 85.263 m<br/>x local: 22.763 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095174277,7.6111694772,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E056</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 56<br/>Latitud: 7.6111552632<br/>Longitud: -73.6095160853<br/>Distancia sobre la serpentina: 86.842 m<br/>x local: 24.342 m<br/>y local: 12.500 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095160853,7.6111552632,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E057</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 57<br/>Latitud: 7.6111485594<br/>Longitud: -73.6095238361<br/>Distancia sobre la serpentina: 88.421 m<br/>x local: 25.000 m<br/>y local: 13.421 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095238361,7.6111485594,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E058</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 58<br/>Latitud: 7.6111472199<br/>Longitud: -73.6095380822<br/>Distancia sobre la serpentina: 90.000 m<br/>x local: 25.000 m<br/>y local: 15.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095380822,7.6111472199,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E059</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 59<br/>Latitud: 7.6111458805<br/>Longitud: -73.6095523282<br/>Distancia sobre la serpentina: 91.579 m<br/>x local: 25.000 m<br/>y local: 16.579 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095523282,7.6111458805,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E060</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 60<br/>Latitud: 7.6111445411<br/>Longitud: -73.6095665743<br/>Distancia sobre la serpentina: 93.158 m<br/>x local: 25.000 m<br/>y local: 18.158 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095665743,7.6111445411,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E061</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 61<br/>Latitud: 7.6111529226<br/>Longitud: -73.6095727556<br/>Distancia sobre la serpentina: 94.737 m<br/>x local: 24.013 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095727556,7.6111529226,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E062</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 62<br/>Latitud: 7.6111671366<br/>Longitud: -73.6095740980<br/>Distancia sobre la serpentina: 96.316 m<br/>x local: 22.434 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095740980,7.6111671366,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E063</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 63<br/>Latitud: 7.6111813506<br/>Longitud: -73.6095754405<br/>Distancia sobre la serpentina: 97.895 m<br/>x local: 20.855 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095754405,7.6111813506,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E064</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 64<br/>Latitud: 7.6111955647<br/>Longitud: -73.6095767829<br/>Distancia sobre la serpentina: 99.474 m<br/>x local: 19.276 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095767829,7.6111955647,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E065</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 65<br/>Latitud: 7.6112097787<br/>Longitud: -73.6095781253<br/>Distancia sobre la serpentina: 101.053 m<br/>x local: 17.697 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095781253,7.6112097787,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E066</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 66<br/>Latitud: 7.6112239927<br/>Longitud: -73.6095794678<br/>Distancia sobre la serpentina: 102.632 m<br/>x local: 16.118 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095794678,7.6112239927,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E067</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 67<br/>Latitud: 7.6112382068<br/>Longitud: -73.6095808102<br/>Distancia sobre la serpentina: 104.211 m<br/>x local: 14.539 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095808102,7.6112382068,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E068</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 68<br/>Latitud: 7.6112524208<br/>Longitud: -73.6095821527<br/>Distancia sobre la serpentina: 105.789 m<br/>x local: 12.961 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095821527,7.6112524208,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E069</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 69<br/>Latitud: 7.6112666348<br/>Longitud: -73.6095834951<br/>Distancia sobre la serpentina: 107.368 m<br/>x local: 11.382 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095834951,7.6112666348,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E070</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 70<br/>Latitud: 7.6112808489<br/>Longitud: -73.6095848376<br/>Distancia sobre la serpentina: 108.947 m<br/>x local: 9.803 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095848376,7.6112808489,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E071</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 71<br/>Latitud: 7.6112950629<br/>Longitud: -73.6095861800<br/>Distancia sobre la serpentina: 110.526 m<br/>x local: 8.224 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095861800,7.6112950629,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E072</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 72<br/>Latitud: 7.6113092769<br/>Longitud: -73.6095875225<br/>Distancia sobre la serpentina: 112.105 m<br/>x local: 6.645 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095875225,7.6113092769,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E073</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 73<br/>Latitud: 7.6113234910<br/>Longitud: -73.6095888649<br/>Distancia sobre la serpentina: 113.684 m<br/>x local: 5.066 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095888649,7.6113234910,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E074</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 74<br/>Latitud: 7.6113377050<br/>Longitud: -73.6095902073<br/>Distancia sobre la serpentina: 115.263 m<br/>x local: 3.487 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095902073,7.6113377050,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E075</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 75<br/>Latitud: 7.6113519190<br/>Longitud: -73.6095915498<br/>Distancia sobre la serpentina: 116.842 m<br/>x local: 1.908 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095915498,7.6113519190,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E076</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 76<br/>Latitud: 7.6113661331<br/>Longitud: -73.6095928922<br/>Distancia sobre la serpentina: 118.421 m<br/>x local: 0.329 m<br/>y local: 18.750 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095928922,7.6113661331,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E077</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 77<br/>Latitud: 7.6113680340<br/>Longitud: -73.6096044500<br/>Distancia sobre la serpentina: 120.000 m<br/>x local: 0.000 m<br/>y local: 20.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096044500,7.6113680340,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E078</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 78<br/>Latitud: 7.6113666945<br/>Longitud: -73.6096186961<br/>Distancia sobre la serpentina: 121.579 m<br/>x local: 0.000 m<br/>y local: 21.579 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096186961,7.6113666945,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E079</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 79<br/>Latitud: 7.6113653551<br/>Longitud: -73.6096329422<br/>Distancia sobre la serpentina: 123.158 m<br/>x local: 0.000 m<br/>y local: 23.158 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096329422,7.6113653551,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E080</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 80<br/>Latitud: 7.6113640157<br/>Longitud: -73.6096471882<br/>Distancia sobre la serpentina: 124.737 m<br/>x local: 0.000 m<br/>y local: 24.737 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096471882,7.6113640157,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E081</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 81<br/>Latitud: 7.6113519474<br/>Longitud: -73.6096484438<br/>Distancia sobre la serpentina: 126.316 m<br/>x local: 1.316 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096484438,7.6113519474,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E082</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 82<br/>Latitud: 7.6113377334<br/>Longitud: -73.6096471014<br/>Distancia sobre la serpentina: 127.895 m<br/>x local: 2.895 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096471014,7.6113377334,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E083</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 83<br/>Latitud: 7.6113235193<br/>Longitud: -73.6096457590<br/>Distancia sobre la serpentina: 129.474 m<br/>x local: 4.474 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096457590,7.6113235193,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E084</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 84<br/>Latitud: 7.6113093053<br/>Longitud: -73.6096444165<br/>Distancia sobre la serpentina: 131.053 m<br/>x local: 6.053 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096444165,7.6113093053,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E085</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 85<br/>Latitud: 7.6112950913<br/>Longitud: -73.6096430741<br/>Distancia sobre la serpentina: 132.632 m<br/>x local: 7.632 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096430741,7.6112950913,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E086</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 86<br/>Latitud: 7.6112808772<br/>Longitud: -73.6096417316<br/>Distancia sobre la serpentina: 134.211 m<br/>x local: 9.211 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096417316,7.6112808772,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E087</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 87<br/>Latitud: 7.6112666632<br/>Longitud: -73.6096403892<br/>Distancia sobre la serpentina: 135.789 m<br/>x local: 10.789 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096403892,7.6112666632,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E088</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 88<br/>Latitud: 7.6112524492<br/>Longitud: -73.6096390467<br/>Distancia sobre la serpentina: 137.368 m<br/>x local: 12.368 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096390467,7.6112524492,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E089</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 89<br/>Latitud: 7.6112382351<br/>Longitud: -73.6096377043<br/>Distancia sobre la serpentina: 138.947 m<br/>x local: 13.947 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096377043,7.6112382351,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E090</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 90<br/>Latitud: 7.6112240211<br/>Longitud: -73.6096363618<br/>Distancia sobre la serpentina: 140.526 m<br/>x local: 15.526 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096363618,7.6112240211,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E091</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 91<br/>Latitud: 7.6112098071<br/>Longitud: -73.6096350194<br/>Distancia sobre la serpentina: 142.105 m<br/>x local: 17.105 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096350194,7.6112098071,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E092</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 92<br/>Latitud: 7.6111955930<br/>Longitud: -73.6096336769<br/>Distancia sobre la serpentina: 143.684 m<br/>x local: 18.684 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096336769,7.6111955930,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E093</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 93<br/>Latitud: 7.6111813790<br/>Longitud: -73.6096323345<br/>Distancia sobre la serpentina: 145.263 m<br/>x local: 20.263 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096323345,7.6111813790,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E094</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 94<br/>Latitud: 7.6111671650<br/>Longitud: -73.6096309920<br/>Distancia sobre la serpentina: 146.842 m<br/>x local: 21.842 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096309920,7.6111671650,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E095</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 95<br/>Latitud: 7.6111529509<br/>Longitud: -73.6096296496<br/>Distancia sobre la serpentina: 148.421 m<br/>x local: 23.421 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096296496,7.6111529509,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>E096</name>
+<styleUrl>#electrodeStyle</styleUrl>
+<description><![CDATA[ID: 96<br/>Latitud: 7.6111387369<br/>Longitud: -73.6096283072<br/>Distancia sobre la serpentina: 150.000 m<br/>x local: 25.000 m<br/>y local: 25.000 m<br/>]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096283072,7.6111387369,0</coordinates>
+</Point>
+</Placemark>
+</Folder>
+<Folder>
+<name>Vértices de la serpentina</name>
+<Placemark>
+<name>V01</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 0.00 m<br/>y local: 0.00 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094240000,7.6113850000,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V02</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 25.00 m<br/>y local: 0.00 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094027447,7.6111599445,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V03</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 25.00 m<br/>y local: 6.25 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094591353,7.6111546426,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V04</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 0.00 m<br/>y local: 6.25 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6094803906,7.6113796981,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V05</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 0.00 m<br/>y local: 12.50 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095367813,7.6113743962,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V06</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 25.00 m<br/>y local: 12.50 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095155259,7.6111493407,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V07</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 25.00 m<br/>y local: 18.75 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095719165,7.6111440388,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V08</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 0.00 m<br/>y local: 18.75 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6095931719,7.6113690943,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V09</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 0.00 m<br/>y local: 25.00 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096495625,7.6113637924,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>V10</name>
+<styleUrl>#cornerStyle</styleUrl>
+<description><![CDATA[x local: 25.00 m<br/>y local: 25.00 m]]></description>
+<Point><altitudeMode>clampToGround</altitudeMode>
+<coordinates>-73.6096283072,7.6111387369,0</coordinates>
+</Point>
+</Placemark>
+</Folder>
+</Folder>
+</Document>
+</kml>

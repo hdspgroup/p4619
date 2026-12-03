@@ -1,0 +1,240 @@
+PROCESAMIENTO TRE 3D FLASHRES — V5.0
+Documentación técnica y guía de ejecución en Google Colab
+Origen: INV-TRE-3D-real-V3 / procesamiento
+
+1. OBJETIVO Y ALCANCE
+
+El notebook transforma los registros originales del FlashRES-Universal 96
+(formato ZZ-U96-1) en cuadripolos ABMN independientes por registro de
+inyección, coordenadas de electrodos e incertidumbres individuales para
+la inversión TRE 3D. Se conserva el código V5.0 actual, sin modificar sus
+filtros, umbrales, reglas estadísticas ni estimación de incertidumbres.
+No ejecuta una inversión, no necesita GPU y no necesita resultados de
+inversiones previas. Los cuatro módulos Python originales están incluidos
+como celdas %%writefile; se comprueba su integridad SHA-256 antes de usarlos.
+La adaptación modifica sólo la interfaz de carga, selección de Jobs,
+organización de salidas, registro de fallos y descarga para Colab.
+
+2. REQUISITOS
+
+- Google Colab con un entorno Python 3.10 o posterior (preferentemente el
+  runtime Python 3 de Colab). CPU es suficiente.
+- NumPy, pandas, SciPy y pyproj: la primera celda instala dependencias
+  faltantes con pip, sin fijar versiones nuevas artificialmente.
+- IPython y google.colab.files (disponibles en Colab).
+- Módulos de la biblioteca estándar: pathlib, dataclasses, collections,
+  hashlib, json, re, shutil, tempfile, time, warnings, zipfile, argparse,
+  uuid y xml.etree.ElementTree. No requieren instalación por separado.
+- Memoria RAM y almacenamiento suficientes para generar candidatos ABMN
+  y tablas de auditoría. Procesar un Job por ejecución si falta RAM.
+- No se necesitan SimPEG, discretize, PyTorch, CUDA, GPU_ADERT ni el
+  entorno conda e2e. Estos corresponden a la inversión, no al procesamiento.
+
+3. ARCHIVOS DE ENTRADA POR LEVANTAMIENTO
+
+Obligatorios:
+  Job-N_IV.txt  : inyecciones SERIAL/A/B, corriente, potenciales V1–V96,
+                  encabezados instrumentales y tabla de 96 electrodos.
+  Job-N_Q.txt   : indicadores Q por receptor, asociados a SERIAL/A/B.
+  geometria.kml : una sola serpentina de 96 electrodos con coordenadas
+                  geográficas, IDs E1 a E96 únicos y correctos.
+
+Opcionales, muy recomendados:
+  Job-N_elec_check.txt : chequeos de contacto Good/Bad/Unused por electrodo.
+  Job-N_log.txt        : trazabilidad de inyecciones, tiempo y voltaje TX.
+
+IV y Q deben pertenecer a la misma adquisición y coincidir exactamente
+por SERIAL/A/B. El log, cuando se suministra, también debe coincidir.
+El chequeo debe contener registros completos; el archivo KML no puede
+contener IDs duplicados, ausentes o fuera de rango. El KML admite etiquetas
+E1, S1_E1 y prefijos descriptivos INICIO/FIN compatibles con el parser;
+no mezclar varias serpentinas en un KML. Se ignoran rutas/polígonos.
+El código actual valida el formato IV ZZ-U96-1 y 96 electrodos; para otro
+equipo o número de canales se requiere adaptar y validar los lectores.
+Las magnitudes IV se interpretan en amperios y voltios según la convención
+actual (escalas 1 y polaridad -1). No convertirlas manualmente a mA/mV.
+El KML usa longitud/latitud WGS84 (EPSG:4326), convertido a EPSG:9377
+(Origen Nacional de Colombia). El código asigna Z=0: no incorpora topografía.
+No cambiar el orden de electrodos por proximidad; se utilizan IDs físicos.
+Sin log o chequeos se pierde evidencia de calidad; no inventar dichos
+archivos. Si se proporcionan y su formato es incorrecto, la etapa adaptativa
+puede detenerse con un error, en lugar de aceptarlos silenciosamente.
+
+4. ESTRUCTURA DEL ZIP
+
+Para varios levantamientos:
+  datos/
+    Job-827/
+      originales/
+        Job-827_IV.txt
+        Job-827_Q.txt
+        Job-827_elec_check.txt
+        Job-827_log.txt
+        serpentina1_TRE3D_25x25m_96electrodos_derecha.kml
+    Job-828/
+      originales/ ...
+    Job-829/
+      originales/ ...
+    Job-830/
+      originales/ ...
+    Job-843/
+      originales/ ...
+    Job-844/
+      originales/ ...
+
+Se admite una carpeta contenedora por encima de datos/. También se admite
+un ZIP con los archivos de un único Job sin esa estructura. Para varios
+Jobs es obligatorio separarlos por carpetas, para asociar cada KML a su Job.
+Los nombres instrumentales se detectan con el ID Job-N y sufijo IV, Q,
+elec_check o log. No suministrar duplicados. El KML puede tener otro nombre.
+El archivo Datos_originales_TRE3D_6Jobs.zip contiene los 30 archivos
+originales de V3 (cinco por levantamiento) sin modificaciones.
+
+5. EJECUCIÓN EN COLAB
+
+1) Abrir https://colab.research.google.com/ y subir el archivo
+   02_procesamiento_v50_colab.ipynb.
+2) Seleccionar un entorno CPU y ejecutar las celdas en orden. Las primeras
+   preparan dependencias y crean los cuatro módulos originales en /content.
+3) En la celda de carga, seleccionar Datos_originales_TRE3D_6Jobs.zip
+   (o el ZIP de un levantamiento nuevo compatible).
+4) Verificar los Jobs disponibles y configurar JOBS_SELECCIONADOS:
+   None = todos; [829] = sólo 829; [827, 843] = esos dos.
+5) Mantener RHO_RANGE = (0., 2000.) para reproducir V3.
+   RHO_RANGE = None desactiva ese límite de rango, pero el código mantiene
+   la exigencia de resistividad aparente positiva. El límite no es universal.
+   POSITION_SIGMA_M = None si no hay precisión horizontal medida.
+   EXCLUDED_BY_USER = {} por defecto; únicamente introducir exclusiones
+   documentadas, por ejemplo {827: [12]}.
+6) Ejecutar la celda de procesamiento. Se crea un directorio de ejecución
+   independiente. Se exportan diagnósticos incluso si hay advertencias.
+7) Ejecutar la celda de descarga. Se obtiene Resultados_TRE3D_V50.zip.
+   Guardarlo localmente o en Drive antes de terminar la sesión de Colab.
+   /content es temporal y se pierde al reiniciar/desconectar el entorno.
+8) Revisar ESTADO_EJECUCION.csv y AUDITORIA_V5.json. No utilizar un Job
+   FALLIDO_NO_INVERTIR. Un Job PROCESADO con advertencias requiere revisión.
+   Para repetir, ejecutar la preparación de una nueva corrida y las celdas
+   posteriores. No se sobrescriben salidas anteriores.
+
+6. METODOLOGÍA V5.0 CONSERVADA
+
+6.1 Control instrumental y geométrico
+- Verificación de unidades, IDs, canales saturados/no finitos y geometría.
+- Exclusión por desactivación confirmada o evidencia conjunta de Q>5
+  persistente (>=80%, >=10 evaluaciones) y último contacto Bad con >=2
+  chequeos, además de exclusiones manuales justificadas.
+- Se calcula R = -(V_M - V_N)/I según la convención instrumental vigente.
+- G = (1/r_AM - 1/r_AN - 1/r_BM + 1/r_BN)/(2*pi), en 1/m para semiespacio
+  plano, y rho_a = R/G. G cercano a cero se controla por el piso geométrico.
+- Rango experimental de rho_a: positiva, hasta 2000 ohm.m por defecto.
+
+6.2 Selección adaptativa de umbrales
+- Q máximo candidato: 3, 5, 8.
+- Corriente mínima candidata: 5, 10, 20 mA.
+- Diferencia de potencial mínima: 0.1, 0.25, 0.5, 1 mV.
+- Se evalúan 36 combinaciones con comparaciones piloto, cobertura de
+  fuentes/receptores, estratos geométricos y Wasserstein logarítmica.
+- Partición determinista por fuente AB no orientada, aproximadamente 25%
+  de fuentes reservadas. Los pares cruzados no se usan para evaluar.
+- Soporte de ajuste: >=60 bloques de comparaciones y >=20 registros.
+  Metas: mediana de error recíproco <=10%, P80 <=30%, cobertura >=50% de
+  la referencia amplia. Se evalúa un frente de Pareto y una distancia de
+  compromiso. Si no existe configuración admisible, se aplica compromiso
+  con advertencia o respaldo operativo Q5, I5 mA, DV0.1 mV.
+- La evaluación reservada no es una prueba externa completamente
+  independiente: también interviene en la selección de factores por Q.
+
+6.3 Reciprocidad, repetibilidad y detección robusta
+- Error recíproco simétrico porcentual y diferencia absoluta de resistencia.
+- Umbrales derivados de mediana/MAD del piloto, con avisos acotados 8–15%
+  y rechazo 15–30%, más tolerancia absoluta de voltaje/corriente.
+- MAD local de log10(rho_a): hasta 25 vecinos geométricos; mínimo 12;
+  umbral de advertencia 3.5 y piso de escala de 0.05 dex.
+- Cuarentena por recíproco crudo extremo con Q deficiente; también MAD
+  absoluto >=6 y SNR preliminar <=2 sin recíproco concordante.
+- El diagnóstico por fuente AB y receptor MN produce advertencias;
+  no elimina toda fuente sospechosa ni toda resistividad aparente baja.
+
+6.4 Incertidumbre de cada observación
+  sigma_R = sqrt(a^2 + b^2 R^2)
+- Estimación empírica a partir de diferencias de recíprocos y repetidos,
+  ajuste robusto NNLS y cuantiles de magnitud. Se puede condicionar por Q
+  (Q<=3 frente a Q>3) si el soporte y la evaluación reservada lo justifican.
+- Las discrepancias individuales pueden incrementar la incertidumbre base.
+- Incertidumbre horizontal sólo si se indica una precisión medida.
+- Piso numérico 1e-6 ohm. No ajustar incertidumbres para conseguir chi2=1.
+- Bootstrap de 30 remuestras por bloques de inyección (intervalos
+  exploratorios; los bloques pueden compartir fuentes).
+- Si no quedan datos válidos o la incertidumbre no es finita y positiva,
+  no se genera un manifiesto de inversión válido.
+
+6.5 Selección ABMN independiente y representatividad
+- Tres alternativas de bosques por registro: calidad/geometría, semilla
+  alternativa y estratificación de log10(rho_a).
+- Prioridad: rango máximo, menos avisos, representatividad estadística y
+  geométrica. Se audita que no existan ciclos entre receptores seleccionados.
+- Independencia algebraica NO implica independencia estadística de errores.
+- Métricas lineales y logarítmicas: media, mediana, desviación estándar,
+  MAD, IQR, P5/P25/P50/P75/P95, distancia Wasserstein, retención y cobertura.
+  Se comparan globalmente y por grupos geométricos (AB, MN, G, fuente).
+- No se exige conservar exactamente media, mediana o desviación estándar;
+  hacerlo podría conservar errores o eliminar poblaciones geológicas válidas.
+- Se exporta la incidencia de receptores. covarianza.py calcula C_d a partir
+  de covarianzas de canales y corriente si se suministran; la inversión V3
+  sigue usando incertidumbres diagonales, no una covarianza completa.
+
+7. ARCHIVOS DE SALIDA Y USO
+
+Dentro del ZIP:
+  datos_v50/RESUMEN_V5.csv                resumen de Jobs procesados
+  datos_v50/ESTADO_EJECUCION.csv          estado y mensaje de error por Job
+  datos_v50/ENTORNO_COLAB.json            versiones, hashes, configuración
+  datos_v50/Job-N/
+    Job-N_ABMN_Q..._RHO_0_2000.xyz        datos seleccionados para invertir
+    Job-N_ELECTRODOS_EPSG9377.csv         coordenadas X, Y, Z e IDs
+    INCERTIDUMBRE.csv                     sigma_R y diagnóstico por dato
+    MANIFEST_DATOS.json                   versión, recuentos, hashes
+    CONFIGURACION.json                    configuración realmente aplicada
+    METADATOS.json                        archivos, hashes y trazabilidad
+    MODELO_ERROR.json                     coeficientes y calibración
+    AUDITORIA_V5.json                     diagnóstico final de calidad
+    EVALUACION_UMBRALES.csv                configuraciones candidatas
+    UMBRALES_APLICADOS.csv                 decisión de umbrales
+    ESTADISTICAS_POR_ETAPA.csv             estadísticas de referencia/final
+    ESTADISTICAS_REPRESENTATIVIDAD.csv     estadísticas de grupos
+    CAMBIOS_DISTRIBUCION.csv               cambios y Wasserstein
+    AUDITORIA_INYECCIONES_V5.csv           diagnóstico por fuente AB
+    AUDITORIA_DIPLOS_RECEPTORES.csv       diagnóstico por receptor MN
+    SELECCION_BOSQUES_V5.csv               alternativas de selección
+    INCIDENCIA_COVARIANZA.csv              relaciones entre receptores
+    BALANCE_QC.csv                        recuento de descartes y selección
+    CUARENTENA_V45.csv                    candidatos por recíproco crudo
+    CUARENTENA_MAD_SNR.csv                 candidatos por MAD y SNR
+    ...                                  otros registros QC y trazas
+
+Los archivos XYZ, electrodos e incertidumbre, junto con el manifiesto y
+metadatos, son las entradas del proyecto INV-TRE-3D-real-V3. Para usar un
+nuevo reproceso, conservar la carpeta anterior y apuntar DATA_DIR del
+notebook de inversión a la carpeta nueva o reemplazar el Job correspondiente
+tras verificar sus archivos. El procesamiento no diseña automáticamente
+una nueva malla de inversión para una geometría arbitraria.
+No editar el XYZ ni la incertidumbre por separado: el manifiesto verifica
+los hashes y la correspondencia de las observaciones.
+
+8. VALIDACIÓN Y LIMITACIONES
+
+Los cuatro módulos se extrajeron directamente del ZIP V3 y su contenido
+se conserva byte a byte. Se comprobó localmente la sintaxis, la integridad
+SHA-256, la escritura mediante %%writefile, la extracción y la lectura
+real de IV, Q, KML, elec_check y log de los seis Jobs (CPU). Se usó Python
+3.13.5, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 y pyproj 3.7.2 para esa
+comprobación. No se ejecutó un nuevo reprocesamiento completo de los seis
+Jobs en esta adaptación ni se probó en un runtime real de Google Colab.
+Las versiones instaladas en Colab se registran al ejecutar.
+
+La auditoría previa de las inversiones V3 identificó residuos extremos
+persistentes por inyección, incertidumbres pequeñas en el Job 828 y
+limitaciones de la selección adaptativa. El presente notebook reproduce
+la metodología vigente: NO incorpora todavía nuevas reglas correctivas
+posteriores a esa auditoría. Los umbrales son criterios exploratorios y
+no una garantía de validez geológica ni de convergencia de inversión.

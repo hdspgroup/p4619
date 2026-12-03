@@ -1,0 +1,40 @@
+{
+  "parameterizations_cpu_actual_shape": [
+    {
+      "architecture": "MLP",
+      "case": "06_neural_field_capas",
+      "parameters": 89729,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 0.0
+    },
+    {
+      "architecture": "MLP",
+      "case": "07_neural_field_esfera",
+      "parameters": 205249,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 0.0
+    },
+    {
+      "architecture": "UNET",
+      "case": "08b_unet_capas_dd",
+      "parameters": 1328322,
+      "shape": [
+        10,
+        50,
+        50
+      ],
+      "initial_logrho_max_error": 4.7913021106182896e-08
+    }
+  ],
+  "omitidos": [
+    "DIRECTO L-BFGS"
+  ]
+}

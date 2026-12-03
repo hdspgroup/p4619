@@ -1,0 +1,1415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Serpentina 3 TRE 3D 25x25m - 96 electrodos - derecha</name>
+    <description><![CDATA[
+      Serpentina 3 para TRE/ERT 3D. Geometría: 25 m x 25 m, 5 pasadas, 96 electrodos.
+      P1 = E001. Dirección de la primera pasada definida por P1 -> P2. Desarrollo hacia la derecha mirando desde P1 hacia P2.
+      Azimut P1-P2: 174.484796 grados. Distancia P1-P2 usada solo como dirección: 99.886 m.
+      Separación entre pasadas: 6.250000 m. Separación sobre la trayectoria: 1.578947 m.
+    ]]></description>
+
+    <Style id="electrodeStyle">
+      <IconStyle>
+        <scale>0.75</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle><scale>0.65</scale></LabelStyle>
+    </Style>
+
+    <Style id="lineStyle">
+      <LineStyle><color>ff00ffff</color><width>3</width></LineStyle>
+    </Style>
+
+    <Style id="controlLineStyle">
+      <LineStyle><color>ff0000ff</color><width>2</width></LineStyle>
+    </Style>
+
+    <Style id="boundaryStyle">
+      <LineStyle><color>ff00ff00</color><width>2</width></LineStyle>
+      <PolyStyle><color>2600ff00</color></PolyStyle>
+    </Style>
+
+    <Folder>
+      <name>Resumen geométrico</name>
+      <Placemark>
+        <name>Trayectoria por electrodos S3_E001 a S3_E096</name>
+        <styleUrl>#lineStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-73.6096950000,7.6113590000,0.00 -73.6096936247,7.6113447891,0.00 -73.6096922495,7.6113305782,0.00 -73.6096908742,7.6113163673,0.00 -73.6096894990,7.6113021564,0.00 -73.6096881237,7.6112879454,0.00 -73.6096867485,7.6112737345,0.00 -73.6096853732,7.6112595236,0.00 -73.6096839980,7.6112453127,0.00 -73.6096826227,7.6112311018,0.00 -73.6096812475,7.6112168909,0.00 -73.6096798722,7.6112026800,0.00 -73.6096784970,7.6111884691,0.00 -73.6096771217,7.6111742582,0.00 -73.6096757465,7.6111600473,0.00 -73.6096743712,7.6111458363,0.00 -73.6096755990,7.6111337652,0.00 -73.6096898419,7.6111323931,0.00 -73.6097040848,7.6111310209,0.00 -73.6097183278,7.6111296487,0.00 -73.6097298899,7.6111315230,0.00 -73.6097312652,7.6111457340,0.00 -73.6097326404,7.6111599449,0.00 -73.6097340157,7.6111741558,0.00 -73.6097353909,7.6111883667,0.00 -73.6097367662,7.6112025776,0.00 -73.6097381414,7.6112167885,0.00 -73.6097395167,7.6112309994,0.00 -73.6097408919,7.6112452103,0.00 -73.6097422672,7.6112594212,0.00 -73.6097436424,7.6112736322,0.00 -73.6097450177,7.6112878431,0.00 -73.6097463929,7.6113020540,0.00 -73.6097477682,7.6113162649,0.00 -73.6097491434,7.6113304758,0.00 -73.6097505187,7.6113446867,0.00 -73.6097567193,7.6113530540,0.00 -73.6097709622,7.6113516818,0.00 -73.6097852052,7.6113503096,0.00 -73.6097994481,7.6113489375,0.00 -73.6098071835,7.6113422158,0.00 -73.6098058082,7.6113280049,0.00 -73.6098044329,7.6113137940,0.00 -73.6098030577,7.6112995831,0.00 -73.6098016824,7.6112853722,0.00 -73.6098003072,7.6112711613,0.00 -73.6097989319,7.6112569504,0.00 -73.6097975567,7.6112427395,0.00 -73.6097961814,7.6112285286,0.00 -73.6097948062,7.6112143176,0.00 -73.6097934309,7.6112001067,0.00 -73.6097920557,7.6111858958,0.00 -73.6097906804,7.6111716849,0.00 -73.6097893052,7.6111574740,0.00 -73.6097879299,7.6111432631,0.00 -73.6097865547,7.6111290522,0.00 -73.6097942900,7.6111223305,0.00 -73.6098085329,7.6111209584,0.00 -73.6098227759,7.6111195862,0.00 -73.6098370188,7.6111182141,0.00 -73.6098432194,7.6111265813,0.00 -73.6098445947,7.6111407922,0.00 -73.6098459699,7.6111550031,0.00 -73.6098473452,7.6111692140,0.00 -73.6098487204,7.6111834250,0.00 -73.6098500957,7.6111976359,0.00 -73.6098514709,7.6112118468,0.00 -73.6098528462,7.6112260577,0.00 -73.6098542214,7.6112402686,0.00 -73.6098555967,7.6112544795,0.00 -73.6098569719,7.6112686904,0.00 -73.6098583472,7.6112829013,0.00 -73.6098597224,7.6112971122,0.00 -73.6098610977,7.6113113231,0.00 -73.6098624729,7.6113255341,0.00 -73.6098638482,7.6113397450,0.00 -73.6098754103,7.6113416193,0.00 -73.6098896533,7.6113402471,0.00 -73.6099038962,7.6113388750,0.00 -73.6099181391,7.6113375028,0.00 -73.6099193669,7.6113254317,0.00 -73.6099179916,7.6113112208,0.00 -73.6099166164,7.6112970099,0.00 -73.6099152411,7.6112827989,0.00 -73.6099138659,7.6112685880,0.00 -73.6099124906,7.6112543771,0.00 -73.6099111154,7.6112401662,0.00 -73.6099097401,7.6112259553,0.00 -73.6099083649,7.6112117444,0.00 -73.6099069896,7.6111975335,0.00 -73.6099056144,7.6111833226,0.00 -73.6099042391,7.6111691117,0.00 -73.6099028639,7.6111549007,0.00 -73.6099014886,7.6111406898,0.00 -73.6099001134,7.6111264789,0.00 -73.6098987381,7.6111122680,0.00</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Trayectoria ideal por esquinas de la serpentina</name>
+        <styleUrl>#controlLineStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-73.6096950000,7.6113590000,0.00 -73.6096732252,7.6111339939,0.00 -73.6097296034,7.6111285624,0.00 -73.6097513782,7.6113535685,0.00 -73.6098077565,7.6113481370,0.00 -73.6097859817,7.6111231310,0.00 -73.6098423599,7.6111176995,0.00 -73.6098641347,7.6113427056,0.00 -73.6099205129,7.6113372741,0.00 -73.6098987381,7.6111122680,0.00</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Cuadrado 25 x 25 m</name>
+        <styleUrl>#boundaryStyle</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-73.6096950000,7.6113590000,0.00 -73.6096732252,7.6111339939,0.00 -73.6098987380,7.6111122680,0.00 -73.6099205130,7.6113372741,0.00 -73.6096950000,7.6113590000,0.00</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Electrodos - Serpentina 3 derecha</name>
+      
+      <Placemark>
+        <name>S3_E001</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E001</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113590000<br/>Longitud: -73.6096950000<br/>Distancia sobre trayectoria: 0.000000 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>1</value></Data>
+          <Data name="lat"><value>7.6113590000</value></Data>
+          <Data name="lon"><value>-73.6096950000</value></Data>
+          <Data name="s_path_m"><value>0.000000</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096950000,7.6113590000,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E002</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E002</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113447891<br/>Longitud: -73.6096936247<br/>Distancia sobre trayectoria: 1.578947 m<br/>Coordenada local a lo largo de primera pasada: 1.578947 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>2</value></Data>
+          <Data name="lat"><value>7.6113447891</value></Data>
+          <Data name="lon"><value>-73.6096936247</value></Data>
+          <Data name="s_path_m"><value>1.578947</value></Data>
+          <Data name="along_m"><value>1.578947</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096936247,7.6113447891,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E003</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E003</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113305782<br/>Longitud: -73.6096922495<br/>Distancia sobre trayectoria: 3.157895 m<br/>Coordenada local a lo largo de primera pasada: 3.157895 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>3</value></Data>
+          <Data name="lat"><value>7.6113305782</value></Data>
+          <Data name="lon"><value>-73.6096922495</value></Data>
+          <Data name="s_path_m"><value>3.157895</value></Data>
+          <Data name="along_m"><value>3.157895</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096922495,7.6113305782,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E004</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E004</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113163673<br/>Longitud: -73.6096908742<br/>Distancia sobre trayectoria: 4.736842 m<br/>Coordenada local a lo largo de primera pasada: 4.736842 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>4</value></Data>
+          <Data name="lat"><value>7.6113163673</value></Data>
+          <Data name="lon"><value>-73.6096908742</value></Data>
+          <Data name="s_path_m"><value>4.736842</value></Data>
+          <Data name="along_m"><value>4.736842</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096908742,7.6113163673,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E005</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E005</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113021564<br/>Longitud: -73.6096894990<br/>Distancia sobre trayectoria: 6.315789 m<br/>Coordenada local a lo largo de primera pasada: 6.315789 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>5</value></Data>
+          <Data name="lat"><value>7.6113021564</value></Data>
+          <Data name="lon"><value>-73.6096894990</value></Data>
+          <Data name="s_path_m"><value>6.315789</value></Data>
+          <Data name="along_m"><value>6.315789</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096894990,7.6113021564,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E006</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E006</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112879454<br/>Longitud: -73.6096881237<br/>Distancia sobre trayectoria: 7.894737 m<br/>Coordenada local a lo largo de primera pasada: 7.894737 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>6</value></Data>
+          <Data name="lat"><value>7.6112879454</value></Data>
+          <Data name="lon"><value>-73.6096881237</value></Data>
+          <Data name="s_path_m"><value>7.894737</value></Data>
+          <Data name="along_m"><value>7.894737</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096881237,7.6112879454,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E007</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E007</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112737345<br/>Longitud: -73.6096867485<br/>Distancia sobre trayectoria: 9.473684 m<br/>Coordenada local a lo largo de primera pasada: 9.473684 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>7</value></Data>
+          <Data name="lat"><value>7.6112737345</value></Data>
+          <Data name="lon"><value>-73.6096867485</value></Data>
+          <Data name="s_path_m"><value>9.473684</value></Data>
+          <Data name="along_m"><value>9.473684</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096867485,7.6112737345,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E008</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E008</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112595236<br/>Longitud: -73.6096853732<br/>Distancia sobre trayectoria: 11.052632 m<br/>Coordenada local a lo largo de primera pasada: 11.052632 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>8</value></Data>
+          <Data name="lat"><value>7.6112595236</value></Data>
+          <Data name="lon"><value>-73.6096853732</value></Data>
+          <Data name="s_path_m"><value>11.052632</value></Data>
+          <Data name="along_m"><value>11.052632</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096853732,7.6112595236,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E009</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E009</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112453127<br/>Longitud: -73.6096839980<br/>Distancia sobre trayectoria: 12.631579 m<br/>Coordenada local a lo largo de primera pasada: 12.631579 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>9</value></Data>
+          <Data name="lat"><value>7.6112453127</value></Data>
+          <Data name="lon"><value>-73.6096839980</value></Data>
+          <Data name="s_path_m"><value>12.631579</value></Data>
+          <Data name="along_m"><value>12.631579</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096839980,7.6112453127,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E010</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E010</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112311018<br/>Longitud: -73.6096826227<br/>Distancia sobre trayectoria: 14.210526 m<br/>Coordenada local a lo largo de primera pasada: 14.210526 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>10</value></Data>
+          <Data name="lat"><value>7.6112311018</value></Data>
+          <Data name="lon"><value>-73.6096826227</value></Data>
+          <Data name="s_path_m"><value>14.210526</value></Data>
+          <Data name="along_m"><value>14.210526</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096826227,7.6112311018,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E011</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E011</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112168909<br/>Longitud: -73.6096812475<br/>Distancia sobre trayectoria: 15.789474 m<br/>Coordenada local a lo largo de primera pasada: 15.789474 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>11</value></Data>
+          <Data name="lat"><value>7.6112168909</value></Data>
+          <Data name="lon"><value>-73.6096812475</value></Data>
+          <Data name="s_path_m"><value>15.789474</value></Data>
+          <Data name="along_m"><value>15.789474</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096812475,7.6112168909,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E012</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E012</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112026800<br/>Longitud: -73.6096798722<br/>Distancia sobre trayectoria: 17.368421 m<br/>Coordenada local a lo largo de primera pasada: 17.368421 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>12</value></Data>
+          <Data name="lat"><value>7.6112026800</value></Data>
+          <Data name="lon"><value>-73.6096798722</value></Data>
+          <Data name="s_path_m"><value>17.368421</value></Data>
+          <Data name="along_m"><value>17.368421</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096798722,7.6112026800,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E013</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E013</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111884691<br/>Longitud: -73.6096784970<br/>Distancia sobre trayectoria: 18.947368 m<br/>Coordenada local a lo largo de primera pasada: 18.947368 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>13</value></Data>
+          <Data name="lat"><value>7.6111884691</value></Data>
+          <Data name="lon"><value>-73.6096784970</value></Data>
+          <Data name="s_path_m"><value>18.947368</value></Data>
+          <Data name="along_m"><value>18.947368</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096784970,7.6111884691,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E014</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E014</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111742582<br/>Longitud: -73.6096771217<br/>Distancia sobre trayectoria: 20.526316 m<br/>Coordenada local a lo largo de primera pasada: 20.526316 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>14</value></Data>
+          <Data name="lat"><value>7.6111742582</value></Data>
+          <Data name="lon"><value>-73.6096771217</value></Data>
+          <Data name="s_path_m"><value>20.526316</value></Data>
+          <Data name="along_m"><value>20.526316</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096771217,7.6111742582,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E015</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E015</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111600473<br/>Longitud: -73.6096757465<br/>Distancia sobre trayectoria: 22.105263 m<br/>Coordenada local a lo largo de primera pasada: 22.105263 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>15</value></Data>
+          <Data name="lat"><value>7.6111600473</value></Data>
+          <Data name="lon"><value>-73.6096757465</value></Data>
+          <Data name="s_path_m"><value>22.105263</value></Data>
+          <Data name="along_m"><value>22.105263</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096757465,7.6111600473,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E016</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E016</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111458363<br/>Longitud: -73.6096743712<br/>Distancia sobre trayectoria: 23.684211 m<br/>Coordenada local a lo largo de primera pasada: 23.684211 m<br/>Desplazamiento hacia la derecha: 0.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>16</value></Data>
+          <Data name="lat"><value>7.6111458363</value></Data>
+          <Data name="lon"><value>-73.6096743712</value></Data>
+          <Data name="s_path_m"><value>23.684211</value></Data>
+          <Data name="along_m"><value>23.684211</value></Data>
+          <Data name="right_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096743712,7.6111458363,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E017</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E017</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111337652<br/>Longitud: -73.6096755990<br/>Distancia sobre trayectoria: 25.263158 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 0.263158 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>17</value></Data>
+          <Data name="lat"><value>7.6111337652</value></Data>
+          <Data name="lon"><value>-73.6096755990</value></Data>
+          <Data name="s_path_m"><value>25.263158</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>0.263158</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096755990,7.6111337652,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E018</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E018</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111323931<br/>Longitud: -73.6096898419<br/>Distancia sobre trayectoria: 26.842105 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 1.842105 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>18</value></Data>
+          <Data name="lat"><value>7.6111323931</value></Data>
+          <Data name="lon"><value>-73.6096898419</value></Data>
+          <Data name="s_path_m"><value>26.842105</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>1.842105</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6096898419,7.6111323931,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E019</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E019</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111310209<br/>Longitud: -73.6097040848<br/>Distancia sobre trayectoria: 28.421053 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 3.421053 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>19</value></Data>
+          <Data name="lat"><value>7.6111310209</value></Data>
+          <Data name="lon"><value>-73.6097040848</value></Data>
+          <Data name="s_path_m"><value>28.421053</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>3.421053</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097040848,7.6111310209,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E020</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E020</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111296487<br/>Longitud: -73.6097183278<br/>Distancia sobre trayectoria: 30.000000 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 5.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>20</value></Data>
+          <Data name="lat"><value>7.6111296487</value></Data>
+          <Data name="lon"><value>-73.6097183278</value></Data>
+          <Data name="s_path_m"><value>30.000000</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>5.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097183278,7.6111296487,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E021</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E021</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111315230<br/>Longitud: -73.6097298899<br/>Distancia sobre trayectoria: 31.578947 m<br/>Coordenada local a lo largo de primera pasada: 24.671053 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>21</value></Data>
+          <Data name="lat"><value>7.6111315230</value></Data>
+          <Data name="lon"><value>-73.6097298899</value></Data>
+          <Data name="s_path_m"><value>31.578947</value></Data>
+          <Data name="along_m"><value>24.671053</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097298899,7.6111315230,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E022</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E022</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111457340<br/>Longitud: -73.6097312652<br/>Distancia sobre trayectoria: 33.157895 m<br/>Coordenada local a lo largo de primera pasada: 23.092105 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>22</value></Data>
+          <Data name="lat"><value>7.6111457340</value></Data>
+          <Data name="lon"><value>-73.6097312652</value></Data>
+          <Data name="s_path_m"><value>33.157895</value></Data>
+          <Data name="along_m"><value>23.092105</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097312652,7.6111457340,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E023</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E023</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111599449<br/>Longitud: -73.6097326404<br/>Distancia sobre trayectoria: 34.736842 m<br/>Coordenada local a lo largo de primera pasada: 21.513158 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>23</value></Data>
+          <Data name="lat"><value>7.6111599449</value></Data>
+          <Data name="lon"><value>-73.6097326404</value></Data>
+          <Data name="s_path_m"><value>34.736842</value></Data>
+          <Data name="along_m"><value>21.513158</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097326404,7.6111599449,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E024</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E024</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111741558<br/>Longitud: -73.6097340157<br/>Distancia sobre trayectoria: 36.315789 m<br/>Coordenada local a lo largo de primera pasada: 19.934211 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>24</value></Data>
+          <Data name="lat"><value>7.6111741558</value></Data>
+          <Data name="lon"><value>-73.6097340157</value></Data>
+          <Data name="s_path_m"><value>36.315789</value></Data>
+          <Data name="along_m"><value>19.934211</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097340157,7.6111741558,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E025</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E025</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111883667<br/>Longitud: -73.6097353909<br/>Distancia sobre trayectoria: 37.894737 m<br/>Coordenada local a lo largo de primera pasada: 18.355263 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>25</value></Data>
+          <Data name="lat"><value>7.6111883667</value></Data>
+          <Data name="lon"><value>-73.6097353909</value></Data>
+          <Data name="s_path_m"><value>37.894737</value></Data>
+          <Data name="along_m"><value>18.355263</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097353909,7.6111883667,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E026</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E026</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112025776<br/>Longitud: -73.6097367662<br/>Distancia sobre trayectoria: 39.473684 m<br/>Coordenada local a lo largo de primera pasada: 16.776316 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>26</value></Data>
+          <Data name="lat"><value>7.6112025776</value></Data>
+          <Data name="lon"><value>-73.6097367662</value></Data>
+          <Data name="s_path_m"><value>39.473684</value></Data>
+          <Data name="along_m"><value>16.776316</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097367662,7.6112025776,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E027</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E027</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112167885<br/>Longitud: -73.6097381414<br/>Distancia sobre trayectoria: 41.052632 m<br/>Coordenada local a lo largo de primera pasada: 15.197368 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>27</value></Data>
+          <Data name="lat"><value>7.6112167885</value></Data>
+          <Data name="lon"><value>-73.6097381414</value></Data>
+          <Data name="s_path_m"><value>41.052632</value></Data>
+          <Data name="along_m"><value>15.197368</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097381414,7.6112167885,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E028</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E028</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112309994<br/>Longitud: -73.6097395167<br/>Distancia sobre trayectoria: 42.631579 m<br/>Coordenada local a lo largo de primera pasada: 13.618421 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>28</value></Data>
+          <Data name="lat"><value>7.6112309994</value></Data>
+          <Data name="lon"><value>-73.6097395167</value></Data>
+          <Data name="s_path_m"><value>42.631579</value></Data>
+          <Data name="along_m"><value>13.618421</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097395167,7.6112309994,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E029</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E029</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112452103<br/>Longitud: -73.6097408919<br/>Distancia sobre trayectoria: 44.210526 m<br/>Coordenada local a lo largo de primera pasada: 12.039474 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>29</value></Data>
+          <Data name="lat"><value>7.6112452103</value></Data>
+          <Data name="lon"><value>-73.6097408919</value></Data>
+          <Data name="s_path_m"><value>44.210526</value></Data>
+          <Data name="along_m"><value>12.039474</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097408919,7.6112452103,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E030</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E030</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112594212<br/>Longitud: -73.6097422672<br/>Distancia sobre trayectoria: 45.789474 m<br/>Coordenada local a lo largo de primera pasada: 10.460526 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>30</value></Data>
+          <Data name="lat"><value>7.6112594212</value></Data>
+          <Data name="lon"><value>-73.6097422672</value></Data>
+          <Data name="s_path_m"><value>45.789474</value></Data>
+          <Data name="along_m"><value>10.460526</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097422672,7.6112594212,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E031</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E031</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112736322<br/>Longitud: -73.6097436424<br/>Distancia sobre trayectoria: 47.368421 m<br/>Coordenada local a lo largo de primera pasada: 8.881579 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>31</value></Data>
+          <Data name="lat"><value>7.6112736322</value></Data>
+          <Data name="lon"><value>-73.6097436424</value></Data>
+          <Data name="s_path_m"><value>47.368421</value></Data>
+          <Data name="along_m"><value>8.881579</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097436424,7.6112736322,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E032</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E032</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112878431<br/>Longitud: -73.6097450177<br/>Distancia sobre trayectoria: 48.947368 m<br/>Coordenada local a lo largo de primera pasada: 7.302632 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>32</value></Data>
+          <Data name="lat"><value>7.6112878431</value></Data>
+          <Data name="lon"><value>-73.6097450177</value></Data>
+          <Data name="s_path_m"><value>48.947368</value></Data>
+          <Data name="along_m"><value>7.302632</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097450177,7.6112878431,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E033</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E033</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113020540<br/>Longitud: -73.6097463929<br/>Distancia sobre trayectoria: 50.526316 m<br/>Coordenada local a lo largo de primera pasada: 5.723684 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>33</value></Data>
+          <Data name="lat"><value>7.6113020540</value></Data>
+          <Data name="lon"><value>-73.6097463929</value></Data>
+          <Data name="s_path_m"><value>50.526316</value></Data>
+          <Data name="along_m"><value>5.723684</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097463929,7.6113020540,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E034</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E034</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113162649<br/>Longitud: -73.6097477682<br/>Distancia sobre trayectoria: 52.105263 m<br/>Coordenada local a lo largo de primera pasada: 4.144737 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>34</value></Data>
+          <Data name="lat"><value>7.6113162649</value></Data>
+          <Data name="lon"><value>-73.6097477682</value></Data>
+          <Data name="s_path_m"><value>52.105263</value></Data>
+          <Data name="along_m"><value>4.144737</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097477682,7.6113162649,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E035</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E035</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113304758<br/>Longitud: -73.6097491434<br/>Distancia sobre trayectoria: 53.684211 m<br/>Coordenada local a lo largo de primera pasada: 2.565789 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>35</value></Data>
+          <Data name="lat"><value>7.6113304758</value></Data>
+          <Data name="lon"><value>-73.6097491434</value></Data>
+          <Data name="s_path_m"><value>53.684211</value></Data>
+          <Data name="along_m"><value>2.565789</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097491434,7.6113304758,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E036</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E036</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113446867<br/>Longitud: -73.6097505187<br/>Distancia sobre trayectoria: 55.263158 m<br/>Coordenada local a lo largo de primera pasada: 0.986842 m<br/>Desplazamiento hacia la derecha: 6.250000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>36</value></Data>
+          <Data name="lat"><value>7.6113446867</value></Data>
+          <Data name="lon"><value>-73.6097505187</value></Data>
+          <Data name="s_path_m"><value>55.263158</value></Data>
+          <Data name="along_m"><value>0.986842</value></Data>
+          <Data name="right_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097505187,7.6113446867,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E037</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E037</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113530540<br/>Longitud: -73.6097567193<br/>Distancia sobre trayectoria: 56.842105 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 6.842105 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>37</value></Data>
+          <Data name="lat"><value>7.6113530540</value></Data>
+          <Data name="lon"><value>-73.6097567193</value></Data>
+          <Data name="s_path_m"><value>56.842105</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>6.842105</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097567193,7.6113530540,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E038</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E038</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113516818<br/>Longitud: -73.6097709622<br/>Distancia sobre trayectoria: 58.421053 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 8.421053 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>38</value></Data>
+          <Data name="lat"><value>7.6113516818</value></Data>
+          <Data name="lon"><value>-73.6097709622</value></Data>
+          <Data name="s_path_m"><value>58.421053</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>8.421053</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097709622,7.6113516818,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E039</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E039</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113503096<br/>Longitud: -73.6097852052<br/>Distancia sobre trayectoria: 60.000000 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 10.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>39</value></Data>
+          <Data name="lat"><value>7.6113503096</value></Data>
+          <Data name="lon"><value>-73.6097852052</value></Data>
+          <Data name="s_path_m"><value>60.000000</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>10.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097852052,7.6113503096,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E040</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E040</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113489375<br/>Longitud: -73.6097994481<br/>Distancia sobre trayectoria: 61.578947 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 11.578947 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>40</value></Data>
+          <Data name="lat"><value>7.6113489375</value></Data>
+          <Data name="lon"><value>-73.6097994481</value></Data>
+          <Data name="s_path_m"><value>61.578947</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>11.578947</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097994481,7.6113489375,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E041</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E041</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113422158<br/>Longitud: -73.6098071835<br/>Distancia sobre trayectoria: 63.157895 m<br/>Coordenada local a lo largo de primera pasada: 0.657895 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>41</value></Data>
+          <Data name="lat"><value>7.6113422158</value></Data>
+          <Data name="lon"><value>-73.6098071835</value></Data>
+          <Data name="s_path_m"><value>63.157895</value></Data>
+          <Data name="along_m"><value>0.657895</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098071835,7.6113422158,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E042</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E042</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113280049<br/>Longitud: -73.6098058082<br/>Distancia sobre trayectoria: 64.736842 m<br/>Coordenada local a lo largo de primera pasada: 2.236842 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>42</value></Data>
+          <Data name="lat"><value>7.6113280049</value></Data>
+          <Data name="lon"><value>-73.6098058082</value></Data>
+          <Data name="s_path_m"><value>64.736842</value></Data>
+          <Data name="along_m"><value>2.236842</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098058082,7.6113280049,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E043</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E043</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113137940<br/>Longitud: -73.6098044329<br/>Distancia sobre trayectoria: 66.315789 m<br/>Coordenada local a lo largo de primera pasada: 3.815789 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>43</value></Data>
+          <Data name="lat"><value>7.6113137940</value></Data>
+          <Data name="lon"><value>-73.6098044329</value></Data>
+          <Data name="s_path_m"><value>66.315789</value></Data>
+          <Data name="along_m"><value>3.815789</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098044329,7.6113137940,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E044</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E044</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112995831<br/>Longitud: -73.6098030577<br/>Distancia sobre trayectoria: 67.894737 m<br/>Coordenada local a lo largo de primera pasada: 5.394737 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>44</value></Data>
+          <Data name="lat"><value>7.6112995831</value></Data>
+          <Data name="lon"><value>-73.6098030577</value></Data>
+          <Data name="s_path_m"><value>67.894737</value></Data>
+          <Data name="along_m"><value>5.394737</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098030577,7.6112995831,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E045</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E045</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112853722<br/>Longitud: -73.6098016824<br/>Distancia sobre trayectoria: 69.473684 m<br/>Coordenada local a lo largo de primera pasada: 6.973684 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>45</value></Data>
+          <Data name="lat"><value>7.6112853722</value></Data>
+          <Data name="lon"><value>-73.6098016824</value></Data>
+          <Data name="s_path_m"><value>69.473684</value></Data>
+          <Data name="along_m"><value>6.973684</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098016824,7.6112853722,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E046</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E046</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112711613<br/>Longitud: -73.6098003072<br/>Distancia sobre trayectoria: 71.052632 m<br/>Coordenada local a lo largo de primera pasada: 8.552632 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>46</value></Data>
+          <Data name="lat"><value>7.6112711613</value></Data>
+          <Data name="lon"><value>-73.6098003072</value></Data>
+          <Data name="s_path_m"><value>71.052632</value></Data>
+          <Data name="along_m"><value>8.552632</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098003072,7.6112711613,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E047</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E047</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112569504<br/>Longitud: -73.6097989319<br/>Distancia sobre trayectoria: 72.631579 m<br/>Coordenada local a lo largo de primera pasada: 10.131579 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>47</value></Data>
+          <Data name="lat"><value>7.6112569504</value></Data>
+          <Data name="lon"><value>-73.6097989319</value></Data>
+          <Data name="s_path_m"><value>72.631579</value></Data>
+          <Data name="along_m"><value>10.131579</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097989319,7.6112569504,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E048</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E048</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112427395<br/>Longitud: -73.6097975567<br/>Distancia sobre trayectoria: 74.210526 m<br/>Coordenada local a lo largo de primera pasada: 11.710526 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>48</value></Data>
+          <Data name="lat"><value>7.6112427395</value></Data>
+          <Data name="lon"><value>-73.6097975567</value></Data>
+          <Data name="s_path_m"><value>74.210526</value></Data>
+          <Data name="along_m"><value>11.710526</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097975567,7.6112427395,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E049</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E049</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112285286<br/>Longitud: -73.6097961814<br/>Distancia sobre trayectoria: 75.789474 m<br/>Coordenada local a lo largo de primera pasada: 13.289474 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>49</value></Data>
+          <Data name="lat"><value>7.6112285286</value></Data>
+          <Data name="lon"><value>-73.6097961814</value></Data>
+          <Data name="s_path_m"><value>75.789474</value></Data>
+          <Data name="along_m"><value>13.289474</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097961814,7.6112285286,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E050</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E050</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112143176<br/>Longitud: -73.6097948062<br/>Distancia sobre trayectoria: 77.368421 m<br/>Coordenada local a lo largo de primera pasada: 14.868421 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>50</value></Data>
+          <Data name="lat"><value>7.6112143176</value></Data>
+          <Data name="lon"><value>-73.6097948062</value></Data>
+          <Data name="s_path_m"><value>77.368421</value></Data>
+          <Data name="along_m"><value>14.868421</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097948062,7.6112143176,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E051</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E051</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112001067<br/>Longitud: -73.6097934309<br/>Distancia sobre trayectoria: 78.947368 m<br/>Coordenada local a lo largo de primera pasada: 16.447368 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>51</value></Data>
+          <Data name="lat"><value>7.6112001067</value></Data>
+          <Data name="lon"><value>-73.6097934309</value></Data>
+          <Data name="s_path_m"><value>78.947368</value></Data>
+          <Data name="along_m"><value>16.447368</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097934309,7.6112001067,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E052</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E052</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111858958<br/>Longitud: -73.6097920557<br/>Distancia sobre trayectoria: 80.526316 m<br/>Coordenada local a lo largo de primera pasada: 18.026316 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>52</value></Data>
+          <Data name="lat"><value>7.6111858958</value></Data>
+          <Data name="lon"><value>-73.6097920557</value></Data>
+          <Data name="s_path_m"><value>80.526316</value></Data>
+          <Data name="along_m"><value>18.026316</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097920557,7.6111858958,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E053</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E053</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111716849<br/>Longitud: -73.6097906804<br/>Distancia sobre trayectoria: 82.105263 m<br/>Coordenada local a lo largo de primera pasada: 19.605263 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>53</value></Data>
+          <Data name="lat"><value>7.6111716849</value></Data>
+          <Data name="lon"><value>-73.6097906804</value></Data>
+          <Data name="s_path_m"><value>82.105263</value></Data>
+          <Data name="along_m"><value>19.605263</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097906804,7.6111716849,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E054</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E054</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111574740<br/>Longitud: -73.6097893052<br/>Distancia sobre trayectoria: 83.684211 m<br/>Coordenada local a lo largo de primera pasada: 21.184211 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>54</value></Data>
+          <Data name="lat"><value>7.6111574740</value></Data>
+          <Data name="lon"><value>-73.6097893052</value></Data>
+          <Data name="s_path_m"><value>83.684211</value></Data>
+          <Data name="along_m"><value>21.184211</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097893052,7.6111574740,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E055</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E055</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111432631<br/>Longitud: -73.6097879299<br/>Distancia sobre trayectoria: 85.263158 m<br/>Coordenada local a lo largo de primera pasada: 22.763158 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>55</value></Data>
+          <Data name="lat"><value>7.6111432631</value></Data>
+          <Data name="lon"><value>-73.6097879299</value></Data>
+          <Data name="s_path_m"><value>85.263158</value></Data>
+          <Data name="along_m"><value>22.763158</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097879299,7.6111432631,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E056</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E056</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111290522<br/>Longitud: -73.6097865547<br/>Distancia sobre trayectoria: 86.842105 m<br/>Coordenada local a lo largo de primera pasada: 24.342105 m<br/>Desplazamiento hacia la derecha: 12.500000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>56</value></Data>
+          <Data name="lat"><value>7.6111290522</value></Data>
+          <Data name="lon"><value>-73.6097865547</value></Data>
+          <Data name="s_path_m"><value>86.842105</value></Data>
+          <Data name="along_m"><value>24.342105</value></Data>
+          <Data name="right_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097865547,7.6111290522,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E057</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E057</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111223305<br/>Longitud: -73.6097942900<br/>Distancia sobre trayectoria: 88.421053 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 13.421053 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>57</value></Data>
+          <Data name="lat"><value>7.6111223305</value></Data>
+          <Data name="lon"><value>-73.6097942900</value></Data>
+          <Data name="s_path_m"><value>88.421053</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>13.421053</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6097942900,7.6111223305,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E058</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E058</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111209584<br/>Longitud: -73.6098085329<br/>Distancia sobre trayectoria: 90.000000 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 15.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>58</value></Data>
+          <Data name="lat"><value>7.6111209584</value></Data>
+          <Data name="lon"><value>-73.6098085329</value></Data>
+          <Data name="s_path_m"><value>90.000000</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>15.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098085329,7.6111209584,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E059</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E059</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111195862<br/>Longitud: -73.6098227759<br/>Distancia sobre trayectoria: 91.578947 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 16.578947 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>59</value></Data>
+          <Data name="lat"><value>7.6111195862</value></Data>
+          <Data name="lon"><value>-73.6098227759</value></Data>
+          <Data name="s_path_m"><value>91.578947</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>16.578947</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098227759,7.6111195862,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E060</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E060</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111182141<br/>Longitud: -73.6098370188<br/>Distancia sobre trayectoria: 93.157895 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 18.157895 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>60</value></Data>
+          <Data name="lat"><value>7.6111182141</value></Data>
+          <Data name="lon"><value>-73.6098370188</value></Data>
+          <Data name="s_path_m"><value>93.157895</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>18.157895</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098370188,7.6111182141,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E061</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E061</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111265813<br/>Longitud: -73.6098432194<br/>Distancia sobre trayectoria: 94.736842 m<br/>Coordenada local a lo largo de primera pasada: 24.013158 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>61</value></Data>
+          <Data name="lat"><value>7.6111265813</value></Data>
+          <Data name="lon"><value>-73.6098432194</value></Data>
+          <Data name="s_path_m"><value>94.736842</value></Data>
+          <Data name="along_m"><value>24.013158</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098432194,7.6111265813,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E062</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E062</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111407922<br/>Longitud: -73.6098445947<br/>Distancia sobre trayectoria: 96.315789 m<br/>Coordenada local a lo largo de primera pasada: 22.434211 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>62</value></Data>
+          <Data name="lat"><value>7.6111407922</value></Data>
+          <Data name="lon"><value>-73.6098445947</value></Data>
+          <Data name="s_path_m"><value>96.315789</value></Data>
+          <Data name="along_m"><value>22.434211</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098445947,7.6111407922,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E063</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E063</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111550031<br/>Longitud: -73.6098459699<br/>Distancia sobre trayectoria: 97.894737 m<br/>Coordenada local a lo largo de primera pasada: 20.855263 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>63</value></Data>
+          <Data name="lat"><value>7.6111550031</value></Data>
+          <Data name="lon"><value>-73.6098459699</value></Data>
+          <Data name="s_path_m"><value>97.894737</value></Data>
+          <Data name="along_m"><value>20.855263</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098459699,7.6111550031,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E064</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E064</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111692140<br/>Longitud: -73.6098473452<br/>Distancia sobre trayectoria: 99.473684 m<br/>Coordenada local a lo largo de primera pasada: 19.276316 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>64</value></Data>
+          <Data name="lat"><value>7.6111692140</value></Data>
+          <Data name="lon"><value>-73.6098473452</value></Data>
+          <Data name="s_path_m"><value>99.473684</value></Data>
+          <Data name="along_m"><value>19.276316</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098473452,7.6111692140,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E065</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E065</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111834250<br/>Longitud: -73.6098487204<br/>Distancia sobre trayectoria: 101.052632 m<br/>Coordenada local a lo largo de primera pasada: 17.697368 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>65</value></Data>
+          <Data name="lat"><value>7.6111834250</value></Data>
+          <Data name="lon"><value>-73.6098487204</value></Data>
+          <Data name="s_path_m"><value>101.052632</value></Data>
+          <Data name="along_m"><value>17.697368</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098487204,7.6111834250,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E066</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E066</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111976359<br/>Longitud: -73.6098500957<br/>Distancia sobre trayectoria: 102.631579 m<br/>Coordenada local a lo largo de primera pasada: 16.118421 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>66</value></Data>
+          <Data name="lat"><value>7.6111976359</value></Data>
+          <Data name="lon"><value>-73.6098500957</value></Data>
+          <Data name="s_path_m"><value>102.631579</value></Data>
+          <Data name="along_m"><value>16.118421</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098500957,7.6111976359,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E067</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E067</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112118468<br/>Longitud: -73.6098514709<br/>Distancia sobre trayectoria: 104.210526 m<br/>Coordenada local a lo largo de primera pasada: 14.539474 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>67</value></Data>
+          <Data name="lat"><value>7.6112118468</value></Data>
+          <Data name="lon"><value>-73.6098514709</value></Data>
+          <Data name="s_path_m"><value>104.210526</value></Data>
+          <Data name="along_m"><value>14.539474</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098514709,7.6112118468,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E068</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E068</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112260577<br/>Longitud: -73.6098528462<br/>Distancia sobre trayectoria: 105.789474 m<br/>Coordenada local a lo largo de primera pasada: 12.960526 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>68</value></Data>
+          <Data name="lat"><value>7.6112260577</value></Data>
+          <Data name="lon"><value>-73.6098528462</value></Data>
+          <Data name="s_path_m"><value>105.789474</value></Data>
+          <Data name="along_m"><value>12.960526</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098528462,7.6112260577,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E069</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E069</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112402686<br/>Longitud: -73.6098542214<br/>Distancia sobre trayectoria: 107.368421 m<br/>Coordenada local a lo largo de primera pasada: 11.381579 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>69</value></Data>
+          <Data name="lat"><value>7.6112402686</value></Data>
+          <Data name="lon"><value>-73.6098542214</value></Data>
+          <Data name="s_path_m"><value>107.368421</value></Data>
+          <Data name="along_m"><value>11.381579</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098542214,7.6112402686,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E070</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E070</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112544795<br/>Longitud: -73.6098555967<br/>Distancia sobre trayectoria: 108.947368 m<br/>Coordenada local a lo largo de primera pasada: 9.802632 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>70</value></Data>
+          <Data name="lat"><value>7.6112544795</value></Data>
+          <Data name="lon"><value>-73.6098555967</value></Data>
+          <Data name="s_path_m"><value>108.947368</value></Data>
+          <Data name="along_m"><value>9.802632</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098555967,7.6112544795,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E071</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E071</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112686904<br/>Longitud: -73.6098569719<br/>Distancia sobre trayectoria: 110.526316 m<br/>Coordenada local a lo largo de primera pasada: 8.223684 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>71</value></Data>
+          <Data name="lat"><value>7.6112686904</value></Data>
+          <Data name="lon"><value>-73.6098569719</value></Data>
+          <Data name="s_path_m"><value>110.526316</value></Data>
+          <Data name="along_m"><value>8.223684</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098569719,7.6112686904,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E072</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E072</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112829013<br/>Longitud: -73.6098583472<br/>Distancia sobre trayectoria: 112.105263 m<br/>Coordenada local a lo largo de primera pasada: 6.644737 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>72</value></Data>
+          <Data name="lat"><value>7.6112829013</value></Data>
+          <Data name="lon"><value>-73.6098583472</value></Data>
+          <Data name="s_path_m"><value>112.105263</value></Data>
+          <Data name="along_m"><value>6.644737</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098583472,7.6112829013,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E073</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E073</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112971122<br/>Longitud: -73.6098597224<br/>Distancia sobre trayectoria: 113.684211 m<br/>Coordenada local a lo largo de primera pasada: 5.065789 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>73</value></Data>
+          <Data name="lat"><value>7.6112971122</value></Data>
+          <Data name="lon"><value>-73.6098597224</value></Data>
+          <Data name="s_path_m"><value>113.684211</value></Data>
+          <Data name="along_m"><value>5.065789</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098597224,7.6112971122,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E074</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E074</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113113231<br/>Longitud: -73.6098610977<br/>Distancia sobre trayectoria: 115.263158 m<br/>Coordenada local a lo largo de primera pasada: 3.486842 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>74</value></Data>
+          <Data name="lat"><value>7.6113113231</value></Data>
+          <Data name="lon"><value>-73.6098610977</value></Data>
+          <Data name="s_path_m"><value>115.263158</value></Data>
+          <Data name="along_m"><value>3.486842</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098610977,7.6113113231,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E075</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E075</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113255341<br/>Longitud: -73.6098624729<br/>Distancia sobre trayectoria: 116.842105 m<br/>Coordenada local a lo largo de primera pasada: 1.907895 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>75</value></Data>
+          <Data name="lat"><value>7.6113255341</value></Data>
+          <Data name="lon"><value>-73.6098624729</value></Data>
+          <Data name="s_path_m"><value>116.842105</value></Data>
+          <Data name="along_m"><value>1.907895</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098624729,7.6113255341,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E076</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E076</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113397450<br/>Longitud: -73.6098638482<br/>Distancia sobre trayectoria: 118.421053 m<br/>Coordenada local a lo largo de primera pasada: 0.328947 m<br/>Desplazamiento hacia la derecha: 18.750000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>76</value></Data>
+          <Data name="lat"><value>7.6113397450</value></Data>
+          <Data name="lon"><value>-73.6098638482</value></Data>
+          <Data name="s_path_m"><value>118.421053</value></Data>
+          <Data name="along_m"><value>0.328947</value></Data>
+          <Data name="right_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098638482,7.6113397450,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E077</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E077</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113416193<br/>Longitud: -73.6098754103<br/>Distancia sobre trayectoria: 120.000000 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 20.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>77</value></Data>
+          <Data name="lat"><value>7.6113416193</value></Data>
+          <Data name="lon"><value>-73.6098754103</value></Data>
+          <Data name="s_path_m"><value>120.000000</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>20.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098754103,7.6113416193,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E078</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E078</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113402471<br/>Longitud: -73.6098896533<br/>Distancia sobre trayectoria: 121.578947 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 21.578947 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>78</value></Data>
+          <Data name="lat"><value>7.6113402471</value></Data>
+          <Data name="lon"><value>-73.6098896533</value></Data>
+          <Data name="s_path_m"><value>121.578947</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>21.578947</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098896533,7.6113402471,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E079</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E079</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113388750<br/>Longitud: -73.6099038962<br/>Distancia sobre trayectoria: 123.157895 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 23.157895 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>79</value></Data>
+          <Data name="lat"><value>7.6113388750</value></Data>
+          <Data name="lon"><value>-73.6099038962</value></Data>
+          <Data name="s_path_m"><value>123.157895</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>23.157895</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099038962,7.6113388750,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E080</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E080</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113375028<br/>Longitud: -73.6099181391<br/>Distancia sobre trayectoria: 124.736842 m<br/>Coordenada local a lo largo de primera pasada: 0.000000 m<br/>Desplazamiento hacia la derecha: 24.736842 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>80</value></Data>
+          <Data name="lat"><value>7.6113375028</value></Data>
+          <Data name="lon"><value>-73.6099181391</value></Data>
+          <Data name="s_path_m"><value>124.736842</value></Data>
+          <Data name="along_m"><value>0.000000</value></Data>
+          <Data name="right_m"><value>24.736842</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099181391,7.6113375028,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E081</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E081</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113254317<br/>Longitud: -73.6099193669<br/>Distancia sobre trayectoria: 126.315789 m<br/>Coordenada local a lo largo de primera pasada: 1.315789 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>81</value></Data>
+          <Data name="lat"><value>7.6113254317</value></Data>
+          <Data name="lon"><value>-73.6099193669</value></Data>
+          <Data name="s_path_m"><value>126.315789</value></Data>
+          <Data name="along_m"><value>1.315789</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099193669,7.6113254317,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E082</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E082</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6113112208<br/>Longitud: -73.6099179916<br/>Distancia sobre trayectoria: 127.894737 m<br/>Coordenada local a lo largo de primera pasada: 2.894737 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>82</value></Data>
+          <Data name="lat"><value>7.6113112208</value></Data>
+          <Data name="lon"><value>-73.6099179916</value></Data>
+          <Data name="s_path_m"><value>127.894737</value></Data>
+          <Data name="along_m"><value>2.894737</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099179916,7.6113112208,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E083</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E083</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112970099<br/>Longitud: -73.6099166164<br/>Distancia sobre trayectoria: 129.473684 m<br/>Coordenada local a lo largo de primera pasada: 4.473684 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>83</value></Data>
+          <Data name="lat"><value>7.6112970099</value></Data>
+          <Data name="lon"><value>-73.6099166164</value></Data>
+          <Data name="s_path_m"><value>129.473684</value></Data>
+          <Data name="along_m"><value>4.473684</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099166164,7.6112970099,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E084</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E084</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112827989<br/>Longitud: -73.6099152411<br/>Distancia sobre trayectoria: 131.052632 m<br/>Coordenada local a lo largo de primera pasada: 6.052632 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>84</value></Data>
+          <Data name="lat"><value>7.6112827989</value></Data>
+          <Data name="lon"><value>-73.6099152411</value></Data>
+          <Data name="s_path_m"><value>131.052632</value></Data>
+          <Data name="along_m"><value>6.052632</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099152411,7.6112827989,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E085</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E085</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112685880<br/>Longitud: -73.6099138659<br/>Distancia sobre trayectoria: 132.631579 m<br/>Coordenada local a lo largo de primera pasada: 7.631579 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>85</value></Data>
+          <Data name="lat"><value>7.6112685880</value></Data>
+          <Data name="lon"><value>-73.6099138659</value></Data>
+          <Data name="s_path_m"><value>132.631579</value></Data>
+          <Data name="along_m"><value>7.631579</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099138659,7.6112685880,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E086</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E086</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112543771<br/>Longitud: -73.6099124906<br/>Distancia sobre trayectoria: 134.210526 m<br/>Coordenada local a lo largo de primera pasada: 9.210526 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>86</value></Data>
+          <Data name="lat"><value>7.6112543771</value></Data>
+          <Data name="lon"><value>-73.6099124906</value></Data>
+          <Data name="s_path_m"><value>134.210526</value></Data>
+          <Data name="along_m"><value>9.210526</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099124906,7.6112543771,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E087</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E087</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112401662<br/>Longitud: -73.6099111154<br/>Distancia sobre trayectoria: 135.789474 m<br/>Coordenada local a lo largo de primera pasada: 10.789474 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>87</value></Data>
+          <Data name="lat"><value>7.6112401662</value></Data>
+          <Data name="lon"><value>-73.6099111154</value></Data>
+          <Data name="s_path_m"><value>135.789474</value></Data>
+          <Data name="along_m"><value>10.789474</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099111154,7.6112401662,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E088</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E088</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112259553<br/>Longitud: -73.6099097401<br/>Distancia sobre trayectoria: 137.368421 m<br/>Coordenada local a lo largo de primera pasada: 12.368421 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>88</value></Data>
+          <Data name="lat"><value>7.6112259553</value></Data>
+          <Data name="lon"><value>-73.6099097401</value></Data>
+          <Data name="s_path_m"><value>137.368421</value></Data>
+          <Data name="along_m"><value>12.368421</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099097401,7.6112259553,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E089</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E089</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6112117444<br/>Longitud: -73.6099083649<br/>Distancia sobre trayectoria: 138.947368 m<br/>Coordenada local a lo largo de primera pasada: 13.947368 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>89</value></Data>
+          <Data name="lat"><value>7.6112117444</value></Data>
+          <Data name="lon"><value>-73.6099083649</value></Data>
+          <Data name="s_path_m"><value>138.947368</value></Data>
+          <Data name="along_m"><value>13.947368</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099083649,7.6112117444,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E090</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E090</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111975335<br/>Longitud: -73.6099069896<br/>Distancia sobre trayectoria: 140.526316 m<br/>Coordenada local a lo largo de primera pasada: 15.526316 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>90</value></Data>
+          <Data name="lat"><value>7.6111975335</value></Data>
+          <Data name="lon"><value>-73.6099069896</value></Data>
+          <Data name="s_path_m"><value>140.526316</value></Data>
+          <Data name="along_m"><value>15.526316</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099069896,7.6111975335,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E091</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E091</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111833226<br/>Longitud: -73.6099056144<br/>Distancia sobre trayectoria: 142.105263 m<br/>Coordenada local a lo largo de primera pasada: 17.105263 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>91</value></Data>
+          <Data name="lat"><value>7.6111833226</value></Data>
+          <Data name="lon"><value>-73.6099056144</value></Data>
+          <Data name="s_path_m"><value>142.105263</value></Data>
+          <Data name="along_m"><value>17.105263</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099056144,7.6111833226,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E092</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E092</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111691117<br/>Longitud: -73.6099042391<br/>Distancia sobre trayectoria: 143.684211 m<br/>Coordenada local a lo largo de primera pasada: 18.684211 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>92</value></Data>
+          <Data name="lat"><value>7.6111691117</value></Data>
+          <Data name="lon"><value>-73.6099042391</value></Data>
+          <Data name="s_path_m"><value>143.684211</value></Data>
+          <Data name="along_m"><value>18.684211</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099042391,7.6111691117,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E093</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E093</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111549007<br/>Longitud: -73.6099028639<br/>Distancia sobre trayectoria: 145.263158 m<br/>Coordenada local a lo largo de primera pasada: 20.263158 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>93</value></Data>
+          <Data name="lat"><value>7.6111549007</value></Data>
+          <Data name="lon"><value>-73.6099028639</value></Data>
+          <Data name="s_path_m"><value>145.263158</value></Data>
+          <Data name="along_m"><value>20.263158</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099028639,7.6111549007,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E094</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E094</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111406898<br/>Longitud: -73.6099014886<br/>Distancia sobre trayectoria: 146.842105 m<br/>Coordenada local a lo largo de primera pasada: 21.842105 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>94</value></Data>
+          <Data name="lat"><value>7.6111406898</value></Data>
+          <Data name="lon"><value>-73.6099014886</value></Data>
+          <Data name="s_path_m"><value>146.842105</value></Data>
+          <Data name="along_m"><value>21.842105</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099014886,7.6111406898,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E095</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E095</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111264789<br/>Longitud: -73.6099001134<br/>Distancia sobre trayectoria: 148.421053 m<br/>Coordenada local a lo largo de primera pasada: 23.421053 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>95</value></Data>
+          <Data name="lat"><value>7.6111264789</value></Data>
+          <Data name="lon"><value>-73.6099001134</value></Data>
+          <Data name="s_path_m"><value>148.421053</value></Data>
+          <Data name="along_m"><value>23.421053</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6099001134,7.6111264789,0.00</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S3_E096</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <description><![CDATA[<b>S3_E096</b><br/>Serpentina 3 - TRE 3D<br/>Latitud: 7.6111122680<br/>Longitud: -73.6098987381<br/>Distancia sobre trayectoria: 150.000000 m<br/>Coordenada local a lo largo de primera pasada: 25.000000 m<br/>Desplazamiento hacia la derecha: 25.000000 m]]></description>
+        <ExtendedData>
+          <Data name="id"><value>96</value></Data>
+          <Data name="lat"><value>7.6111122680</value></Data>
+          <Data name="lon"><value>-73.6098987381</value></Data>
+          <Data name="s_path_m"><value>150.000000</value></Data>
+          <Data name="along_m"><value>25.000000</value></Data>
+          <Data name="right_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.6098987381,7.6111122680,0.00</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

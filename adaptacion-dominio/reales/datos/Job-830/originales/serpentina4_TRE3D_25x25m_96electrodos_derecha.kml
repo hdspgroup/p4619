@@ -1,0 +1,1415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Serpentina 4 TRE3D 25x25m 96 electrodos derecha</name>
+    <description><![CDATA[
+      Geometría TRE 3D tipo serpentina rectilínea.<br/>
+      P1 = (7.6111337652, -73.6096755990)<br/>
+      P2 = (7.6104600000, -73.6096080000)<br/>
+      Desarrollo lateral: derecha mirando desde P1 hacia P2.<br/>
+      Tamaño: 25 m x 25 m.<br/>
+      Pasadas: 5.<br/>
+      Separación entre pasadas: 6.250000 m.<br/>
+      Separación sobre la trayectoria: 1.578947 m.<br/>
+      Azimut P1-P2: 174.2835 grados.<br/>
+      Proyección métrica usada para construcción local: EPSG:32618.
+    ]]></description>
+
+    <Style id="electrodeStyle">
+      <IconStyle>
+        <scale>0.75</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.65</scale>
+      </LabelStyle>
+    </Style>
+
+    <Style id="lineStyle">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>3</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="cornerStyle">
+      <LineStyle>
+        <color>ff00aa00</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+
+    <Folder>
+      <name>Trayectoria</name>
+      <Placemark>
+        <name>Serpentina 4 - línea por electrodos</name>
+        <styleUrl>#lineStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096755990,7.6111337652,0.00 -73.6096741736,7.6111195577,0.00 -73.6096727481,7.6111053501,0.00 -73.6096713227,7.6110911426,0.00 -73.6096698972,7.6110769350,0.00 -73.6096684718,7.6110627275,0.00 -73.6096670463,7.6110485199,0.00 -73.6096656209,7.6110343124,0.00 -73.6096641954,7.6110201048,0.00 -73.6096627700,7.6110058973,0.00 -73.6096613445,7.6109916897,0.00 -73.6096599191,7.6109774822,0.00 -73.6096584936,7.6109632746,0.00 -73.6096570682,7.6109490671,0.00 -73.6096556428,7.6109348595,0.00 -73.6096542173,7.6109206520,0.00 -73.6096554027,7.6109085753,0.00 -73.6096696422,7.6109071531,0.00 -73.6096838818,7.6109057308,0.00 -73.6096981213,7.6109043086,0.00 -73.6097096912,7.6109061425,0.00 -73.6097111167,7.6109203501,0.00 -73.6097125421,7.6109345576,0.00 -73.6097139676,7.6109487652,0.00 -73.6097153930,7.6109629727,0.00 -73.6097168185,7.6109771803,0.00 -73.6097182439,7.6109913878,0.00 -73.6097196694,7.6110055954,0.00 -73.6097210948,7.6110198029,0.00 -73.6097225203,7.6110340105,0.00 -73.6097239457,7.6110482180,0.00 -73.6097253712,7.6110624256,0.00 -73.6097267966,7.6110766331,0.00 -73.6097282221,7.6110908407,0.00 -73.6097296475,7.6111050482,0.00 -73.6097310730,7.6111192558,0.00 -73.6097373037,7.6111276021,0.00 -73.6097515433,7.6111261799,0.00 -73.6097657828,7.6111247577,0.00 -73.6097800224,7.6111233354,0.00 -73.6097877348,7.6111165859,0.00 -73.6097863094,7.6111023784,0.00 -73.6097848839,7.6110881709,0.00 -73.6097834585,7.6110739633,0.00 -73.6097820330,7.6110597558,0.00 -73.6097806076,7.6110455482,0.00 -73.6097791821,7.6110313407,0.00 -73.6097777567,7.6110171331,0.00 -73.6097763312,7.6110029256,0.00 -73.6097749058,7.6109887180,0.00 -73.6097734803,7.6109745105,0.00 -73.6097720549,7.6109603029,0.00 -73.6097706294,7.6109460954,0.00 -73.6097692040,7.6109318878,0.00 -73.6097677785,7.6109176803,0.00 -73.6097663531,7.6109034727,0.00 -73.6097740655,7.6108967233,0.00 -73.6097883051,7.6108953010,0.00 -73.6098025446,7.6108938788,0.00 -73.6098167841,7.6108924565,0.00 -73.6098230149,7.6109008029,0.00 -73.6098244403,7.6109150104,0.00 -73.6098258658,7.6109292180,0.00 -73.6098272912,7.6109434255,0.00 -73.6098287167,7.6109576331,0.00 -73.6098301421,7.6109718406,0.00 -73.6098315676,7.6109860482,0.00 -73.6098329930,7.6110002557,0.00 -73.6098344185,7.6110144633,0.00 -73.6098358439,7.6110286708,0.00 -73.6098372694,7.6110428784,0.00 -73.6098386949,7.6110570859,0.00 -73.6098401203,7.6110712935,0.00 -73.6098415458,7.6110855010,0.00 -73.6098429712,7.6110997086,0.00 -73.6098443967,7.6111139161,0.00 -73.6098559666,7.6111157501,0.00 -73.6098702062,7.6111143278,0.00 -73.6098844457,7.6111129056,0.00 -73.6098986853,7.6111114833,0.00 -73.6098998706,7.6110994067,0.00 -73.6098984452,7.6110851991,0.00 -73.6098970197,7.6110709916,0.00 -73.6098955943,7.6110567840,0.00 -73.6098941688,7.6110425765,0.00 -73.6098927434,7.6110283689,0.00 -73.6098913179,7.6110141614,0.00 -73.6098898925,7.6109999538,0.00 -73.6098884670,7.6109857463,0.00 -73.6098870415,7.6109715387,0.00 -73.6098856161,7.6109573312,0.00 -73.6098841906,7.6109431236,0.00 -73.6098827652,7.6109289161,0.00 -73.6098813397,7.6109147085,0.00 -73.6098799143,7.6109005010,0.00 -73.6098784888,7.6108862934,0.00</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Serpentina 4 - esquinas del rectángulo</name>
+        <styleUrl>#cornerStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096755990,7.6111337652,0.00 -73.6096530294,7.6109088124,0.00 -73.6097093943,7.6109031826,0.00 -73.6097319639,7.6111281355,0.00 -73.6097883288,7.6111225058,0.00 -73.6097657591,7.6108975529,0.00 -73.6098221240,7.6108919232,0.00 -73.6098446936,7.6111168760,0.00 -73.6099010585,7.6111112463,0.00 -73.6098784888,7.6108862934,0.00</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Electrodos S4_E001 a S4_E096</name>
+      
+      <Placemark>
+        <name>S4_E001</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>1</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096755990,7.6111337652,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E002</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>2</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>1.578947</value></Data>
+          <Data name="Coordenada_local_along_m"><value>1.578947</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096741736,7.6111195577,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E003</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>3</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>3.157895</value></Data>
+          <Data name="Coordenada_local_along_m"><value>3.157895</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096727481,7.6111053501,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E004</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>4</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>4.736842</value></Data>
+          <Data name="Coordenada_local_along_m"><value>4.736842</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096713227,7.6110911426,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E005</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>5</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>6.315789</value></Data>
+          <Data name="Coordenada_local_along_m"><value>6.315789</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096698972,7.6110769350,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E006</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>6</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>7.894737</value></Data>
+          <Data name="Coordenada_local_along_m"><value>7.894737</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096684718,7.6110627275,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E007</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>7</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>9.473684</value></Data>
+          <Data name="Coordenada_local_along_m"><value>9.473684</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096670463,7.6110485199,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E008</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>8</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>11.052632</value></Data>
+          <Data name="Coordenada_local_along_m"><value>11.052632</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096656209,7.6110343124,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E009</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>9</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>12.631579</value></Data>
+          <Data name="Coordenada_local_along_m"><value>12.631579</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096641954,7.6110201048,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E010</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>10</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>14.210526</value></Data>
+          <Data name="Coordenada_local_along_m"><value>14.210526</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096627700,7.6110058973,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E011</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>11</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>15.789474</value></Data>
+          <Data name="Coordenada_local_along_m"><value>15.789474</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096613445,7.6109916897,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E012</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>12</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>17.368421</value></Data>
+          <Data name="Coordenada_local_along_m"><value>17.368421</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096599191,7.6109774822,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E013</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>13</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>18.947368</value></Data>
+          <Data name="Coordenada_local_along_m"><value>18.947368</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096584936,7.6109632746,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E014</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>14</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>20.526316</value></Data>
+          <Data name="Coordenada_local_along_m"><value>20.526316</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096570682,7.6109490671,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E015</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>15</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>22.105263</value></Data>
+          <Data name="Coordenada_local_along_m"><value>22.105263</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096556428,7.6109348595,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E016</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>16</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>23.684211</value></Data>
+          <Data name="Coordenada_local_along_m"><value>23.684211</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096542173,7.6109206520,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E017</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>17</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>25.263158</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>0.263158</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096554027,7.6109085753,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E018</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>18</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>26.842105</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>1.842105</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096696422,7.6109071531,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E019</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>19</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>28.421053</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>3.421053</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096838818,7.6109057308,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E020</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>20</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>30.000000</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>5.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6096981213,7.6109043086,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E021</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>21</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>31.578947</value></Data>
+          <Data name="Coordenada_local_along_m"><value>24.671053</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097096912,7.6109061425,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E022</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>22</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>33.157895</value></Data>
+          <Data name="Coordenada_local_along_m"><value>23.092105</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097111167,7.6109203501,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E023</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>23</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>34.736842</value></Data>
+          <Data name="Coordenada_local_along_m"><value>21.513158</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097125421,7.6109345576,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E024</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>24</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>36.315789</value></Data>
+          <Data name="Coordenada_local_along_m"><value>19.934211</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097139676,7.6109487652,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E025</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>25</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>37.894737</value></Data>
+          <Data name="Coordenada_local_along_m"><value>18.355263</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097153930,7.6109629727,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E026</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>26</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>39.473684</value></Data>
+          <Data name="Coordenada_local_along_m"><value>16.776316</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097168185,7.6109771803,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E027</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>27</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>41.052632</value></Data>
+          <Data name="Coordenada_local_along_m"><value>15.197368</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097182439,7.6109913878,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E028</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>28</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>42.631579</value></Data>
+          <Data name="Coordenada_local_along_m"><value>13.618421</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097196694,7.6110055954,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E029</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>29</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>44.210526</value></Data>
+          <Data name="Coordenada_local_along_m"><value>12.039474</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097210948,7.6110198029,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E030</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>30</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>45.789474</value></Data>
+          <Data name="Coordenada_local_along_m"><value>10.460526</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097225203,7.6110340105,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E031</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>31</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>47.368421</value></Data>
+          <Data name="Coordenada_local_along_m"><value>8.881579</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097239457,7.6110482180,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E032</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>32</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>48.947368</value></Data>
+          <Data name="Coordenada_local_along_m"><value>7.302632</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097253712,7.6110624256,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E033</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>33</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>50.526316</value></Data>
+          <Data name="Coordenada_local_along_m"><value>5.723684</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097267966,7.6110766331,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E034</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>34</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>52.105263</value></Data>
+          <Data name="Coordenada_local_along_m"><value>4.144737</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097282221,7.6110908407,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E035</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>35</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>53.684211</value></Data>
+          <Data name="Coordenada_local_along_m"><value>2.565789</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097296475,7.6111050482,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E036</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>36</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>55.263158</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.986842</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.250000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097310730,7.6111192558,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E037</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>37</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>56.842105</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>6.842105</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097373037,7.6111276021,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E038</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>38</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>58.421053</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>8.421053</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097515433,7.6111261799,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E039</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>39</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>60.000000</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>10.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097657828,7.6111247577,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E040</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>40</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>61.578947</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>11.578947</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097800224,7.6111233354,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E041</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>41</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>63.157895</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.657895</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097877348,7.6111165859,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E042</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>42</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>64.736842</value></Data>
+          <Data name="Coordenada_local_along_m"><value>2.236842</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097863094,7.6111023784,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E043</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>43</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>66.315789</value></Data>
+          <Data name="Coordenada_local_along_m"><value>3.815789</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097848839,7.6110881709,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E044</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>44</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>67.894737</value></Data>
+          <Data name="Coordenada_local_along_m"><value>5.394737</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097834585,7.6110739633,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E045</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>45</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>69.473684</value></Data>
+          <Data name="Coordenada_local_along_m"><value>6.973684</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097820330,7.6110597558,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E046</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>46</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>71.052632</value></Data>
+          <Data name="Coordenada_local_along_m"><value>8.552632</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097806076,7.6110455482,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E047</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>47</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>72.631579</value></Data>
+          <Data name="Coordenada_local_along_m"><value>10.131579</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097791821,7.6110313407,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E048</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>48</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>74.210526</value></Data>
+          <Data name="Coordenada_local_along_m"><value>11.710526</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097777567,7.6110171331,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E049</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>49</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>75.789474</value></Data>
+          <Data name="Coordenada_local_along_m"><value>13.289474</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097763312,7.6110029256,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E050</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>50</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>77.368421</value></Data>
+          <Data name="Coordenada_local_along_m"><value>14.868421</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097749058,7.6109887180,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E051</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>51</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>78.947368</value></Data>
+          <Data name="Coordenada_local_along_m"><value>16.447368</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097734803,7.6109745105,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E052</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>52</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>80.526316</value></Data>
+          <Data name="Coordenada_local_along_m"><value>18.026316</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097720549,7.6109603029,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E053</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>53</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>82.105263</value></Data>
+          <Data name="Coordenada_local_along_m"><value>19.605263</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097706294,7.6109460954,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E054</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>54</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>83.684211</value></Data>
+          <Data name="Coordenada_local_along_m"><value>21.184211</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097692040,7.6109318878,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E055</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>55</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>85.263158</value></Data>
+          <Data name="Coordenada_local_along_m"><value>22.763158</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097677785,7.6109176803,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E056</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>56</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>86.842105</value></Data>
+          <Data name="Coordenada_local_along_m"><value>24.342105</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>12.500000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097663531,7.6109034727,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E057</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>57</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>88.421053</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>13.421053</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097740655,7.6108967233,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E058</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>58</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>90.000000</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>15.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6097883051,7.6108953010,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E059</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>59</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>91.578947</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>16.578947</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098025446,7.6108938788,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E060</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>60</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>93.157895</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.157895</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098167841,7.6108924565,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E061</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>61</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>94.736842</value></Data>
+          <Data name="Coordenada_local_along_m"><value>24.013158</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098230149,7.6109008029,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E062</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>62</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>96.315789</value></Data>
+          <Data name="Coordenada_local_along_m"><value>22.434211</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098244403,7.6109150104,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E063</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>63</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>97.894737</value></Data>
+          <Data name="Coordenada_local_along_m"><value>20.855263</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098258658,7.6109292180,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E064</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>64</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>99.473684</value></Data>
+          <Data name="Coordenada_local_along_m"><value>19.276316</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098272912,7.6109434255,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E065</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>65</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>101.052632</value></Data>
+          <Data name="Coordenada_local_along_m"><value>17.697368</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098287167,7.6109576331,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E066</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>66</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>102.631579</value></Data>
+          <Data name="Coordenada_local_along_m"><value>16.118421</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098301421,7.6109718406,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E067</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>67</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>104.210526</value></Data>
+          <Data name="Coordenada_local_along_m"><value>14.539474</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098315676,7.6109860482,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E068</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>68</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>105.789474</value></Data>
+          <Data name="Coordenada_local_along_m"><value>12.960526</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098329930,7.6110002557,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E069</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>69</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>107.368421</value></Data>
+          <Data name="Coordenada_local_along_m"><value>11.381579</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098344185,7.6110144633,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E070</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>70</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>108.947368</value></Data>
+          <Data name="Coordenada_local_along_m"><value>9.802632</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098358439,7.6110286708,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E071</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>71</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>110.526316</value></Data>
+          <Data name="Coordenada_local_along_m"><value>8.223684</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098372694,7.6110428784,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E072</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>72</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>112.105263</value></Data>
+          <Data name="Coordenada_local_along_m"><value>6.644737</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098386949,7.6110570859,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E073</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>73</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>113.684211</value></Data>
+          <Data name="Coordenada_local_along_m"><value>5.065789</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098401203,7.6110712935,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E074</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>74</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>115.263158</value></Data>
+          <Data name="Coordenada_local_along_m"><value>3.486842</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098415458,7.6110855010,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E075</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>75</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>116.842105</value></Data>
+          <Data name="Coordenada_local_along_m"><value>1.907895</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098429712,7.6110997086,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E076</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>76</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>118.421053</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.328947</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>18.750000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098443967,7.6111139161,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E077</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>77</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>120.000000</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>20.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098559666,7.6111157501,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E078</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>78</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>121.578947</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>21.578947</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098702062,7.6111143278,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E079</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>79</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>123.157895</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>23.157895</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098844457,7.6111129056,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E080</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>80</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>124.736842</value></Data>
+          <Data name="Coordenada_local_along_m"><value>0.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>24.736842</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098986853,7.6111114833,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E081</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>81</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>126.315789</value></Data>
+          <Data name="Coordenada_local_along_m"><value>1.315789</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098998706,7.6110994067,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E082</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>82</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>127.894737</value></Data>
+          <Data name="Coordenada_local_along_m"><value>2.894737</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098984452,7.6110851991,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E083</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>83</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>129.473684</value></Data>
+          <Data name="Coordenada_local_along_m"><value>4.473684</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098970197,7.6110709916,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E084</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>84</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>131.052632</value></Data>
+          <Data name="Coordenada_local_along_m"><value>6.052632</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098955943,7.6110567840,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E085</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>85</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>132.631579</value></Data>
+          <Data name="Coordenada_local_along_m"><value>7.631579</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098941688,7.6110425765,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E086</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>86</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>134.210526</value></Data>
+          <Data name="Coordenada_local_along_m"><value>9.210526</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098927434,7.6110283689,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E087</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>87</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>135.789474</value></Data>
+          <Data name="Coordenada_local_along_m"><value>10.789474</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098913179,7.6110141614,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E088</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>88</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>137.368421</value></Data>
+          <Data name="Coordenada_local_along_m"><value>12.368421</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098898925,7.6109999538,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E089</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>89</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>138.947368</value></Data>
+          <Data name="Coordenada_local_along_m"><value>13.947368</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098884670,7.6109857463,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E090</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>90</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>140.526316</value></Data>
+          <Data name="Coordenada_local_along_m"><value>15.526316</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098870415,7.6109715387,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E091</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>91</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>142.105263</value></Data>
+          <Data name="Coordenada_local_along_m"><value>17.105263</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098856161,7.6109573312,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E092</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>92</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>143.684211</value></Data>
+          <Data name="Coordenada_local_along_m"><value>18.684211</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098841906,7.6109431236,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E093</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>93</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>145.263158</value></Data>
+          <Data name="Coordenada_local_along_m"><value>20.263158</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098827652,7.6109289161,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E094</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>94</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>146.842105</value></Data>
+          <Data name="Coordenada_local_along_m"><value>21.842105</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098813397,7.6109147085,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E095</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>95</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>148.421053</value></Data>
+          <Data name="Coordenada_local_along_m"><value>23.421053</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098799143,7.6109005010,0.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>S4_E096</name>
+        <styleUrl>#electrodeStyle</styleUrl>
+        <ExtendedData>
+          <Data name="ID"><value>96</value></Data>
+          <Data name="Distancia_sobre_serpentina_m"><value>150.000000</value></Data>
+          <Data name="Coordenada_local_along_m"><value>25.000000</value></Data>
+          <Data name="Coordenada_local_derecha_m"><value>25.000000</value></Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-73.6098784888,7.6108862934,0.00</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

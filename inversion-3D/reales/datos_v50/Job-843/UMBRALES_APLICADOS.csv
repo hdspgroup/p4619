@@ -1,0 +1,6 @@
+PARAMETRO,VALOR,ORIGEN,CRITERIO
+Q máximo,5,COMPROMISO_NO_VALIDADO,Selección conjunta cobertura/calidad/distribución; ver tabla
+Corriente mínima mA,5,COMPROMISO_NO_VALIDADO,Selección conjunta cobertura/calidad/distribución; ver tabla
+ΔV mínima mV,1,COMPROMISO_NO_VALIDADO,Selección conjunta cobertura/calidad/distribución; ver tabla
+Reciprocidad aviso %,15,COMPROMISO_NO_VALIDADO,Selección conjunta cobertura/calidad/distribución; ver tabla
+Reciprocidad rechazo %,30,COMPROMISO_NO_VALIDADO,Selección conjunta cobertura/calidad/distribución; ver tabla

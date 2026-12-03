@@ -1,0 +1,38 @@
+﻿ruta,metodologia,rol,estado,celdas_codigo,celdas_ejecutadas,outputs,figuras_png,errores,sha256
+reales/notebooks/01_job827_huber_lbfgs.ipynb,Job 827 / U-Net / HUBER-LBFGS,principal,Ejecutado,16,16,26,5,,a9bf424b8e943e6c45b737639c8d5c73689c616ca241f093ce1b08b7e26c96d7
+reales/notebooks/02_job827_wls_lbfgs.ipynb,Job 827 / U-Net / WLS-LBFGS,principal,Ejecutado,16,16,27,5,,5f2a739d28becd27301e5f3ce8ceeaaf555cb67d1f4294abaff9705aa59ec8f4
+reales/notebooks/03_job828_huber_lbfgs.ipynb,Job 828 / U-Net / HUBER-LBFGS,principal,Ejecutado,16,16,26,5,,78c531a6c01d17f00256ed3a4ff9322f82e4856003ab1f7dc4e1376d4027c8f8
+reales/notebooks/04_job828_wls_lbfgs.ipynb,Job 828 / U-Net / WLS-LBFGS,principal,Ejecutado,16,16,26,5,,56519fac0a1f656920b16c5353317dbf158d1e463fc0b207d2555cceb8d55f67
+reales/notebooks/05_job829_huber_lbfgs.ipynb,Job 829 / U-Net / HUBER-LBFGS,principal,Ejecutado,16,16,27,5,,e342ee845835755f3f5079943ee4e243c3219605b482db235778fd2151e072df
+reales/notebooks/06_job829_wls_lbfgs.ipynb,Job 829 / U-Net / WLS-LBFGS,principal,Ejecutado,16,16,27,5,,71681a2f021f814b419bbf739d3938164da48339ea6b8c6c02f1b369f3a5f2cb
+reales/notebooks/07_job830_huber_lbfgs.ipynb,Job 830 / U-Net / HUBER-LBFGS,principal,Ejecutado,16,16,27,5,,27aaccfd0c1846441a37983a8e48e61e02ab74c85a3777e33dcf205b8fb80541
+reales/notebooks/08_job830_wls_lbfgs.ipynb,Job 830 / U-Net / WLS-LBFGS,principal,Ejecutado,16,16,27,5,,bb809faea570db1eb76f848a666e9e02ee69d6a11aa1d6a96829141ef683c82c
+reales/notebooks/09_job843_huber_lbfgs.ipynb,Job 843 / U-Net / HUBER-LBFGS,principal,Ejecutado,16,16,29,5,,a6a596db857e04a9c31f1d69a13908c463cc02df2d22e6b6feec6943d6096738
+reales/notebooks/10_job843_wls_lbfgs.ipynb,Job 843 / U-Net / WLS-LBFGS,principal,Ejecutado,16,16,30,5,,8236076ec4de4512628892058e42645282df462485a84cd88a746c50f2ea8c96
+reales/notebooks/11_job844_huber_lbfgs.ipynb,Job 844 / U-Net / HUBER-LBFGS,principal,Ejecutado,16,16,26,5,,87a2c56f035143c5242fa36d2b346943f012f4d98a20ece4cb4921d4d991921c
+reales/notebooks/12_job844_wls_lbfgs.ipynb,Job 844 / U-Net / WLS-LBFGS,principal,Ejecutado,16,16,26,5,,b776f48c7dfe207493c4677041dee2e1bc54386a4840053f2802561670d3696f
+reales/procesamiento/01_procesamiento_v50_local.ipynb,Procesamiento V5.0,principal,Sin ejecutar,1,0,0,0,,144a9c8b0999ef2f2c273d975ded6821fa166f3a231f11bffc157967202f3cbc
+reales/procesamiento/02_procesamiento_v50_colab.ipynb,Procesamiento V5.0,principal,Sin ejecutar,12,0,0,0,,d176266826bac65bd76d325e27e998f9905f97df292e0a8916cf991575bf3ebe
+sinteticos/notebooks/01_forward_torch_simpeg.ipynb,Validación directa,principal,Ejecutado,13,13,18,6,,b6e3f2637316933b33cb22041c0a8c515c2ee530fd446663704d2155411763ca
+sinteticos/notebooks/02_forward_serpentina_96.ipynb,Validación serpentina PP,principal,Ejecutado,23,23,32,15,,cf61ce14070ac5f58900efad72aa452e97a7aa7387f691c0b09eb1b30c8a370a
+sinteticos/notebooks/03_inversion_tensor_3d_adam.ipynb,Tensor / Adam,principal,Ejecutado,17,17,23,9,,9ceb55fde5e02b9a476072b62fb7bbedc6c7135cb6ecc663359e5fccf870b6e9
+sinteticos/notebooks/04_tensor_capas_adam.ipynb,Tensor / Adam,principal,Ejecutado,20,20,26,10,,702b2511f21433e2cfb67a6db0061445814ef97233d705365bdb45356b268892
+sinteticos/notebooks/05_tensor_capas_inclusion_adam.ipynb,Tensor / Adam,principal,Ejecutado,20,20,26,10,,89c4eac5355cd58eb391047ec658f2d6a9dfb2a338b8a82d9dc8ecdb24356b76
+sinteticos/notebooks/06_neural_field_capas_adam.ipynb,MLP / Adam,principal,Ejecutado,20,20,25,10,,16a9db57a0a0647f674a1a604e5100850accbe5b369d8b6a3a8e3df50600838b
+sinteticos/notebooks/07_neural_field_esfera_adam.ipynb,MLP / Adam,principal,Ejecutado,20,20,25,10,,30b93fd98a838d92d4db2e7ad99a6d26b2ec2af65f727af634ddd7ee2b395ad9
+sinteticos/notebooks/08_neural_field_capas_huber_lbfgs.ipynb,MLP / HUBER-LBFGS,principal,Ejecutado,9,9,14,5,,89beabbe6f7964cb913bde9ccef301e593e8ea226be83529eb1291d890d8458c
+sinteticos/notebooks/09_neural_field_capas_wls_lbfgs.ipynb,MLP / WLS-LBFGS,principal,Ejecutado,9,9,14,5,,89821b8033344d0807c544a74df3320960b7c3f47e2e24e2f64c6baa43abdeff
+sinteticos/notebooks/10_neural_field_esfera_huber_lbfgs.ipynb,MLP / HUBER-LBFGS,principal,Ejecutado,9,9,14,5,,de29b9b55a5abc5321de7d7e057b243c28e5ff7d075495ef941336cef082cefa
+sinteticos/notebooks/11_neural_field_esfera_wls_lbfgs.ipynb,MLP / WLS-LBFGS,principal,Ejecutado,9,9,14,5,,94f434d34a1de00152da397395b1670b2623569c7ecb1c698d5a1b55d526c4c5
+sinteticos/notebooks/12_unet_capas_pp_adam.ipynb,U-Net PP / Adam,principal,Ejecutado,22,22,29,11,,911f2d8f53e87a02ed1eff2ef85cd55b970c06a4c27829f7c251e72f82eca7c7
+sinteticos/notebooks/13_unet_capas_dd_adamw_lbfgs.ipynb,U-Net DD + corrección / AdamW-LBFGS,principal,Ejecutado,30,30,43,16,,51e242e275430a1b5c3d9e5528b9892e128dc09f8965f649a162684d0b673ae6
+sinteticos/notebooks/14_unet_esfera_pp_adam.ipynb,U-Net PP / Adam,principal,Ejecutado,22,22,32,12,,d8695026c5381356ae1bf51a7192ab2bc584843c1ffeb998818f3df3297b2666
+sinteticos/notebooks/15_unet_esfera_dd_adamw_lbfgs.ipynb,U-Net DD + corrección / AdamW-LBFGS,principal,Ejecutado,30,30,45,16,,be2d9f0052c002d72822f74fdbd06e70c3f74c837acd27cdf09591d6b3f9745a
+sinteticos/notebooks/16_unet_capas_pp_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,9,9,14,5,,d2490bb18049efd7236fa399ca7a6b68fea3dbeb8bd037f802184f73589756a2
+sinteticos/notebooks/17_unet_capas_pp_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,9,9,14,5,,27f886a6b47b28fed977f3ce59f0cbc8c7af45355f052fb28a37115c7b3b1f64
+sinteticos/notebooks/18_unet_capas_dd_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,9,9,14,5,,616b938f20ceb9a8ce29025817c3611013803a5ec7b5446a4a3e9e8ba37b09e0
+sinteticos/notebooks/19_unet_capas_dd_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,9,9,14,5,,6fb6481db13cf0f281592f990bd2439de4693b2d0730651a8f640653439531b8
+sinteticos/notebooks/20_unet_esfera_pp_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,9,9,14,5,,9c04d125fa0a904728454fcab25b98d9ed2dc11a593b2a6ede416298219826a6
+sinteticos/notebooks/21_unet_esfera_pp_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,9,9,14,5,,17f869620660946974be3d4ecc0ac879f92b1c76759e350ab850e8a7bb0c9fa0
+sinteticos/notebooks/22_unet_esfera_dd_huber_lbfgs.ipynb,U-Net / HUBER-LBFGS,principal,Ejecutado,9,9,14,5,,1621290937515784935ea704c463eec59c2c8485c5c0cec08d6e3f88746329f3
+sinteticos/notebooks/23_unet_esfera_dd_wls_lbfgs.ipynb,U-Net / WLS-LBFGS,principal,Ejecutado,9,9,14,5,,96e08137fff98292336828227af8e51350d302a525efed90676ae269f9147f07
